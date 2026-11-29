@@ -76,20 +76,20 @@ public static class osu_Game_Rulesets_Osu_dll
         public const nint f__AimDifficultSliderCount_k__BackingField = 0x28;
         public const nint f__SpeedDifficulty_k__BackingField = 0x30;
         public const nint f__SpeedNoteCount_k__BackingField = 0x38;
-        public const nint f__FlashlightDifficulty_k__BackingField = 0x40;
-        public const nint f__ReadingDifficulty_k__BackingField = 0x48;
-        public const nint f__SliderFactor_k__BackingField = 0x50;
-        public const nint f__AimTopWeightedSliderFactor_k__BackingField = 0x58;
-        public const nint f__SpeedTopWeightedSliderFactor_k__BackingField = 0x60;
-        public const nint f__AimDifficultStrainCount_k__BackingField = 0x68;
-        public const nint f__SpeedDifficultStrainCount_k__BackingField = 0x70;
-        public const nint f__ReadingDifficultNoteCount_k__BackingField = 0x78;
-        public const nint f__NestedScorePerObject_k__BackingField = 0x80;
-        public const nint f__LegacyScoreBaseMultiplier_k__BackingField = 0x88;
-        public const nint f__MaximumLegacyComboScore_k__BackingField = 0x90;
-        public const nint f__HitCircleCount_k__BackingField = 0x98;
-        public const nint f__SliderCount_k__BackingField = 0x9C;
-        public const nint f__SpinnerCount_k__BackingField = 0xA0;
+        public const nint f__ReadingDifficulty_k__BackingField = 0x40;
+        public const nint f__SliderFactor_k__BackingField = 0x48;
+        public const nint f__AimTopWeightedSliderFactor_k__BackingField = 0x50;
+        public const nint f__SpeedTopWeightedSliderFactor_k__BackingField = 0x58;
+        public const nint f__AimDifficultStrainCount_k__BackingField = 0x60;
+        public const nint f__SpeedDifficultStrainCount_k__BackingField = 0x68;
+        public const nint f__ReadingDifficultNoteCount_k__BackingField = 0x70;
+        public const nint f__NestedScorePerObject_k__BackingField = 0x78;
+        public const nint f__LegacyScoreBaseMultiplier_k__BackingField = 0x80;
+        public const nint f__MaximumLegacyComboScore_k__BackingField = 0x88;
+        public const nint f__HitCircleCount_k__BackingField = 0x90;
+        public const nint f__SliderCount_k__BackingField = 0x94;
+        public const nint f__SpinnerCount_k__BackingField = 0x98;
+        public const nint f__FlashlightDifficulty_k__BackingField = 0xA0;
     }
     public static class t_osu_Game_Rulesets_Osu_Difficulty_OsuDifficultyAttributes__ToDatabaseAttributes_d__72
     {
@@ -2598,7 +2598,7 @@ public static class osu_Game_Rulesets_Osu_dll
         public const nint f__Config_k__BackingField = 0x368;
         public const nint f_playfield = 0x370;
         public const nint f__Overlays_k__BackingField = 0x378;
-        public const nint f_audioContainer = 0x380;
+        public const nint f_gameplayMixer = 0x380;
         public const nint f__FrameStableComponents_k__BackingField = 0x388;
         public const nint f_Beatmap = 0x390;
         public const nint f__Mods_k__BackingField = 0x398;
@@ -2607,9 +2607,10 @@ public static class osu_Game_Rulesets_Osu_dll
         public const nint f_configTracker = 0x3B0;
         public const nint f_frameStabilityContainer = 0x3B8;
         public const nint f_dependencies = 0x3C0;
-        public const nint f_frameStablePlayback = 0x3D0;
-        public const nint f__config_k__BackingField = 0x3C8;
-        public const nint f_cursorHideEnabled = 0x3D8;
+        public const nint f_frameStablePlayback = 0x3D8;
+        public const nint f_hitsoundVolume = 0x3C8;
+        public const nint f__config_k__BackingField = 0x3D0;
+        public const nint f_cursorHideEnabled = 0x3E0;
     }
     public static class t_osu_Game_Rulesets_Osu_Edit_DrawableOsuEditorRuleset_OsuEditorPlayfield
     {
@@ -6407,7 +6408,8 @@ public static class osu_Game_Rulesets_Osu_dll
     }
     public static class t_osu_Game_Rulesets_Osu_Mods_OsuModFlashlight_OsuFlashlight
     {
-        public const nint f_followDelay = 0x8;
+        public const nint f_followDelay = 0x10;
+        public const nint f_activeSlider = 0x8;
     }
     public static class t_osu_Game_Rulesets_Osu_Mods_OsuModFreezeFrame
     {
@@ -9417,10 +9419,11 @@ public static class osu_Game_Rulesets_Osu_dll
         public const nint f_isDefault = 0x36D;
         public const nint f__textures_k__BackingField = 0x370;
         public const nint f__SpriteName_k__BackingField = 0x378;
-        public const nint f__source_k__BackingField = 0x380;
-        public const nint f__UsesFixedAnchor_k__BackingField = 0x388;
-        public const nint f_targetJudgement = 0x390;
-        public const nint f_targetResult = 0x398;
+        public const nint f__Opacity_k__BackingField = 0x380;
+        public const nint f__source_k__BackingField = 0x388;
+        public const nint f__UsesFixedAnchor_k__BackingField = 0x390;
+        public const nint f_targetJudgement = 0x398;
+        public const nint f_targetResult = 0x3A0;
     }
     public static class t_osu_Game_Rulesets_Osu_Objects_Drawables_SliderInputManager
     {
@@ -10098,16 +10101,17 @@ public static class osu_Game_Rulesets_Osu_dll
         public const nint f_Failed = 0x230;
         public const nint f_FailConditions = 0x238;
         public const nint f_Health = 0x240;
-        public const nint f__HasFailed_k__BackingField = 0x248;
-        public const nint f__DrainRate_k__BackingField = 0x268;
-        public const nint f__Beatmap_k__BackingField = 0x250;
-        public const nint f_DrainStartTime = 0x270;
-        public const nint f_DrainLenience = 0x278;
-        public const nint f_healthIncreases = 0x258;
-        public const nint f_gameplayEndTime = 0x280;
-        public const nint f_targetMinimumHealth = 0x288;
-        public const nint f_noDrainPeriodTracker = 0x260;
-        public const nint f_currentComboResult = 0x290;
+        public const nint f__HasFailed_k__BackingField = 0x250;
+        public const nint f__healthGraph_k__BackingField = 0x248;
+        public const nint f__DrainRate_k__BackingField = 0x270;
+        public const nint f__Beatmap_k__BackingField = 0x258;
+        public const nint f_DrainStartTime = 0x278;
+        public const nint f_DrainLenience = 0x280;
+        public const nint f_healthIncreases = 0x260;
+        public const nint f_gameplayEndTime = 0x288;
+        public const nint f_targetMinimumHealth = 0x290;
+        public const nint f_noDrainPeriodTracker = 0x268;
+        public const nint f_currentComboResult = 0x298;
     }
     public static class t_osu_Game_Rulesets_Osu_Scoring_OsuHitWindows
     {
@@ -10196,21 +10200,22 @@ public static class osu_Game_Rulesets_Osu_dll
         public const nint f_Failed = 0x230;
         public const nint f_FailConditions = 0x238;
         public const nint f_Health = 0x240;
-        public const nint f__HasFailed_k__BackingField = 0x248;
-        public const nint f__DrainRate_k__BackingField = 0x268;
-        public const nint f__Beatmap_k__BackingField = 0x250;
-        public const nint f_DrainStartTime = 0x270;
-        public const nint f_DrainLenience = 0x278;
-        public const nint f_healthIncreases = 0x258;
-        public const nint f_gameplayEndTime = 0x280;
-        public const nint f_targetMinimumHealth = 0x288;
-        public const nint f_noDrainPeriodTracker = 0x260;
-        public const nint f_OnIterationFail = 0x290;
-        public const nint f_OnIterationSuccess = 0x298;
-        public const nint f__HpMultiplierNormal_k__BackingField = 0x2A0;
-        public const nint f_lowestHpEver = 0x2A8;
-        public const nint f_lowestHpEnd = 0x2B0;
-        public const nint f_hpRecoveryAvailable = 0x2B8;
+        public const nint f__HasFailed_k__BackingField = 0x250;
+        public const nint f__healthGraph_k__BackingField = 0x248;
+        public const nint f__DrainRate_k__BackingField = 0x270;
+        public const nint f__Beatmap_k__BackingField = 0x258;
+        public const nint f_DrainStartTime = 0x278;
+        public const nint f_DrainLenience = 0x280;
+        public const nint f_healthIncreases = 0x260;
+        public const nint f_gameplayEndTime = 0x288;
+        public const nint f_targetMinimumHealth = 0x290;
+        public const nint f_noDrainPeriodTracker = 0x268;
+        public const nint f_OnIterationFail = 0x298;
+        public const nint f_OnIterationSuccess = 0x2A0;
+        public const nint f__HpMultiplierNormal_k__BackingField = 0x2A8;
+        public const nint f_lowestHpEver = 0x2B0;
+        public const nint f_lowestHpEnd = 0x2B8;
+        public const nint f_hpRecoveryAvailable = 0x2C0;
     }
     public static class t_osu_Game_Rulesets_Osu_Scoring_OsuLegacyHealthProcessor__EnumerateNestedHitObjects_d__2
     {
@@ -18938,7 +18943,7 @@ public static class osu_Game_Rulesets_Osu_dll
         public const nint f__Config_k__BackingField = 0x368;
         public const nint f_playfield = 0x370;
         public const nint f__Overlays_k__BackingField = 0x378;
-        public const nint f_audioContainer = 0x380;
+        public const nint f_gameplayMixer = 0x380;
         public const nint f__FrameStableComponents_k__BackingField = 0x388;
         public const nint f_Beatmap = 0x390;
         public const nint f__Mods_k__BackingField = 0x398;
@@ -18947,9 +18952,10 @@ public static class osu_Game_Rulesets_Osu_dll
         public const nint f_configTracker = 0x3B0;
         public const nint f_frameStabilityContainer = 0x3B8;
         public const nint f_dependencies = 0x3C0;
-        public const nint f_frameStablePlayback = 0x3D0;
-        public const nint f__config_k__BackingField = 0x3C8;
-        public const nint f_cursorHideEnabled = 0x3D8;
+        public const nint f_frameStablePlayback = 0x3D8;
+        public const nint f_hitsoundVolume = 0x3C8;
+        public const nint f__config_k__BackingField = 0x3D0;
+        public const nint f_cursorHideEnabled = 0x3E0;
     }
     public static class t_osu_Game_Rulesets_Osu_UI_LegacyHitPolicy
     {

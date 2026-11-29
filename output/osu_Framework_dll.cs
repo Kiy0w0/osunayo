@@ -412,26 +412,27 @@ public static class osu_Framework_dll
         public const nint f_activeMixers = 0xA0;
         public const nint f_globalTrackStore = 0xA8;
         public const nint f_globalSampleStore = 0xB0;
-        public const nint f_audioDevices = 0xB8;
+        public const nint f_sampleByteStore = 0xB8;
+        public const nint f_audioDevices = 0xC0;
     }
-    public static class t_osu_Framework_Audio_AudioManager___c__DisplayClass40_0
+    public static class t_osu_Framework_Audio_AudioManager___c__DisplayClass41_0
     {
         public const nint f___4__this = 0x8;
         public const nint f_trackStore = 0x10;
         public const nint f_sampleStore = 0x18;
     }
-    public static class t_osu_Framework_Audio_AudioManager___c__DisplayClass40_1
+    public static class t_osu_Framework_Audio_AudioManager___c__DisplayClass41_1
     {
         public const nint f_CS___8__locals1 = 0x8;
         public const nint f___9__6 = 0x10;
         public const nint f_token = 0x18;
     }
-    public static class t_osu_Framework_Audio_AudioManager___c__DisplayClass49_0
+    public static class t_osu_Framework_Audio_AudioManager___c__DisplayClass50_0
     {
         public const nint f_deviceName = 0x8;
         public const nint f___4__this = 0x10;
     }
-    public static class t_osu_Framework_Audio_AudioManager___c__DisplayClass51_0
+    public static class t_osu_Framework_Audio_AudioManager___c__DisplayClass52_0
     {
         public const nint f___4__this = 0x8;
         public const nint f_newDevices = 0x10;
@@ -7342,10 +7343,12 @@ public static class osu_Framework_dll
         public const nint f_padding = 0x2FC;
         public const nint f_relativeChildSize = 0x30C;
         public const nint f_relativeChildOffset = 0x314;
-        public const nint f_textFlow = 0x320;
-        public const nint f_cell = 0x328;
-        public const nint f_definition = 0x330;
-        public const nint f__parentFlowComponent_k__BackingField = 0x338;
+        public const nint f_InvalidateParentTable = 0x320;
+        public const nint f_textFlow = 0x328;
+        public const nint f_cell = 0x330;
+        public const nint f_definition = 0x338;
+        public const nint f_cellLayout = 0x340;
+        public const nint f__parentFlowComponent_k__BackingField = 0x348;
     }
     public static class t_osu_Framework_Graphics_Containers_Markdown_MarkdownTextFlowContainer
     {
@@ -7458,7 +7461,7 @@ public static class osu_Framework_dll
         public const nint f_iconFactories = 0x358;
         public const nint f__parentTextComponent_k__BackingField = 0x360;
     }
-    public static class t_osu_Framework_Graphics_Containers_Markdown_MarkdownTextFlowContainer___c__DisplayClass21_0
+    public static class t_osu_Framework_Graphics_Containers_Markdown_MarkdownTextFlowContainer___c__DisplayClass23_0
     {
         public const nint f___4__this = 0x8;
         public const nint f_hasBold = 0x10;
@@ -11682,27 +11685,29 @@ public static class osu_Framework_dll
     public static class t_osu_Framework_Graphics_OpenGL_Buffers_GLFrameBuffer_FrameBufferTexture
     {
         public const nint f_Renderer = 0x8;
+        public const nint f_filteringMode = 0x38;
+        public const nint f_pixelFormat = 0x3C;
         public const nint f_uploadQueue = 0x10;
-        public const nint f__Width_k__BackingField = 0x38;
-        public const nint f__Height_k__BackingField = 0x3C;
-        public const nint f__Available_k__BackingField = 0x5C;
+        public const nint f__Width_k__BackingField = 0x40;
+        public const nint f__Height_k__BackingField = 0x44;
+        public const nint f__Available_k__BackingField = 0x64;
         public const nint f__osu_Framework_Graphics_Rendering_INativeTexture_TotalBindCount_k__BackingField = 0x30;
-        public const nint f__BypassTextureUploadQueueing_k__BackingField = 0x5D;
-        public const nint f__InternalFormat_k__BackingField = 0x40;
-        public const nint f__PixelFormat_k__BackingField = 0x44;
-        public const nint f__PixelType_k__BackingField = 0x48;
-        public const nint f_internalWidth = 0x4C;
-        public const nint f_internalHeight = 0x50;
-        public const nint f_manualMipmaps = 0x5E;
+        public const nint f__BypassTextureUploadQueueing_k__BackingField = 0x65;
+        public const nint f__InternalFormat_k__BackingField = 0x48;
+        public const nint f__InternalFilteringMode_k__BackingField = 0x4C;
+        public const nint f__PixelFormat_k__BackingField = 0x50;
+        public const nint f__PixelType_k__BackingField = 0x54;
+        public const nint f_internalWidth = 0x58;
+        public const nint f_internalHeight = 0x5C;
+        public const nint f_manualMipmaps = 0x66;
         public const nint f_uploadedRegions = 0x18;
-        public const nint f_filteringMode = 0x54;
-        public const nint f_isDisposed = 0x5F;
+        public const nint f_isDisposed = 0x67;
         public const nint f_levelMemoryUsage = 0x20;
         public const nint f_memoryLease = 0x28;
-        public const nint f_textureId = 0x58;
-        public const nint f__IsQueuedForUpload_k__BackingField = 0x60;
-        public const nint f_mipLevel = 0x64;
-        public const nint f_initialisationColour = 0x6C;
+        public const nint f_textureId = 0x60;
+        public const nint f__IsQueuedForUpload_k__BackingField = 0x68;
+        public const nint f_mipLevel = 0x6C;
+        public const nint f_initialisationColour = 0x74;
     }
     public static class t_osu_Framework_Graphics_OpenGL_Buffers_GLLinearBuffer_1
     {
@@ -11917,55 +11922,59 @@ public static class osu_Framework_dll
     public static class t_osu_Framework_Graphics_OpenGL_Textures_GLTexture
     {
         public const nint f_Renderer = 0x8;
+        public const nint f_filteringMode = 0x38;
+        public const nint f_pixelFormat = 0x3C;
         public const nint f_uploadQueue = 0x10;
-        public const nint f__Width_k__BackingField = 0x38;
-        public const nint f__Height_k__BackingField = 0x3C;
-        public const nint f__Available_k__BackingField = 0x5C;
+        public const nint f__Width_k__BackingField = 0x40;
+        public const nint f__Height_k__BackingField = 0x44;
+        public const nint f__Available_k__BackingField = 0x64;
         public const nint f__osu_Framework_Graphics_Rendering_INativeTexture_TotalBindCount_k__BackingField = 0x30;
-        public const nint f__BypassTextureUploadQueueing_k__BackingField = 0x5D;
-        public const nint f__InternalFormat_k__BackingField = 0x40;
-        public const nint f__PixelFormat_k__BackingField = 0x44;
-        public const nint f__PixelType_k__BackingField = 0x48;
-        public const nint f_internalWidth = 0x4C;
-        public const nint f_internalHeight = 0x50;
-        public const nint f_manualMipmaps = 0x5E;
+        public const nint f__BypassTextureUploadQueueing_k__BackingField = 0x65;
+        public const nint f__InternalFormat_k__BackingField = 0x48;
+        public const nint f__InternalFilteringMode_k__BackingField = 0x4C;
+        public const nint f__PixelFormat_k__BackingField = 0x50;
+        public const nint f__PixelType_k__BackingField = 0x54;
+        public const nint f_internalWidth = 0x58;
+        public const nint f_internalHeight = 0x5C;
+        public const nint f_manualMipmaps = 0x66;
         public const nint f_uploadedRegions = 0x18;
-        public const nint f_filteringMode = 0x54;
-        public const nint f_isDisposed = 0x5F;
+        public const nint f_isDisposed = 0x67;
         public const nint f_levelMemoryUsage = 0x20;
         public const nint f_memoryLease = 0x28;
-        public const nint f_textureId = 0x58;
-        public const nint f__IsQueuedForUpload_k__BackingField = 0x60;
-        public const nint f_mipLevel = 0x64;
-        public const nint f_initialisationColour = 0x6C;
+        public const nint f_textureId = 0x60;
+        public const nint f__IsQueuedForUpload_k__BackingField = 0x68;
+        public const nint f_mipLevel = 0x6C;
+        public const nint f_initialisationColour = 0x74;
     }
     public static class t_osu_Framework_Graphics_OpenGL_Textures_GLVideoTexture
     {
         public const nint f_Renderer = 0x8;
+        public const nint f_filteringMode = 0x38;
+        public const nint f_pixelFormat = 0x3C;
         public const nint f_uploadQueue = 0x10;
-        public const nint f__Width_k__BackingField = 0x38;
-        public const nint f__Height_k__BackingField = 0x3C;
-        public const nint f__Available_k__BackingField = 0x5C;
+        public const nint f__Width_k__BackingField = 0x40;
+        public const nint f__Height_k__BackingField = 0x44;
+        public const nint f__Available_k__BackingField = 0x64;
         public const nint f__osu_Framework_Graphics_Rendering_INativeTexture_TotalBindCount_k__BackingField = 0x30;
-        public const nint f__BypassTextureUploadQueueing_k__BackingField = 0x5D;
-        public const nint f__InternalFormat_k__BackingField = 0x40;
-        public const nint f__PixelFormat_k__BackingField = 0x44;
-        public const nint f__PixelType_k__BackingField = 0x48;
-        public const nint f_internalWidth = 0x4C;
-        public const nint f_internalHeight = 0x50;
-        public const nint f_manualMipmaps = 0x5E;
+        public const nint f__BypassTextureUploadQueueing_k__BackingField = 0x65;
+        public const nint f__InternalFormat_k__BackingField = 0x48;
+        public const nint f__InternalFilteringMode_k__BackingField = 0x4C;
+        public const nint f__PixelFormat_k__BackingField = 0x50;
+        public const nint f__PixelType_k__BackingField = 0x54;
+        public const nint f_internalWidth = 0x58;
+        public const nint f_internalHeight = 0x5C;
+        public const nint f_manualMipmaps = 0x66;
         public const nint f_uploadedRegions = 0x18;
-        public const nint f_filteringMode = 0x54;
-        public const nint f_isDisposed = 0x5F;
+        public const nint f_isDisposed = 0x67;
         public const nint f_levelMemoryUsage = 0x20;
         public const nint f_memoryLease = 0x28;
-        public const nint f_textureId = 0x58;
-        public const nint f__IsQueuedForUpload_k__BackingField = 0x60;
-        public const nint f_mipLevel = 0x64;
-        public const nint f_initialisationColour = 0x6C;
-        public const nint f__TextureIds_k__BackingField = 0x88;
-        public const nint f_memoryLease_1 = 0x80;
-        public const nint f_textureSize = 0x8C;
+        public const nint f_textureId = 0x60;
+        public const nint f__IsQueuedForUpload_k__BackingField = 0x68;
+        public const nint f_mipLevel = 0x6C;
+        public const nint f_initialisationColour = 0x74;
+        public const nint f__TextureIds_k__BackingField = 0x90;
+        public const nint f_memoryLease_1 = 0x88;
+        public const nint f_textureSize = 0x94;
     }
     public static class t_osu_Framework_Graphics_Performance_FrameStatisticsDisplay
     {
@@ -13432,11 +13441,13 @@ public static class osu_Framework_dll
         public const nint f__Texture_k__BackingField = 0x8;
         public const nint f_nativeTexture = 0x10;
         public const nint f_renderer = 0x18;
-        public const nint f_isDisposed = 0x20;
-        public const nint f_formats = 0x28;
-        public const nint f_textureFormat = 0x30;
-        public const nint f_filteringMode = 0x38;
-        public const nint f_size = 0x40;
+        public const nint f_textureFormat = 0x20;
+        public const nint f_filteringMode = 0x24;
+        public const nint f_isDisposed = 0x28;
+        public const nint f_formats = 0x30;
+        public const nint f_nativeTextureFormat = 0x38;
+        public const nint f_nativeFilteringMode = 0x40;
+        public const nint f_size = 0x48;
     }
     public static class t_osu_Framework_Graphics_Rendering_Deferred_DeferredFrameBuffer_DeferredFrameBufferTexture
     {
@@ -24274,29 +24285,33 @@ public static class osu_Framework_dll
         public const nint f_uploadQueue = 0x8;
         public const nint f__Width_k__BackingField = 0x48;
         public const nint f__Height_k__BackingField = 0x4C;
-        public const nint f__Available_k__BackingField = 0x54;
+        public const nint f__Available_k__BackingField = 0x5C;
         public const nint f__osu_Framework_Graphics_Rendering_INativeTexture_TotalBindCount_k__BackingField = 0x38;
-        public const nint f__BypassTextureUploadQueueing_k__BackingField = 0x55;
-        public const nint f_manualMipmaps = 0x56;
+        public const nint f__BypassTextureUploadQueueing_k__BackingField = 0x5D;
+        public const nint f_manualMipmaps = 0x5E;
         public const nint f_uploadedRegions = 0x10;
+        public const nint f_filteringMode = 0x50;
+        public const nint f_pixelFormat = 0x54;
         public const nint f__BindCount_k__BackingField = 0x40;
         public const nint f_Renderer = 0x18;
-        public const nint f_isDisposed = 0x57;
+        public const nint f_isDisposed = 0x5F;
         public const nint f_levelMemoryUsage = 0x20;
         public const nint f_memoryLease = 0x28;
         public const nint f_resourcesArray = 0x30;
-        public const nint f__IsQueuedForUpload_k__BackingField = 0x58;
-        public const nint f_maximumUploadedLod = 0x50;
-        public const nint f_filteringMode = 0x60;
-        public const nint f_textureFormat = 0x68;
-        public const nint f_initialisationColour = 0x70;
-        public const nint f_mipLevel = 0x84;
+        public const nint f__IsQueuedForUpload_k__BackingField = 0x60;
+        public const nint f_maximumUploadedLod = 0x58;
+        public const nint f_nativeFilteringMode = 0x68;
+        public const nint f_nativePixelFormat = 0x70;
+        public const nint f_initialisationColour = 0x78;
+        public const nint f_mipLevel = 0x8C;
     }
     public static class t_osu_Framework_Graphics_Veldrid_Buffers_VeldridIndexBuffer
     {
-        public const nint f__Buffer_k__BackingField = 0x8;
-        public const nint f__Layout_k__BackingField = 0x10;
-        public const nint f__VertexCapacity_k__BackingField = 0x14;
+        public const nint f_renderer = 0x8;
+        public const nint f__Buffer_k__BackingField = 0x10;
+        public const nint f__Layout_k__BackingField = 0x18;
+        public const nint f__VertexCapacity_k__BackingField = 0x1C;
+        public const nint f_isDisposed = 0x20;
     }
     public static class t_osu_Framework_Graphics_Veldrid_Buffers_VeldridMetalVertexBuffer_1
     {
@@ -24325,6 +24340,7 @@ public static class osu_Framework_dll
         public const nint f_memoryLease = 0x18;
         public const nint f_set = 0x20;
         public const nint f_data = 0x28;
+        public const nint f__IsDisposed_k__BackingField = 0x30;
     }
     public static class t_osu_Framework_Graphics_Veldrid_Buffers_VeldridUniformBuffer_1
     {
@@ -24418,55 +24434,61 @@ public static class osu_Framework_dll
         public const nint f_uploadQueue = 0x8;
         public const nint f__Width_k__BackingField = 0x48;
         public const nint f__Height_k__BackingField = 0x4C;
-        public const nint f__Available_k__BackingField = 0x54;
+        public const nint f__Available_k__BackingField = 0x5C;
         public const nint f__osu_Framework_Graphics_Rendering_INativeTexture_TotalBindCount_k__BackingField = 0x38;
-        public const nint f__BypassTextureUploadQueueing_k__BackingField = 0x55;
-        public const nint f_manualMipmaps = 0x56;
+        public const nint f__BypassTextureUploadQueueing_k__BackingField = 0x5D;
+        public const nint f_manualMipmaps = 0x5E;
         public const nint f_uploadedRegions = 0x10;
+        public const nint f_filteringMode = 0x50;
+        public const nint f_pixelFormat = 0x54;
         public const nint f__BindCount_k__BackingField = 0x40;
         public const nint f_Renderer = 0x18;
-        public const nint f_isDisposed = 0x57;
+        public const nint f_isDisposed = 0x5F;
         public const nint f_levelMemoryUsage = 0x20;
         public const nint f_memoryLease = 0x28;
         public const nint f_resourcesArray = 0x30;
-        public const nint f__IsQueuedForUpload_k__BackingField = 0x58;
-        public const nint f_maximumUploadedLod = 0x50;
-        public const nint f_filteringMode = 0x60;
-        public const nint f_textureFormat = 0x68;
-        public const nint f_initialisationColour = 0x70;
-        public const nint f_mipLevel = 0x84;
+        public const nint f__IsQueuedForUpload_k__BackingField = 0x60;
+        public const nint f_maximumUploadedLod = 0x58;
+        public const nint f_nativeFilteringMode = 0x68;
+        public const nint f_nativePixelFormat = 0x70;
+        public const nint f_initialisationColour = 0x78;
+        public const nint f_mipLevel = 0x8C;
     }
     public static class t_osu_Framework_Graphics_Veldrid_Textures_VeldridTextureResources
     {
         public const nint f_Texture = 0x8;
-        public const nint f_sampler = 0x10;
-        public const nint f__Set_k__BackingField = 0x18;
+        public const nint f_renderer = 0x10;
+        public const nint f_sampler = 0x18;
+        public const nint f__Set_k__BackingField = 0x20;
+        public const nint f_isDisposed = 0x28;
     }
     public static class t_osu_Framework_Graphics_Veldrid_Textures_VeldridVideoTexture
     {
         public const nint f_uploadQueue = 0x8;
         public const nint f__Width_k__BackingField = 0x48;
         public const nint f__Height_k__BackingField = 0x4C;
-        public const nint f__Available_k__BackingField = 0x54;
+        public const nint f__Available_k__BackingField = 0x5C;
         public const nint f__osu_Framework_Graphics_Rendering_INativeTexture_TotalBindCount_k__BackingField = 0x38;
-        public const nint f__BypassTextureUploadQueueing_k__BackingField = 0x55;
-        public const nint f_manualMipmaps = 0x56;
+        public const nint f__BypassTextureUploadQueueing_k__BackingField = 0x5D;
+        public const nint f_manualMipmaps = 0x5E;
         public const nint f_uploadedRegions = 0x10;
+        public const nint f_filteringMode = 0x50;
+        public const nint f_pixelFormat = 0x54;
         public const nint f__BindCount_k__BackingField = 0x40;
         public const nint f_Renderer = 0x18;
-        public const nint f_isDisposed = 0x57;
+        public const nint f_isDisposed = 0x5F;
         public const nint f_levelMemoryUsage = 0x20;
         public const nint f_memoryLease = 0x28;
         public const nint f_resourcesArray = 0x30;
-        public const nint f__IsQueuedForUpload_k__BackingField = 0x58;
-        public const nint f_maximumUploadedLod = 0x50;
-        public const nint f_filteringMode = 0x60;
-        public const nint f_textureFormat = 0x68;
-        public const nint f_initialisationColour = 0x70;
-        public const nint f_mipLevel = 0x84;
-        public const nint f_resourceList = 0x90;
-        public const nint f_memoryLease_1 = 0x98;
-        public const nint f_textureSize = 0xA0;
+        public const nint f__IsQueuedForUpload_k__BackingField = 0x60;
+        public const nint f_maximumUploadedLod = 0x58;
+        public const nint f_nativeFilteringMode = 0x68;
+        public const nint f_nativePixelFormat = 0x70;
+        public const nint f_initialisationColour = 0x78;
+        public const nint f_mipLevel = 0x8C;
+        public const nint f_resourceList = 0x98;
+        public const nint f_memoryLease_1 = 0xA0;
+        public const nint f_textureSize = 0xA8;
     }
     public static class t_osu_Framework_Graphics_Veldrid_VeldridDevice
     {
@@ -26707,6 +26729,936 @@ public static class osu_Framework_dll
         public const nint f__propertyInfo_5__2 = 0x10;
         public const nint f__fieldInfo_5__3 = 0x18;
     }
+    public static class t_osu_Framework_Graphics_Visualisation_TextureInspector
+    {
+        public const nint f__TransformDelay_k__BackingField = 0x10;
+        public const nint f__RemoveCompletedTransforms_k__BackingField = 0x20;
+        public const nint f_lastUpdateTransformsTime = 0x18;
+        public const nint f_targetGroupingTrackers = 0x8;
+        public const nint f__renderer_k__BackingField = 0x28;
+        public const nint f__IsDisposed_k__BackingField = 0x140;
+        public const nint f_unbindComplete = 0x141;
+        public const nint f_loadState = 0x100;
+        public const nint f__LoadThread_k__BackingField = 0x30;
+        public const nint f_LoadLock = 0x38;
+        public const nint f__ChildID_k__BackingField = 0xE0;
+        public const nint f__IsAlive_k__BackingField = 0x142;
+        public const nint f_depth = 0x104;
+        public const nint f_OnUpdate = 0x40;
+        public const nint f_OnLoadComplete = 0x48;
+        public const nint f_Invalidated = 0x50;
+        public const nint f_OnDispose = 0x58;
+        public const nint f_OnUnbindAllBindables = 0x60;
+        public const nint f_scheduler = 0x68;
+        public const nint f_x = 0x108;
+        public const nint f_y = 0x10C;
+        public const nint f_relativePositionAxes = 0x110;
+        public const nint f_width = 0x114;
+        public const nint f_height = 0x118;
+        public const nint f_relativeSizeAxes = 0x11C;
+        public const nint f_drawSizeBacking = 0x70;
+        public const nint f_bypassAutoSizeAxes = 0x120;
+        public const nint f_bypassAutoSizeAdditionalAxes = 0x124;
+        public const nint f_fillAspectRatio = 0x128;
+        public const nint f_fillMode = 0x12C;
+        public const nint f_rotation = 0x130;
+        public const nint f_origin = 0x134;
+        public const nint f_anchor = 0x138;
+        public const nint f_alpha = 0x13C;
+        public const nint f_alwaysPresent = 0x143;
+        public const nint f_customClock = 0x78;
+        public const nint f_clock = 0x80;
+        public const nint f_ProcessCustomClock = 0x144;
+        public const nint f_lifetimeStart = 0xE8;
+        public const nint f_lifetimeEnd = 0xF0;
+        public const nint f_LifetimeChanged = 0x88;
+        public const nint f_parent = 0x90;
+        public const nint f_proxy = 0x98;
+        public const nint f__IsMaskedAway_k__BackingField = 0x145;
+        public const nint f_maskingBacking = 0xA0;
+        public const nint f_screenSpaceDrawQuadBacking = 0xA8;
+        public const nint f_drawInfoBacking = 0xB0;
+        public const nint f_drawColourInfoBacking = 0xB8;
+        public const nint f_requiredParentSizeToFitBacking = 0xC0;
+        public const nint f_layoutList = 0xC8;
+        public const nint f__InvalidationID_k__BackingField = 0xF8;
+        public const nint f_drawNodes = 0xD0;
+        public const nint f__RequestsNonPositionalInput_k__BackingField = 0x146;
+        public const nint f__RequestsPositionalInput_k__BackingField = 0x147;
+        public const nint f_RequestsNonPositionalInputSubTree = 0x148;
+        public const nint f_RequestsPositionalInputSubTree = 0x149;
+        public const nint f__HasFocus_k__BackingField = 0x14A;
+        public const nint f__IsHovered_k__BackingField = 0x14B;
+        public const nint f__IsDragged_k__BackingField = 0x14C;
+        public const nint f_Name = 0xD8;
+        public const nint f_lastMaskingBounds = 0x150;
+        public const nint f_margin = 0x164;
+        public const nint f_scale = 0x174;
+        public const nint f_shear = 0x17C;
+        public const nint f_customOrigin = 0x184;
+        public const nint f_customRelativeAnchorPosition = 0x18C;
+        public const nint f_colour = 0x194;
+        public const nint f_blending = 0x1D8;
+        public const nint f_invalidationList = 0x1F0;
+        public const nint f__Dependencies_k__BackingField = 0x200;
+        public const nint f_disposalCancellationSource = 0x208;
+        public const nint f_loadingComponents = 0x210;
+        public const nint f_ChildBecameAlive = 0x218;
+        public const nint f_ChildDied = 0x220;
+        public const nint f_ChildDepthChanged = 0x228;
+        public const nint f_internalChildren = 0x230;
+        public const nint f_aliveInternalChildren = 0x238;
+        public const nint f_currentChildID = 0x268;
+        public const nint f_schedulerAfterChildren = 0x240;
+        public const nint f_childMaskingBoundsBacking = 0x248;
+        public const nint f_hasCustomDrawNode = 0x28C;
+        public const nint f__Shader_k__BackingField = 0x250;
+        public const nint f_forceLocalVertexBatch = 0x28D;
+        public const nint f_masking = 0x28E;
+        public const nint f_maskingSmoothness = 0x270;
+        public const nint f_cornerRadius = 0x274;
+        public const nint f_cornerExponent = 0x278;
+        public const nint f_borderThickness = 0x27C;
+        public const nint f_autoSizeAxes = 0x280;
+        public const nint f__AutoSizeDuration_k__BackingField = 0x284;
+        public const nint f__AutoSizeEasing_k__BackingField = 0x288;
+        public const nint f_OnAutoSize = 0x258;
+        public const nint f_childrenSizeDependencies = 0x260;
+        public const nint f_isComputingChildrenSizeDependencies = 0x28F;
+        public const nint f_borderColour = 0x290;
+        public const nint f_edgeEffect = 0x2D4;
+        public const nint f_padding = 0x2FC;
+        public const nint f_relativeChildSize = 0x30C;
+        public const nint f_relativeChildOffset = 0x314;
+        public const nint f_enumeratorVersion = 0x330;
+        public const nint f_internalChildrenAsT = 0x320;
+        public const nint f_aliveInternalChildrenAsT = 0x328;
+        public const nint f_State = 0x338;
+        public const nint f_didInitialHide = 0x340;
+        public const nint f_channelSelector = 0x348;
+        public const nint f_preview = 0x350;
+        public const nint f_previewContainer = 0x358;
+        public const nint f_interactiveContainer = 0x360;
+        public const nint f_textureInfo = 0x368;
+        public const nint f_pixelsOutline = 0x370;
+    }
+    public static class t_osu_Framework_Graphics_Visualisation_TextureInspector_ChannelTabControl
+    {
+        public const nint f__TransformDelay_k__BackingField = 0x10;
+        public const nint f__RemoveCompletedTransforms_k__BackingField = 0x20;
+        public const nint f_lastUpdateTransformsTime = 0x18;
+        public const nint f_targetGroupingTrackers = 0x8;
+        public const nint f__renderer_k__BackingField = 0x28;
+        public const nint f__IsDisposed_k__BackingField = 0x140;
+        public const nint f_unbindComplete = 0x141;
+        public const nint f_loadState = 0x100;
+        public const nint f__LoadThread_k__BackingField = 0x30;
+        public const nint f_LoadLock = 0x38;
+        public const nint f__ChildID_k__BackingField = 0xE0;
+        public const nint f__IsAlive_k__BackingField = 0x142;
+        public const nint f_depth = 0x104;
+        public const nint f_OnUpdate = 0x40;
+        public const nint f_OnLoadComplete = 0x48;
+        public const nint f_Invalidated = 0x50;
+        public const nint f_OnDispose = 0x58;
+        public const nint f_OnUnbindAllBindables = 0x60;
+        public const nint f_scheduler = 0x68;
+        public const nint f_x = 0x108;
+        public const nint f_y = 0x10C;
+        public const nint f_relativePositionAxes = 0x110;
+        public const nint f_width = 0x114;
+        public const nint f_height = 0x118;
+        public const nint f_relativeSizeAxes = 0x11C;
+        public const nint f_drawSizeBacking = 0x70;
+        public const nint f_bypassAutoSizeAxes = 0x120;
+        public const nint f_bypassAutoSizeAdditionalAxes = 0x124;
+        public const nint f_fillAspectRatio = 0x128;
+        public const nint f_fillMode = 0x12C;
+        public const nint f_rotation = 0x130;
+        public const nint f_origin = 0x134;
+        public const nint f_anchor = 0x138;
+        public const nint f_alpha = 0x13C;
+        public const nint f_alwaysPresent = 0x143;
+        public const nint f_customClock = 0x78;
+        public const nint f_clock = 0x80;
+        public const nint f_ProcessCustomClock = 0x144;
+        public const nint f_lifetimeStart = 0xE8;
+        public const nint f_lifetimeEnd = 0xF0;
+        public const nint f_LifetimeChanged = 0x88;
+        public const nint f_parent = 0x90;
+        public const nint f_proxy = 0x98;
+        public const nint f__IsMaskedAway_k__BackingField = 0x145;
+        public const nint f_maskingBacking = 0xA0;
+        public const nint f_screenSpaceDrawQuadBacking = 0xA8;
+        public const nint f_drawInfoBacking = 0xB0;
+        public const nint f_drawColourInfoBacking = 0xB8;
+        public const nint f_requiredParentSizeToFitBacking = 0xC0;
+        public const nint f_layoutList = 0xC8;
+        public const nint f__InvalidationID_k__BackingField = 0xF8;
+        public const nint f_drawNodes = 0xD0;
+        public const nint f__RequestsNonPositionalInput_k__BackingField = 0x146;
+        public const nint f__RequestsPositionalInput_k__BackingField = 0x147;
+        public const nint f_RequestsNonPositionalInputSubTree = 0x148;
+        public const nint f_RequestsPositionalInputSubTree = 0x149;
+        public const nint f__HasFocus_k__BackingField = 0x14A;
+        public const nint f__IsHovered_k__BackingField = 0x14B;
+        public const nint f__IsDragged_k__BackingField = 0x14C;
+        public const nint f_Name = 0xD8;
+        public const nint f_lastMaskingBounds = 0x150;
+        public const nint f_margin = 0x164;
+        public const nint f_scale = 0x174;
+        public const nint f_shear = 0x17C;
+        public const nint f_customOrigin = 0x184;
+        public const nint f_customRelativeAnchorPosition = 0x18C;
+        public const nint f_colour = 0x194;
+        public const nint f_blending = 0x1D8;
+        public const nint f_invalidationList = 0x1F0;
+        public const nint f__Dependencies_k__BackingField = 0x200;
+        public const nint f_disposalCancellationSource = 0x208;
+        public const nint f_loadingComponents = 0x210;
+        public const nint f_ChildBecameAlive = 0x218;
+        public const nint f_ChildDied = 0x220;
+        public const nint f_ChildDepthChanged = 0x228;
+        public const nint f_internalChildren = 0x230;
+        public const nint f_aliveInternalChildren = 0x238;
+        public const nint f_currentChildID = 0x268;
+        public const nint f_schedulerAfterChildren = 0x240;
+        public const nint f_childMaskingBoundsBacking = 0x248;
+        public const nint f_hasCustomDrawNode = 0x28C;
+        public const nint f__Shader_k__BackingField = 0x250;
+        public const nint f_forceLocalVertexBatch = 0x28D;
+        public const nint f_masking = 0x28E;
+        public const nint f_maskingSmoothness = 0x270;
+        public const nint f_cornerRadius = 0x274;
+        public const nint f_cornerExponent = 0x278;
+        public const nint f_borderThickness = 0x27C;
+        public const nint f_autoSizeAxes = 0x280;
+        public const nint f__AutoSizeDuration_k__BackingField = 0x284;
+        public const nint f__AutoSizeEasing_k__BackingField = 0x288;
+        public const nint f_OnAutoSize = 0x258;
+        public const nint f_childrenSizeDependencies = 0x260;
+        public const nint f_isComputingChildrenSizeDependencies = 0x28F;
+        public const nint f_borderColour = 0x290;
+        public const nint f_edgeEffect = 0x2D4;
+        public const nint f_padding = 0x2FC;
+        public const nint f_relativeChildSize = 0x30C;
+        public const nint f_relativeChildOffset = 0x314;
+        public const nint f_current = 0x320;
+        public const nint f_items = 0x328;
+        public const nint f__AutoSort_k__BackingField = 0x354;
+        public const nint f_Dropdown = 0x330;
+        public const nint f_TabContainer = 0x338;
+        public const nint f__SelectedTab_k__BackingField = 0x340;
+        public const nint f__SelectFirstTabByDefault_k__BackingField = 0x355;
+        public const nint f__IsSwitchable_k__BackingField = 0x356;
+        public const nint f__SwitchTabOnRemove_k__BackingField = 0x357;
+        public const nint f_depthCounter = 0x350;
+        public const nint f_tabMap = 0x348;
+        public const nint f_firstSelection = 0x358;
+    }
+    public static class t_osu_Framework_Graphics_Visualisation_TextureInspector_ChannelTabControl_ChannelTabItem
+    {
+        public const nint f__TransformDelay_k__BackingField = 0x10;
+        public const nint f__RemoveCompletedTransforms_k__BackingField = 0x20;
+        public const nint f_lastUpdateTransformsTime = 0x18;
+        public const nint f_targetGroupingTrackers = 0x8;
+        public const nint f__renderer_k__BackingField = 0x28;
+        public const nint f__IsDisposed_k__BackingField = 0x140;
+        public const nint f_unbindComplete = 0x141;
+        public const nint f_loadState = 0x100;
+        public const nint f__LoadThread_k__BackingField = 0x30;
+        public const nint f_LoadLock = 0x38;
+        public const nint f__ChildID_k__BackingField = 0xE0;
+        public const nint f__IsAlive_k__BackingField = 0x142;
+        public const nint f_depth = 0x104;
+        public const nint f_OnUpdate = 0x40;
+        public const nint f_OnLoadComplete = 0x48;
+        public const nint f_Invalidated = 0x50;
+        public const nint f_OnDispose = 0x58;
+        public const nint f_OnUnbindAllBindables = 0x60;
+        public const nint f_scheduler = 0x68;
+        public const nint f_x = 0x108;
+        public const nint f_y = 0x10C;
+        public const nint f_relativePositionAxes = 0x110;
+        public const nint f_width = 0x114;
+        public const nint f_height = 0x118;
+        public const nint f_relativeSizeAxes = 0x11C;
+        public const nint f_drawSizeBacking = 0x70;
+        public const nint f_bypassAutoSizeAxes = 0x120;
+        public const nint f_bypassAutoSizeAdditionalAxes = 0x124;
+        public const nint f_fillAspectRatio = 0x128;
+        public const nint f_fillMode = 0x12C;
+        public const nint f_rotation = 0x130;
+        public const nint f_origin = 0x134;
+        public const nint f_anchor = 0x138;
+        public const nint f_alpha = 0x13C;
+        public const nint f_alwaysPresent = 0x143;
+        public const nint f_customClock = 0x78;
+        public const nint f_clock = 0x80;
+        public const nint f_ProcessCustomClock = 0x144;
+        public const nint f_lifetimeStart = 0xE8;
+        public const nint f_lifetimeEnd = 0xF0;
+        public const nint f_LifetimeChanged = 0x88;
+        public const nint f_parent = 0x90;
+        public const nint f_proxy = 0x98;
+        public const nint f__IsMaskedAway_k__BackingField = 0x145;
+        public const nint f_maskingBacking = 0xA0;
+        public const nint f_screenSpaceDrawQuadBacking = 0xA8;
+        public const nint f_drawInfoBacking = 0xB0;
+        public const nint f_drawColourInfoBacking = 0xB8;
+        public const nint f_requiredParentSizeToFitBacking = 0xC0;
+        public const nint f_layoutList = 0xC8;
+        public const nint f__InvalidationID_k__BackingField = 0xF8;
+        public const nint f_drawNodes = 0xD0;
+        public const nint f__RequestsNonPositionalInput_k__BackingField = 0x146;
+        public const nint f__RequestsPositionalInput_k__BackingField = 0x147;
+        public const nint f_RequestsNonPositionalInputSubTree = 0x148;
+        public const nint f_RequestsPositionalInputSubTree = 0x149;
+        public const nint f__HasFocus_k__BackingField = 0x14A;
+        public const nint f__IsHovered_k__BackingField = 0x14B;
+        public const nint f__IsDragged_k__BackingField = 0x14C;
+        public const nint f_Name = 0xD8;
+        public const nint f_lastMaskingBounds = 0x150;
+        public const nint f_margin = 0x164;
+        public const nint f_scale = 0x174;
+        public const nint f_shear = 0x17C;
+        public const nint f_customOrigin = 0x184;
+        public const nint f_customRelativeAnchorPosition = 0x18C;
+        public const nint f_colour = 0x194;
+        public const nint f_blending = 0x1D8;
+        public const nint f_invalidationList = 0x1F0;
+        public const nint f__Dependencies_k__BackingField = 0x200;
+        public const nint f_disposalCancellationSource = 0x208;
+        public const nint f_loadingComponents = 0x210;
+        public const nint f_ChildBecameAlive = 0x218;
+        public const nint f_ChildDied = 0x220;
+        public const nint f_ChildDepthChanged = 0x228;
+        public const nint f_internalChildren = 0x230;
+        public const nint f_aliveInternalChildren = 0x238;
+        public const nint f_currentChildID = 0x268;
+        public const nint f_schedulerAfterChildren = 0x240;
+        public const nint f_childMaskingBoundsBacking = 0x248;
+        public const nint f_hasCustomDrawNode = 0x28C;
+        public const nint f__Shader_k__BackingField = 0x250;
+        public const nint f_forceLocalVertexBatch = 0x28D;
+        public const nint f_masking = 0x28E;
+        public const nint f_maskingSmoothness = 0x270;
+        public const nint f_cornerRadius = 0x274;
+        public const nint f_cornerExponent = 0x278;
+        public const nint f_borderThickness = 0x27C;
+        public const nint f_autoSizeAxes = 0x280;
+        public const nint f__AutoSizeDuration_k__BackingField = 0x284;
+        public const nint f__AutoSizeEasing_k__BackingField = 0x288;
+        public const nint f_OnAutoSize = 0x258;
+        public const nint f_childrenSizeDependencies = 0x260;
+        public const nint f_isComputingChildrenSizeDependencies = 0x28F;
+        public const nint f_borderColour = 0x290;
+        public const nint f_edgeEffect = 0x2D4;
+        public const nint f_padding = 0x2FC;
+        public const nint f_relativeChildSize = 0x30C;
+        public const nint f_relativeChildOffset = 0x314;
+        public const nint f_enumeratorVersion = 0x330;
+        public const nint f_internalChildrenAsT = 0x320;
+        public const nint f_aliveInternalChildrenAsT = 0x328;
+        public const nint f_action = 0x338;
+        public const nint f_Enabled = 0x340;
+        public const nint f_ActivationRequested = 0x348;
+        public const nint f_PinnedChanged = 0x350;
+        public const nint f_Active = 0x358;
+        public const nint f_Value = 0x360;
+        public const nint f_pinned = 0x368;
+        public const nint f_highlight = 0x370;
+    }
+    public static class t_osu_Framework_Graphics_Visualisation_TextureInspector_Checkerboard
+    {
+        public const nint f__TransformDelay_k__BackingField = 0x10;
+        public const nint f__RemoveCompletedTransforms_k__BackingField = 0x20;
+        public const nint f_lastUpdateTransformsTime = 0x18;
+        public const nint f_targetGroupingTrackers = 0x8;
+        public const nint f__renderer_k__BackingField = 0x28;
+        public const nint f__IsDisposed_k__BackingField = 0x140;
+        public const nint f_unbindComplete = 0x141;
+        public const nint f_loadState = 0x100;
+        public const nint f__LoadThread_k__BackingField = 0x30;
+        public const nint f_LoadLock = 0x38;
+        public const nint f__ChildID_k__BackingField = 0xE0;
+        public const nint f__IsAlive_k__BackingField = 0x142;
+        public const nint f_depth = 0x104;
+        public const nint f_OnUpdate = 0x40;
+        public const nint f_OnLoadComplete = 0x48;
+        public const nint f_Invalidated = 0x50;
+        public const nint f_OnDispose = 0x58;
+        public const nint f_OnUnbindAllBindables = 0x60;
+        public const nint f_scheduler = 0x68;
+        public const nint f_x = 0x108;
+        public const nint f_y = 0x10C;
+        public const nint f_relativePositionAxes = 0x110;
+        public const nint f_width = 0x114;
+        public const nint f_height = 0x118;
+        public const nint f_relativeSizeAxes = 0x11C;
+        public const nint f_drawSizeBacking = 0x70;
+        public const nint f_bypassAutoSizeAxes = 0x120;
+        public const nint f_bypassAutoSizeAdditionalAxes = 0x124;
+        public const nint f_fillAspectRatio = 0x128;
+        public const nint f_fillMode = 0x12C;
+        public const nint f_rotation = 0x130;
+        public const nint f_origin = 0x134;
+        public const nint f_anchor = 0x138;
+        public const nint f_alpha = 0x13C;
+        public const nint f_alwaysPresent = 0x143;
+        public const nint f_customClock = 0x78;
+        public const nint f_clock = 0x80;
+        public const nint f_ProcessCustomClock = 0x144;
+        public const nint f_lifetimeStart = 0xE8;
+        public const nint f_lifetimeEnd = 0xF0;
+        public const nint f_LifetimeChanged = 0x88;
+        public const nint f_parent = 0x90;
+        public const nint f_proxy = 0x98;
+        public const nint f__IsMaskedAway_k__BackingField = 0x145;
+        public const nint f_maskingBacking = 0xA0;
+        public const nint f_screenSpaceDrawQuadBacking = 0xA8;
+        public const nint f_drawInfoBacking = 0xB0;
+        public const nint f_drawColourInfoBacking = 0xB8;
+        public const nint f_requiredParentSizeToFitBacking = 0xC0;
+        public const nint f_layoutList = 0xC8;
+        public const nint f__InvalidationID_k__BackingField = 0xF8;
+        public const nint f_drawNodes = 0xD0;
+        public const nint f__RequestsNonPositionalInput_k__BackingField = 0x146;
+        public const nint f__RequestsPositionalInput_k__BackingField = 0x147;
+        public const nint f_RequestsNonPositionalInputSubTree = 0x148;
+        public const nint f_RequestsPositionalInputSubTree = 0x149;
+        public const nint f__HasFocus_k__BackingField = 0x14A;
+        public const nint f__IsHovered_k__BackingField = 0x14B;
+        public const nint f__IsDragged_k__BackingField = 0x14C;
+        public const nint f_Name = 0xD8;
+        public const nint f_lastMaskingBounds = 0x150;
+        public const nint f_margin = 0x164;
+        public const nint f_scale = 0x174;
+        public const nint f_shear = 0x17C;
+        public const nint f_customOrigin = 0x184;
+        public const nint f_customRelativeAnchorPosition = 0x18C;
+        public const nint f_colour = 0x194;
+        public const nint f_blending = 0x1D8;
+        public const nint f_invalidationList = 0x1F0;
+        public const nint f__TextureShader_k__BackingField = 0x200;
+        public const nint f_textureRelativeSizeAxes = 0x220;
+        public const nint f_texture = 0x208;
+        public const nint f_inflationAmountBacking = 0x210;
+        public const nint f_conservativeScreenSpaceDrawQuadBacking = 0x218;
+        public const nint f_textureRectangle = 0x224;
+        public const nint f_edgeSmoothness = 0x234;
+    }
+    public static class t_osu_Framework_Graphics_Visualisation_TextureInspector_InteractiveContainer
+    {
+        public const nint f__TransformDelay_k__BackingField = 0x10;
+        public const nint f__RemoveCompletedTransforms_k__BackingField = 0x20;
+        public const nint f_lastUpdateTransformsTime = 0x18;
+        public const nint f_targetGroupingTrackers = 0x8;
+        public const nint f__renderer_k__BackingField = 0x28;
+        public const nint f__IsDisposed_k__BackingField = 0x140;
+        public const nint f_unbindComplete = 0x141;
+        public const nint f_loadState = 0x100;
+        public const nint f__LoadThread_k__BackingField = 0x30;
+        public const nint f_LoadLock = 0x38;
+        public const nint f__ChildID_k__BackingField = 0xE0;
+        public const nint f__IsAlive_k__BackingField = 0x142;
+        public const nint f_depth = 0x104;
+        public const nint f_OnUpdate = 0x40;
+        public const nint f_OnLoadComplete = 0x48;
+        public const nint f_Invalidated = 0x50;
+        public const nint f_OnDispose = 0x58;
+        public const nint f_OnUnbindAllBindables = 0x60;
+        public const nint f_scheduler = 0x68;
+        public const nint f_x = 0x108;
+        public const nint f_y = 0x10C;
+        public const nint f_relativePositionAxes = 0x110;
+        public const nint f_width = 0x114;
+        public const nint f_height = 0x118;
+        public const nint f_relativeSizeAxes = 0x11C;
+        public const nint f_drawSizeBacking = 0x70;
+        public const nint f_bypassAutoSizeAxes = 0x120;
+        public const nint f_bypassAutoSizeAdditionalAxes = 0x124;
+        public const nint f_fillAspectRatio = 0x128;
+        public const nint f_fillMode = 0x12C;
+        public const nint f_rotation = 0x130;
+        public const nint f_origin = 0x134;
+        public const nint f_anchor = 0x138;
+        public const nint f_alpha = 0x13C;
+        public const nint f_alwaysPresent = 0x143;
+        public const nint f_customClock = 0x78;
+        public const nint f_clock = 0x80;
+        public const nint f_ProcessCustomClock = 0x144;
+        public const nint f_lifetimeStart = 0xE8;
+        public const nint f_lifetimeEnd = 0xF0;
+        public const nint f_LifetimeChanged = 0x88;
+        public const nint f_parent = 0x90;
+        public const nint f_proxy = 0x98;
+        public const nint f__IsMaskedAway_k__BackingField = 0x145;
+        public const nint f_maskingBacking = 0xA0;
+        public const nint f_screenSpaceDrawQuadBacking = 0xA8;
+        public const nint f_drawInfoBacking = 0xB0;
+        public const nint f_drawColourInfoBacking = 0xB8;
+        public const nint f_requiredParentSizeToFitBacking = 0xC0;
+        public const nint f_layoutList = 0xC8;
+        public const nint f__InvalidationID_k__BackingField = 0xF8;
+        public const nint f_drawNodes = 0xD0;
+        public const nint f__RequestsNonPositionalInput_k__BackingField = 0x146;
+        public const nint f__RequestsPositionalInput_k__BackingField = 0x147;
+        public const nint f_RequestsNonPositionalInputSubTree = 0x148;
+        public const nint f_RequestsPositionalInputSubTree = 0x149;
+        public const nint f__HasFocus_k__BackingField = 0x14A;
+        public const nint f__IsHovered_k__BackingField = 0x14B;
+        public const nint f__IsDragged_k__BackingField = 0x14C;
+        public const nint f_Name = 0xD8;
+        public const nint f_lastMaskingBounds = 0x150;
+        public const nint f_margin = 0x164;
+        public const nint f_scale = 0x174;
+        public const nint f_shear = 0x17C;
+        public const nint f_customOrigin = 0x184;
+        public const nint f_customRelativeAnchorPosition = 0x18C;
+        public const nint f_colour = 0x194;
+        public const nint f_blending = 0x1D8;
+        public const nint f_invalidationList = 0x1F0;
+        public const nint f__Dependencies_k__BackingField = 0x200;
+        public const nint f_disposalCancellationSource = 0x208;
+        public const nint f_loadingComponents = 0x210;
+        public const nint f_ChildBecameAlive = 0x218;
+        public const nint f_ChildDied = 0x220;
+        public const nint f_ChildDepthChanged = 0x228;
+        public const nint f_internalChildren = 0x230;
+        public const nint f_aliveInternalChildren = 0x238;
+        public const nint f_currentChildID = 0x268;
+        public const nint f_schedulerAfterChildren = 0x240;
+        public const nint f_childMaskingBoundsBacking = 0x248;
+        public const nint f_hasCustomDrawNode = 0x28C;
+        public const nint f__Shader_k__BackingField = 0x250;
+        public const nint f_forceLocalVertexBatch = 0x28D;
+        public const nint f_masking = 0x28E;
+        public const nint f_maskingSmoothness = 0x270;
+        public const nint f_cornerRadius = 0x274;
+        public const nint f_cornerExponent = 0x278;
+        public const nint f_borderThickness = 0x27C;
+        public const nint f_autoSizeAxes = 0x280;
+        public const nint f__AutoSizeDuration_k__BackingField = 0x284;
+        public const nint f__AutoSizeEasing_k__BackingField = 0x288;
+        public const nint f_OnAutoSize = 0x258;
+        public const nint f_childrenSizeDependencies = 0x260;
+        public const nint f_isComputingChildrenSizeDependencies = 0x28F;
+        public const nint f_borderColour = 0x290;
+        public const nint f_edgeEffect = 0x2D4;
+        public const nint f_padding = 0x2FC;
+        public const nint f_relativeChildSize = 0x30C;
+        public const nint f_relativeChildOffset = 0x314;
+        public const nint f_enumeratorVersion = 0x330;
+        public const nint f_internalChildrenAsT = 0x320;
+        public const nint f_aliveInternalChildrenAsT = 0x328;
+        public const nint f_ScalableContent = 0x338;
+        public const nint f__Zoom_k__BackingField = 0x340;
+        public const nint f_isFit = 0x344;
+    }
+    public static class t_osu_Framework_Graphics_Visualisation_TextureInspector_PixelsOutline
+    {
+        public const nint f__TransformDelay_k__BackingField = 0x10;
+        public const nint f__RemoveCompletedTransforms_k__BackingField = 0x20;
+        public const nint f_lastUpdateTransformsTime = 0x18;
+        public const nint f_targetGroupingTrackers = 0x8;
+        public const nint f__renderer_k__BackingField = 0x28;
+        public const nint f__IsDisposed_k__BackingField = 0x140;
+        public const nint f_unbindComplete = 0x141;
+        public const nint f_loadState = 0x100;
+        public const nint f__LoadThread_k__BackingField = 0x30;
+        public const nint f_LoadLock = 0x38;
+        public const nint f__ChildID_k__BackingField = 0xE0;
+        public const nint f__IsAlive_k__BackingField = 0x142;
+        public const nint f_depth = 0x104;
+        public const nint f_OnUpdate = 0x40;
+        public const nint f_OnLoadComplete = 0x48;
+        public const nint f_Invalidated = 0x50;
+        public const nint f_OnDispose = 0x58;
+        public const nint f_OnUnbindAllBindables = 0x60;
+        public const nint f_scheduler = 0x68;
+        public const nint f_x = 0x108;
+        public const nint f_y = 0x10C;
+        public const nint f_relativePositionAxes = 0x110;
+        public const nint f_width = 0x114;
+        public const nint f_height = 0x118;
+        public const nint f_relativeSizeAxes = 0x11C;
+        public const nint f_drawSizeBacking = 0x70;
+        public const nint f_bypassAutoSizeAxes = 0x120;
+        public const nint f_bypassAutoSizeAdditionalAxes = 0x124;
+        public const nint f_fillAspectRatio = 0x128;
+        public const nint f_fillMode = 0x12C;
+        public const nint f_rotation = 0x130;
+        public const nint f_origin = 0x134;
+        public const nint f_anchor = 0x138;
+        public const nint f_alpha = 0x13C;
+        public const nint f_alwaysPresent = 0x143;
+        public const nint f_customClock = 0x78;
+        public const nint f_clock = 0x80;
+        public const nint f_ProcessCustomClock = 0x144;
+        public const nint f_lifetimeStart = 0xE8;
+        public const nint f_lifetimeEnd = 0xF0;
+        public const nint f_LifetimeChanged = 0x88;
+        public const nint f_parent = 0x90;
+        public const nint f_proxy = 0x98;
+        public const nint f__IsMaskedAway_k__BackingField = 0x145;
+        public const nint f_maskingBacking = 0xA0;
+        public const nint f_screenSpaceDrawQuadBacking = 0xA8;
+        public const nint f_drawInfoBacking = 0xB0;
+        public const nint f_drawColourInfoBacking = 0xB8;
+        public const nint f_requiredParentSizeToFitBacking = 0xC0;
+        public const nint f_layoutList = 0xC8;
+        public const nint f__InvalidationID_k__BackingField = 0xF8;
+        public const nint f_drawNodes = 0xD0;
+        public const nint f__RequestsNonPositionalInput_k__BackingField = 0x146;
+        public const nint f__RequestsPositionalInput_k__BackingField = 0x147;
+        public const nint f_RequestsNonPositionalInputSubTree = 0x148;
+        public const nint f_RequestsPositionalInputSubTree = 0x149;
+        public const nint f__HasFocus_k__BackingField = 0x14A;
+        public const nint f__IsHovered_k__BackingField = 0x14B;
+        public const nint f__IsDragged_k__BackingField = 0x14C;
+        public const nint f_Name = 0xD8;
+        public const nint f_lastMaskingBounds = 0x150;
+        public const nint f_margin = 0x164;
+        public const nint f_scale = 0x174;
+        public const nint f_shear = 0x17C;
+        public const nint f_customOrigin = 0x184;
+        public const nint f_customRelativeAnchorPosition = 0x18C;
+        public const nint f_colour = 0x194;
+        public const nint f_blending = 0x1D8;
+        public const nint f_invalidationList = 0x1F0;
+        public const nint f__TextureShader_k__BackingField = 0x200;
+        public const nint f_textureRelativeSizeAxes = 0x220;
+        public const nint f_texture = 0x208;
+        public const nint f_inflationAmountBacking = 0x210;
+        public const nint f_conservativeScreenSpaceDrawQuadBacking = 0x218;
+        public const nint f_textureRectangle = 0x224;
+        public const nint f_edgeSmoothness = 0x234;
+    }
+    public static class t_osu_Framework_Graphics_Visualisation_TextureInspector_PixelsOutline_PixelsOutlineDrawNode
+    {
+        public const nint f__InvalidationID_k__BackingField = 0x10;
+        public const nint f__Source_k__BackingField = 0x8;
+        public const nint f_referenceCount = 0x18;
+        public const nint f_drawDepth = 0x20;
+        public const nint f__IsDisposed_k__BackingField = 0x24;
+        public const nint f__DrawInfo_k__BackingField = 0x28;
+        public const nint f__DrawColourInfo_k__BackingField = 0x70;
+        public const nint f_textureShader = 0xD0;
+        public const nint f__Texture_k__BackingField = 0xD8;
+        public const nint f_hasOpaqueInterior = 0xE0;
+        public const nint f__ScreenSpaceDrawQuad_k__BackingField = 0xE4;
+        public const nint f__DrawRectangle_k__BackingField = 0x104;
+        public const nint f__InflationAmount_k__BackingField = 0x114;
+        public const nint f__TextureCoords_k__BackingField = 0x11C;
+        public const nint f_ConservativeScreenSpaceDrawQuad = 0x12C;
+        public const nint f_size = 0x150;
+    }
+    public static class t_osu_Framework_Graphics_Visualisation_TextureInspector_TextureBorder
+    {
+        public const nint f__TransformDelay_k__BackingField = 0x10;
+        public const nint f__RemoveCompletedTransforms_k__BackingField = 0x20;
+        public const nint f_lastUpdateTransformsTime = 0x18;
+        public const nint f_targetGroupingTrackers = 0x8;
+        public const nint f__renderer_k__BackingField = 0x28;
+        public const nint f__IsDisposed_k__BackingField = 0x140;
+        public const nint f_unbindComplete = 0x141;
+        public const nint f_loadState = 0x100;
+        public const nint f__LoadThread_k__BackingField = 0x30;
+        public const nint f_LoadLock = 0x38;
+        public const nint f__ChildID_k__BackingField = 0xE0;
+        public const nint f__IsAlive_k__BackingField = 0x142;
+        public const nint f_depth = 0x104;
+        public const nint f_OnUpdate = 0x40;
+        public const nint f_OnLoadComplete = 0x48;
+        public const nint f_Invalidated = 0x50;
+        public const nint f_OnDispose = 0x58;
+        public const nint f_OnUnbindAllBindables = 0x60;
+        public const nint f_scheduler = 0x68;
+        public const nint f_x = 0x108;
+        public const nint f_y = 0x10C;
+        public const nint f_relativePositionAxes = 0x110;
+        public const nint f_width = 0x114;
+        public const nint f_height = 0x118;
+        public const nint f_relativeSizeAxes = 0x11C;
+        public const nint f_drawSizeBacking = 0x70;
+        public const nint f_bypassAutoSizeAxes = 0x120;
+        public const nint f_bypassAutoSizeAdditionalAxes = 0x124;
+        public const nint f_fillAspectRatio = 0x128;
+        public const nint f_fillMode = 0x12C;
+        public const nint f_rotation = 0x130;
+        public const nint f_origin = 0x134;
+        public const nint f_anchor = 0x138;
+        public const nint f_alpha = 0x13C;
+        public const nint f_alwaysPresent = 0x143;
+        public const nint f_customClock = 0x78;
+        public const nint f_clock = 0x80;
+        public const nint f_ProcessCustomClock = 0x144;
+        public const nint f_lifetimeStart = 0xE8;
+        public const nint f_lifetimeEnd = 0xF0;
+        public const nint f_LifetimeChanged = 0x88;
+        public const nint f_parent = 0x90;
+        public const nint f_proxy = 0x98;
+        public const nint f__IsMaskedAway_k__BackingField = 0x145;
+        public const nint f_maskingBacking = 0xA0;
+        public const nint f_screenSpaceDrawQuadBacking = 0xA8;
+        public const nint f_drawInfoBacking = 0xB0;
+        public const nint f_drawColourInfoBacking = 0xB8;
+        public const nint f_requiredParentSizeToFitBacking = 0xC0;
+        public const nint f_layoutList = 0xC8;
+        public const nint f__InvalidationID_k__BackingField = 0xF8;
+        public const nint f_drawNodes = 0xD0;
+        public const nint f__RequestsNonPositionalInput_k__BackingField = 0x146;
+        public const nint f__RequestsPositionalInput_k__BackingField = 0x147;
+        public const nint f_RequestsNonPositionalInputSubTree = 0x148;
+        public const nint f_RequestsPositionalInputSubTree = 0x149;
+        public const nint f__HasFocus_k__BackingField = 0x14A;
+        public const nint f__IsHovered_k__BackingField = 0x14B;
+        public const nint f__IsDragged_k__BackingField = 0x14C;
+        public const nint f_Name = 0xD8;
+        public const nint f_lastMaskingBounds = 0x150;
+        public const nint f_margin = 0x164;
+        public const nint f_scale = 0x174;
+        public const nint f_shear = 0x17C;
+        public const nint f_customOrigin = 0x184;
+        public const nint f_customRelativeAnchorPosition = 0x18C;
+        public const nint f_colour = 0x194;
+        public const nint f_blending = 0x1D8;
+        public const nint f_invalidationList = 0x1F0;
+        public const nint f__TextureShader_k__BackingField = 0x200;
+        public const nint f_textureRelativeSizeAxes = 0x220;
+        public const nint f_texture = 0x208;
+        public const nint f_inflationAmountBacking = 0x210;
+        public const nint f_conservativeScreenSpaceDrawQuadBacking = 0x218;
+        public const nint f_textureRectangle = 0x224;
+        public const nint f_edgeSmoothness = 0x234;
+    }
+    public static class t_osu_Framework_Graphics_Visualisation_TextureInspector_TextureBorder_TextureBorderDrawNode
+    {
+        public const nint f__InvalidationID_k__BackingField = 0x10;
+        public const nint f__Source_k__BackingField = 0x8;
+        public const nint f_referenceCount = 0x18;
+        public const nint f_drawDepth = 0x20;
+        public const nint f__IsDisposed_k__BackingField = 0x24;
+        public const nint f__DrawInfo_k__BackingField = 0x28;
+        public const nint f__DrawColourInfo_k__BackingField = 0x70;
+        public const nint f_textureShader = 0xD0;
+        public const nint f__Texture_k__BackingField = 0xD8;
+        public const nint f_hasOpaqueInterior = 0xE0;
+        public const nint f__ScreenSpaceDrawQuad_k__BackingField = 0xE4;
+        public const nint f__DrawRectangle_k__BackingField = 0x104;
+        public const nint f__InflationAmount_k__BackingField = 0x114;
+        public const nint f__TextureCoords_k__BackingField = 0x11C;
+        public const nint f_ConservativeScreenSpaceDrawQuad = 0x12C;
+    }
+    public static class t_osu_Framework_Graphics_Visualisation_TextureInspector_TextureInfo
+    {
+        public const nint f__TransformDelay_k__BackingField = 0x10;
+        public const nint f__RemoveCompletedTransforms_k__BackingField = 0x20;
+        public const nint f_lastUpdateTransformsTime = 0x18;
+        public const nint f_targetGroupingTrackers = 0x8;
+        public const nint f__renderer_k__BackingField = 0x28;
+        public const nint f__IsDisposed_k__BackingField = 0x140;
+        public const nint f_unbindComplete = 0x141;
+        public const nint f_loadState = 0x100;
+        public const nint f__LoadThread_k__BackingField = 0x30;
+        public const nint f_LoadLock = 0x38;
+        public const nint f__ChildID_k__BackingField = 0xE0;
+        public const nint f__IsAlive_k__BackingField = 0x142;
+        public const nint f_depth = 0x104;
+        public const nint f_OnUpdate = 0x40;
+        public const nint f_OnLoadComplete = 0x48;
+        public const nint f_Invalidated = 0x50;
+        public const nint f_OnDispose = 0x58;
+        public const nint f_OnUnbindAllBindables = 0x60;
+        public const nint f_scheduler = 0x68;
+        public const nint f_x = 0x108;
+        public const nint f_y = 0x10C;
+        public const nint f_relativePositionAxes = 0x110;
+        public const nint f_width = 0x114;
+        public const nint f_height = 0x118;
+        public const nint f_relativeSizeAxes = 0x11C;
+        public const nint f_drawSizeBacking = 0x70;
+        public const nint f_bypassAutoSizeAxes = 0x120;
+        public const nint f_bypassAutoSizeAdditionalAxes = 0x124;
+        public const nint f_fillAspectRatio = 0x128;
+        public const nint f_fillMode = 0x12C;
+        public const nint f_rotation = 0x130;
+        public const nint f_origin = 0x134;
+        public const nint f_anchor = 0x138;
+        public const nint f_alpha = 0x13C;
+        public const nint f_alwaysPresent = 0x143;
+        public const nint f_customClock = 0x78;
+        public const nint f_clock = 0x80;
+        public const nint f_ProcessCustomClock = 0x144;
+        public const nint f_lifetimeStart = 0xE8;
+        public const nint f_lifetimeEnd = 0xF0;
+        public const nint f_LifetimeChanged = 0x88;
+        public const nint f_parent = 0x90;
+        public const nint f_proxy = 0x98;
+        public const nint f__IsMaskedAway_k__BackingField = 0x145;
+        public const nint f_maskingBacking = 0xA0;
+        public const nint f_screenSpaceDrawQuadBacking = 0xA8;
+        public const nint f_drawInfoBacking = 0xB0;
+        public const nint f_drawColourInfoBacking = 0xB8;
+        public const nint f_requiredParentSizeToFitBacking = 0xC0;
+        public const nint f_layoutList = 0xC8;
+        public const nint f__InvalidationID_k__BackingField = 0xF8;
+        public const nint f_drawNodes = 0xD0;
+        public const nint f__RequestsNonPositionalInput_k__BackingField = 0x146;
+        public const nint f__RequestsPositionalInput_k__BackingField = 0x147;
+        public const nint f_RequestsNonPositionalInputSubTree = 0x148;
+        public const nint f_RequestsPositionalInputSubTree = 0x149;
+        public const nint f__HasFocus_k__BackingField = 0x14A;
+        public const nint f__IsHovered_k__BackingField = 0x14B;
+        public const nint f__IsDragged_k__BackingField = 0x14C;
+        public const nint f_Name = 0xD8;
+        public const nint f_lastMaskingBounds = 0x150;
+        public const nint f_margin = 0x164;
+        public const nint f_scale = 0x174;
+        public const nint f_shear = 0x17C;
+        public const nint f_customOrigin = 0x184;
+        public const nint f_customRelativeAnchorPosition = 0x18C;
+        public const nint f_colour = 0x194;
+        public const nint f_blending = 0x1D8;
+        public const nint f_invalidationList = 0x1F0;
+        public const nint f__Dependencies_k__BackingField = 0x200;
+        public const nint f_disposalCancellationSource = 0x208;
+        public const nint f_loadingComponents = 0x210;
+        public const nint f_ChildBecameAlive = 0x218;
+        public const nint f_ChildDied = 0x220;
+        public const nint f_ChildDepthChanged = 0x228;
+        public const nint f_internalChildren = 0x230;
+        public const nint f_aliveInternalChildren = 0x238;
+        public const nint f_currentChildID = 0x268;
+        public const nint f_schedulerAfterChildren = 0x240;
+        public const nint f_childMaskingBoundsBacking = 0x248;
+        public const nint f_hasCustomDrawNode = 0x28C;
+        public const nint f__Shader_k__BackingField = 0x250;
+        public const nint f_forceLocalVertexBatch = 0x28D;
+        public const nint f_masking = 0x28E;
+        public const nint f_maskingSmoothness = 0x270;
+        public const nint f_cornerRadius = 0x274;
+        public const nint f_cornerExponent = 0x278;
+        public const nint f_borderThickness = 0x27C;
+        public const nint f_autoSizeAxes = 0x280;
+        public const nint f__AutoSizeDuration_k__BackingField = 0x284;
+        public const nint f__AutoSizeEasing_k__BackingField = 0x288;
+        public const nint f_OnAutoSize = 0x258;
+        public const nint f_childrenSizeDependencies = 0x260;
+        public const nint f_isComputingChildrenSizeDependencies = 0x28F;
+        public const nint f_borderColour = 0x290;
+        public const nint f_edgeEffect = 0x2D4;
+        public const nint f_padding = 0x2FC;
+        public const nint f_relativeChildSize = 0x30C;
+        public const nint f_relativeChildOffset = 0x314;
+        public const nint f_enumeratorVersion = 0x330;
+        public const nint f_internalChildrenAsT = 0x320;
+        public const nint f_aliveInternalChildrenAsT = 0x328;
+        public const nint f_sizeInfo = 0x338;
+        public const nint f_filteringInfo = 0x340;
+        public const nint f_pixelFormatInfo = 0x348;
+    }
+    public static class t_osu_Framework_Graphics_Visualisation_TextureInspector_TexturePreview
+    {
+        public const nint f__TransformDelay_k__BackingField = 0x10;
+        public const nint f__RemoveCompletedTransforms_k__BackingField = 0x20;
+        public const nint f_lastUpdateTransformsTime = 0x18;
+        public const nint f_targetGroupingTrackers = 0x8;
+        public const nint f__renderer_k__BackingField = 0x28;
+        public const nint f__IsDisposed_k__BackingField = 0x140;
+        public const nint f_unbindComplete = 0x141;
+        public const nint f_loadState = 0x100;
+        public const nint f__LoadThread_k__BackingField = 0x30;
+        public const nint f_LoadLock = 0x38;
+        public const nint f__ChildID_k__BackingField = 0xE0;
+        public const nint f__IsAlive_k__BackingField = 0x142;
+        public const nint f_depth = 0x104;
+        public const nint f_OnUpdate = 0x40;
+        public const nint f_OnLoadComplete = 0x48;
+        public const nint f_Invalidated = 0x50;
+        public const nint f_OnDispose = 0x58;
+        public const nint f_OnUnbindAllBindables = 0x60;
+        public const nint f_scheduler = 0x68;
+        public const nint f_x = 0x108;
+        public const nint f_y = 0x10C;
+        public const nint f_relativePositionAxes = 0x110;
+        public const nint f_width = 0x114;
+        public const nint f_height = 0x118;
+        public const nint f_relativeSizeAxes = 0x11C;
+        public const nint f_drawSizeBacking = 0x70;
+        public const nint f_bypassAutoSizeAxes = 0x120;
+        public const nint f_bypassAutoSizeAdditionalAxes = 0x124;
+        public const nint f_fillAspectRatio = 0x128;
+        public const nint f_fillMode = 0x12C;
+        public const nint f_rotation = 0x130;
+        public const nint f_origin = 0x134;
+        public const nint f_anchor = 0x138;
+        public const nint f_alpha = 0x13C;
+        public const nint f_alwaysPresent = 0x143;
+        public const nint f_customClock = 0x78;
+        public const nint f_clock = 0x80;
+        public const nint f_ProcessCustomClock = 0x144;
+        public const nint f_lifetimeStart = 0xE8;
+        public const nint f_lifetimeEnd = 0xF0;
+        public const nint f_LifetimeChanged = 0x88;
+        public const nint f_parent = 0x90;
+        public const nint f_proxy = 0x98;
+        public const nint f__IsMaskedAway_k__BackingField = 0x145;
+        public const nint f_maskingBacking = 0xA0;
+        public const nint f_screenSpaceDrawQuadBacking = 0xA8;
+        public const nint f_drawInfoBacking = 0xB0;
+        public const nint f_drawColourInfoBacking = 0xB8;
+        public const nint f_requiredParentSizeToFitBacking = 0xC0;
+        public const nint f_layoutList = 0xC8;
+        public const nint f__InvalidationID_k__BackingField = 0xF8;
+        public const nint f_drawNodes = 0xD0;
+        public const nint f__RequestsNonPositionalInput_k__BackingField = 0x146;
+        public const nint f__RequestsPositionalInput_k__BackingField = 0x147;
+        public const nint f_RequestsNonPositionalInputSubTree = 0x148;
+        public const nint f_RequestsPositionalInputSubTree = 0x149;
+        public const nint f__HasFocus_k__BackingField = 0x14A;
+        public const nint f__IsHovered_k__BackingField = 0x14B;
+        public const nint f__IsDragged_k__BackingField = 0x14C;
+        public const nint f_Name = 0xD8;
+        public const nint f_lastMaskingBounds = 0x150;
+        public const nint f_margin = 0x164;
+        public const nint f_scale = 0x174;
+        public const nint f_shear = 0x17C;
+        public const nint f_customOrigin = 0x184;
+        public const nint f_customRelativeAnchorPosition = 0x18C;
+        public const nint f_colour = 0x194;
+        public const nint f_blending = 0x1D8;
+        public const nint f_invalidationList = 0x1F0;
+        public const nint f__TextureShader_k__BackingField = 0x200;
+        public const nint f_textureRelativeSizeAxes = 0x220;
+        public const nint f_texture = 0x208;
+        public const nint f_inflationAmountBacking = 0x210;
+        public const nint f_conservativeScreenSpaceDrawQuadBacking = 0x218;
+        public const nint f_textureRectangle = 0x224;
+        public const nint f_edgeSmoothness = 0x234;
+        public const nint f_channel = 0x240;
+    }
+    public static class t_osu_Framework_Graphics_Visualisation_TextureInspector_TexturePreview_TexturePreviewDrawNode
+    {
+        public const nint f__InvalidationID_k__BackingField = 0x10;
+        public const nint f__Source_k__BackingField = 0x8;
+        public const nint f_referenceCount = 0x18;
+        public const nint f_drawDepth = 0x20;
+        public const nint f__IsDisposed_k__BackingField = 0x24;
+        public const nint f__DrawInfo_k__BackingField = 0x28;
+        public const nint f__DrawColourInfo_k__BackingField = 0x70;
+        public const nint f_textureShader = 0xD0;
+        public const nint f__Texture_k__BackingField = 0xD8;
+        public const nint f_hasOpaqueInterior = 0xE0;
+        public const nint f__ScreenSpaceDrawQuad_k__BackingField = 0xE4;
+        public const nint f__DrawRectangle_k__BackingField = 0x104;
+        public const nint f__InflationAmount_k__BackingField = 0x114;
+        public const nint f__TextureCoords_k__BackingField = 0x11C;
+        public const nint f_ConservativeScreenSpaceDrawQuad = 0x12C;
+        public const nint f_channel = 0x158;
+        public const nint f_parametersBuffer = 0x150;
+    }
     public static class t_osu_Framework_Graphics_Visualisation_TextureVisualiser
     {
         public const nint f__TransformDelay_k__BackingField = 0x10;
@@ -26820,15 +27772,17 @@ public static class osu_Framework_dll
         public const nint f_atlasFlow = 0x368;
         public const nint f_textureFlow = 0x370;
         public const nint f_visualisedMipLevel = 0x378;
-        public const nint f__renderer_k__BackingField_1 = 0x380;
+        public const nint f_textureInspector = 0x380;
+        public const nint f__renderer_k__BackingField_1 = 0x388;
     }
-    public static class t_osu_Framework_Graphics_Visualisation_TextureVisualiser___c__DisplayClass10_0
+    public static class t_osu_Framework_Graphics_Visualisation_TextureVisualiser___c__DisplayClass11_0
     {
         public const nint f_texture = 0x8;
         public const nint f___4__this = 0x10;
         public const nint f___9__1 = 0x18;
+        public const nint f___9__2 = 0x20;
     }
-    public static class t_osu_Framework_Graphics_Visualisation_TextureVisualiser___c__DisplayClass7_0
+    public static class t_osu_Framework_Graphics_Visualisation_TextureVisualiser___c__DisplayClass8_0
     {
         public const nint f___4__this = 0x8;
         public const nint f_mipLevelText = 0x10;
@@ -26934,10 +27888,11 @@ public static class osu_Framework_dll
         public const nint f_padding = 0x2FC;
         public const nint f_relativeChildSize = 0x30C;
         public const nint f_relativeChildOffset = 0x314;
-        public const nint f_textureReference = 0x320;
-        public const nint f_titleText = 0x328;
-        public const nint f_footerText = 0x330;
-        public const nint f_usage = 0x338;
+        public const nint f_Clicked = 0x320;
+        public const nint f_textureReference = 0x328;
+        public const nint f_titleText = 0x330;
+        public const nint f_footerText = 0x338;
+        public const nint f_usage = 0x340;
     }
     public static class t_osu_Framework_Graphics_Visualisation_TextureVisualiser_UsageBackground
     {
@@ -30941,16 +31896,17 @@ public static class osu_Framework_dll
     }
     public static class t_osu_Framework_Platform_Linux_SDL3LinuxWindow
     {
-        public const nint f__SDLWindowHandle_k__BackingField = 0x1B0;
+        public const nint f__SDLWindowHandle_k__BackingField = 0x198;
         public const nint f_graphicsSurface = 0x8;
-        public const nint f__Exists_k__BackingField = 0x1CC;
+        public const nint f__Exists_k__BackingField = 0x1BC;
         public const nint f__SafeAreaPadding_k__BackingField = 0x10;
         public const nint f_BorderSize = 0x18;
         public const nint f_commandScheduler = 0x20;
         public const nint f_EventScheduler = 0x28;
         public const nint f_title = 0x30;
-        public const nint f_IsWayland = 0x1CD;
-        public const nint f_firstDraw = 0x1CE;
+        public const nint f_IsWayland = 0x1BD;
+        public const nint f_sdlEventLoggingVerbosity = 0x1A8;
+        public const nint f_firstDraw = 0x1BE;
         public const nint f_Update = 0x38;
         public const nint f_Suspended = 0x40;
         public const nint f_Resumed = 0x48;
@@ -30958,70 +31914,68 @@ public static class osu_Framework_dll
         public const nint f_ExitRequested = 0x58;
         public const nint f_Exited = 0x60;
         public const nint f_DragDrop = 0x68;
-        public const nint f_relativeMouseMode = 0x1CF;
+        public const nint f_relativeMouseMode = 0x1BF;
         public const nint f__CursorStateBindable_k__BackingField = 0x70;
         public const nint f_controllers = 0x78;
-        public const nint f_penDeviceTypes = 0x80;
-        public const nint f_ConfineMouseMode = 0x88;
-        public const nint f_pressedButtons = 0x1C0;
-        public const nint f_lastPreciseScroll = 0x1B8;
-        public const nint f_penProximityWorkaround = 0x1D0;
-        public const nint f_MouseEntered = 0x90;
-        public const nint f_MouseLeft = 0x98;
-        public const nint f_MouseWheel = 0xA0;
-        public const nint f_MouseMove = 0xA8;
-        public const nint f_MouseMoveRelative = 0xB0;
-        public const nint f_MouseDown = 0xB8;
-        public const nint f_MouseUp = 0xC0;
-        public const nint f_KeyDown = 0xC8;
-        public const nint f_KeyUp = 0xD0;
-        public const nint f_TextInput = 0xD8;
-        public const nint f_TextEditing = 0xE0;
-        public const nint f_KeymapChanged = 0xE8;
-        public const nint f_JoystickAxisChanged = 0xF0;
-        public const nint f_JoystickButtonDown = 0xF8;
-        public const nint f_JoystickButtonUp = 0x100;
-        public const nint f_TouchDown = 0x108;
-        public const nint f_TouchUp = 0x110;
-        public const nint f_PenMove = 0x118;
-        public const nint f_PenTouch = 0x120;
-        public const nint f_PenButton = 0x128;
-        public const nint f_focused = 0x1D1;
-        public const nint f_resizable = 0x1D2;
-        public const nint f__CurrentDisplayBindable_k__BackingField = 0x130;
-        public const nint f__WindowMode_k__BackingField = 0x138;
-        public const nint f_isActive = 0x140;
-        public const nint f_cursorInWindow = 0x148;
-        public const nint f_visible = 0x1D3;
-        public const nint f_windowState = 0x1C4;
-        public const nint f_windowMaximised = 0x1D4;
-        public const nint f__Scale_k__BackingField = 0x1C8;
-        public const nint f_DisplaysChanged = 0x150;
-        public const nint f_currentDisplay = 0x158;
-        public const nint f_currentDisplayMode = 0x160;
-        public const nint f_sizeFullscreen = 0x168;
-        public const nint f_sizeWindowed = 0x170;
-        public const nint f_windowPositionX = 0x178;
-        public const nint f_windowPositionY = 0x180;
-        public const nint f_windowDisplayIndexBindable = 0x188;
-        public const nint f_minimiseOnFocusLoss = 0x190;
-        public const nint f_storingSizeToConfig = 0x1D5;
-        public const nint f_updatingWindowStateAndSize = 0x1D6;
-        public const nint f_Resized = 0x198;
-        public const nint f_WindowStateChanged = 0x1A0;
-        public const nint f_Moved = 0x1A8;
-        public const nint f__ObjectHandle_k__BackingField = 0x1D8;
-        public const nint f_events = 0x1E8;
-        public const nint f_cursorConfineRect = 0x1F0;
-        public const nint f_previousPolledPoint = 0x208;
-        public const nint f_currentTextInputProperties = 0x210;
-        public const nint f_activeTouches = 0x220;
-        public const nint f_position = 0x230;
-        public const nint f_size = 0x238;
-        public const nint f_pendingWindowState = 0x240;
-        public const nint f__Displays_k__BackingField = 0x248;
-        public const nint f_displayID = 0x250;
-        public const nint f_bordersSizeSupported = 0x258;
+        public const nint f_ConfineMouseMode = 0x80;
+        public const nint f_pressedButtons = 0x1AC;
+        public const nint f_lastPreciseScroll = 0x1A0;
+        public const nint f_MouseWheel = 0x88;
+        public const nint f_MouseMove = 0x90;
+        public const nint f_MouseMoveRelative = 0x98;
+        public const nint f_MouseDown = 0xA0;
+        public const nint f_MouseUp = 0xA8;
+        public const nint f_KeyDown = 0xB0;
+        public const nint f_KeyUp = 0xB8;
+        public const nint f_TextInput = 0xC0;
+        public const nint f_TextEditing = 0xC8;
+        public const nint f_KeymapChanged = 0xD0;
+        public const nint f_JoystickAxisChanged = 0xD8;
+        public const nint f_JoystickButtonDown = 0xE0;
+        public const nint f_JoystickButtonUp = 0xE8;
+        public const nint f_TouchDown = 0xF0;
+        public const nint f_TouchUp = 0xF8;
+        public const nint f_PenMove = 0x100;
+        public const nint f_PenTouch = 0x108;
+        public const nint f_PenButton = 0x110;
+        public const nint f_focused = 0x1C0;
+        public const nint f_resizable = 0x1C1;
+        public const nint f__CurrentDisplayBindable_k__BackingField = 0x118;
+        public const nint f__WindowMode_k__BackingField = 0x120;
+        public const nint f_isActive = 0x128;
+        public const nint f_mouseInWindow = 0x1C2;
+        public const nint f_pensInWindow = 0x1B0;
+        public const nint f_cursorInWindow = 0x130;
+        public const nint f_visible = 0x1C3;
+        public const nint f_windowState = 0x1B4;
+        public const nint f_windowMaximised = 0x1C4;
+        public const nint f__Scale_k__BackingField = 0x1B8;
+        public const nint f_DisplaysChanged = 0x138;
+        public const nint f_currentDisplay = 0x140;
+        public const nint f_currentDisplayMode = 0x148;
+        public const nint f_sizeFullscreen = 0x150;
+        public const nint f_sizeWindowed = 0x158;
+        public const nint f_windowPositionX = 0x160;
+        public const nint f_windowPositionY = 0x168;
+        public const nint f_windowDisplayIndexBindable = 0x170;
+        public const nint f_minimiseOnFocusLoss = 0x178;
+        public const nint f_storingSizeToConfig = 0x1C5;
+        public const nint f_updatingWindowStateAndSize = 0x1C6;
+        public const nint f_Resized = 0x180;
+        public const nint f_WindowStateChanged = 0x188;
+        public const nint f_Moved = 0x190;
+        public const nint f__ObjectHandle_k__BackingField = 0x1C8;
+        public const nint f_events = 0x1D8;
+        public const nint f_cursorConfineRect = 0x1E0;
+        public const nint f_previousPolledPoint = 0x1F8;
+        public const nint f_currentTextInputProperties = 0x200;
+        public const nint f_activeTouches = 0x210;
+        public const nint f_position = 0x220;
+        public const nint f_size = 0x228;
+        public const nint f_pendingWindowState = 0x230;
+        public const nint f__Displays_k__BackingField = 0x238;
+        public const nint f_displayID = 0x240;
+        public const nint f_bordersSizeSupported = 0x248;
     }
     public static class t_osu_Framework_Platform_MacOS_MacOSClipboard
     {
@@ -31204,16 +32158,17 @@ public static class osu_Framework_dll
     }
     public static class t_osu_Framework_Platform_MacOS_SDL3MacOSWindow
     {
-        public const nint f__SDLWindowHandle_k__BackingField = 0x1B0;
+        public const nint f__SDLWindowHandle_k__BackingField = 0x198;
         public const nint f_graphicsSurface = 0x8;
-        public const nint f__Exists_k__BackingField = 0x1CC;
+        public const nint f__Exists_k__BackingField = 0x1BC;
         public const nint f__SafeAreaPadding_k__BackingField = 0x10;
         public const nint f_BorderSize = 0x18;
         public const nint f_commandScheduler = 0x20;
         public const nint f_EventScheduler = 0x28;
         public const nint f_title = 0x30;
-        public const nint f_IsWayland = 0x1CD;
-        public const nint f_firstDraw = 0x1CE;
+        public const nint f_IsWayland = 0x1BD;
+        public const nint f_sdlEventLoggingVerbosity = 0x1A8;
+        public const nint f_firstDraw = 0x1BE;
         public const nint f_Update = 0x38;
         public const nint f_Suspended = 0x40;
         public const nint f_Resumed = 0x48;
@@ -31221,72 +32176,70 @@ public static class osu_Framework_dll
         public const nint f_ExitRequested = 0x58;
         public const nint f_Exited = 0x60;
         public const nint f_DragDrop = 0x68;
-        public const nint f_relativeMouseMode = 0x1CF;
+        public const nint f_relativeMouseMode = 0x1BF;
         public const nint f__CursorStateBindable_k__BackingField = 0x70;
         public const nint f_controllers = 0x78;
-        public const nint f_penDeviceTypes = 0x80;
-        public const nint f_ConfineMouseMode = 0x88;
-        public const nint f_pressedButtons = 0x1C0;
-        public const nint f_lastPreciseScroll = 0x1B8;
-        public const nint f_penProximityWorkaround = 0x1D0;
-        public const nint f_MouseEntered = 0x90;
-        public const nint f_MouseLeft = 0x98;
-        public const nint f_MouseWheel = 0xA0;
-        public const nint f_MouseMove = 0xA8;
-        public const nint f_MouseMoveRelative = 0xB0;
-        public const nint f_MouseDown = 0xB8;
-        public const nint f_MouseUp = 0xC0;
-        public const nint f_KeyDown = 0xC8;
-        public const nint f_KeyUp = 0xD0;
-        public const nint f_TextInput = 0xD8;
-        public const nint f_TextEditing = 0xE0;
-        public const nint f_KeymapChanged = 0xE8;
-        public const nint f_JoystickAxisChanged = 0xF0;
-        public const nint f_JoystickButtonDown = 0xF8;
-        public const nint f_JoystickButtonUp = 0x100;
-        public const nint f_TouchDown = 0x108;
-        public const nint f_TouchUp = 0x110;
-        public const nint f_PenMove = 0x118;
-        public const nint f_PenTouch = 0x120;
-        public const nint f_PenButton = 0x128;
-        public const nint f_focused = 0x1D1;
-        public const nint f_resizable = 0x1D2;
-        public const nint f__CurrentDisplayBindable_k__BackingField = 0x130;
-        public const nint f__WindowMode_k__BackingField = 0x138;
-        public const nint f_isActive = 0x140;
-        public const nint f_cursorInWindow = 0x148;
-        public const nint f_visible = 0x1D3;
-        public const nint f_windowState = 0x1C4;
-        public const nint f_windowMaximised = 0x1D4;
-        public const nint f__Scale_k__BackingField = 0x1C8;
-        public const nint f_DisplaysChanged = 0x150;
-        public const nint f_currentDisplay = 0x158;
-        public const nint f_currentDisplayMode = 0x160;
-        public const nint f_sizeFullscreen = 0x168;
-        public const nint f_sizeWindowed = 0x170;
-        public const nint f_windowPositionX = 0x178;
-        public const nint f_windowPositionY = 0x180;
-        public const nint f_windowDisplayIndexBindable = 0x188;
-        public const nint f_minimiseOnFocusLoss = 0x190;
-        public const nint f_storingSizeToConfig = 0x1D5;
-        public const nint f_updatingWindowStateAndSize = 0x1D6;
-        public const nint f_Resized = 0x198;
-        public const nint f_WindowStateChanged = 0x1A0;
-        public const nint f_Moved = 0x1A8;
-        public const nint f__ObjectHandle_k__BackingField = 0x1D8;
-        public const nint f_events = 0x1E8;
-        public const nint f_cursorConfineRect = 0x1F0;
-        public const nint f_previousPolledPoint = 0x208;
-        public const nint f_currentTextInputProperties = 0x210;
-        public const nint f_activeTouches = 0x220;
-        public const nint f_position = 0x230;
-        public const nint f_size = 0x238;
-        public const nint f_pendingWindowState = 0x240;
-        public const nint f__Displays_k__BackingField = 0x248;
-        public const nint f_displayID = 0x250;
-        public const nint f_bordersSizeSupported = 0x258;
-        public const nint f_originalScrollWheel = 0x268;
-        public const nint f_scrollWheelHandler = 0x260;
+        public const nint f_ConfineMouseMode = 0x80;
+        public const nint f_pressedButtons = 0x1AC;
+        public const nint f_lastPreciseScroll = 0x1A0;
+        public const nint f_MouseWheel = 0x88;
+        public const nint f_MouseMove = 0x90;
+        public const nint f_MouseMoveRelative = 0x98;
+        public const nint f_MouseDown = 0xA0;
+        public const nint f_MouseUp = 0xA8;
+        public const nint f_KeyDown = 0xB0;
+        public const nint f_KeyUp = 0xB8;
+        public const nint f_TextInput = 0xC0;
+        public const nint f_TextEditing = 0xC8;
+        public const nint f_KeymapChanged = 0xD0;
+        public const nint f_JoystickAxisChanged = 0xD8;
+        public const nint f_JoystickButtonDown = 0xE0;
+        public const nint f_JoystickButtonUp = 0xE8;
+        public const nint f_TouchDown = 0xF0;
+        public const nint f_TouchUp = 0xF8;
+        public const nint f_PenMove = 0x100;
+        public const nint f_PenTouch = 0x108;
+        public const nint f_PenButton = 0x110;
+        public const nint f_focused = 0x1C0;
+        public const nint f_resizable = 0x1C1;
+        public const nint f__CurrentDisplayBindable_k__BackingField = 0x118;
+        public const nint f__WindowMode_k__BackingField = 0x120;
+        public const nint f_isActive = 0x128;
+        public const nint f_mouseInWindow = 0x1C2;
+        public const nint f_pensInWindow = 0x1B0;
+        public const nint f_cursorInWindow = 0x130;
+        public const nint f_visible = 0x1C3;
+        public const nint f_windowState = 0x1B4;
+        public const nint f_windowMaximised = 0x1C4;
+        public const nint f__Scale_k__BackingField = 0x1B8;
+        public const nint f_DisplaysChanged = 0x138;
+        public const nint f_currentDisplay = 0x140;
+        public const nint f_currentDisplayMode = 0x148;
+        public const nint f_sizeFullscreen = 0x150;
+        public const nint f_sizeWindowed = 0x158;
+        public const nint f_windowPositionX = 0x160;
+        public const nint f_windowPositionY = 0x168;
+        public const nint f_windowDisplayIndexBindable = 0x170;
+        public const nint f_minimiseOnFocusLoss = 0x178;
+        public const nint f_storingSizeToConfig = 0x1C5;
+        public const nint f_updatingWindowStateAndSize = 0x1C6;
+        public const nint f_Resized = 0x180;
+        public const nint f_WindowStateChanged = 0x188;
+        public const nint f_Moved = 0x190;
+        public const nint f__ObjectHandle_k__BackingField = 0x1C8;
+        public const nint f_events = 0x1D8;
+        public const nint f_cursorConfineRect = 0x1E0;
+        public const nint f_previousPolledPoint = 0x1F8;
+        public const nint f_currentTextInputProperties = 0x200;
+        public const nint f_activeTouches = 0x210;
+        public const nint f_position = 0x220;
+        public const nint f_size = 0x228;
+        public const nint f_pendingWindowState = 0x230;
+        public const nint f__Displays_k__BackingField = 0x238;
+        public const nint f_displayID = 0x240;
+        public const nint f_bordersSizeSupported = 0x248;
+        public const nint f_originalScrollWheel = 0x258;
+        public const nint f_scrollWheelHandler = 0x250;
     }
     public static class t_osu_Framework_Platform_MacOS_SDL3MacOSWindow___c__DisplayClass9_0
     {
@@ -31610,16 +32563,17 @@ public static class osu_Framework_dll
     }
     public static class t_osu_Framework_Platform_SDL3_SDL3DesktopWindow
     {
-        public const nint f__SDLWindowHandle_k__BackingField = 0x1B0;
+        public const nint f__SDLWindowHandle_k__BackingField = 0x198;
         public const nint f_graphicsSurface = 0x8;
-        public const nint f__Exists_k__BackingField = 0x1CC;
+        public const nint f__Exists_k__BackingField = 0x1BC;
         public const nint f__SafeAreaPadding_k__BackingField = 0x10;
         public const nint f_BorderSize = 0x18;
         public const nint f_commandScheduler = 0x20;
         public const nint f_EventScheduler = 0x28;
         public const nint f_title = 0x30;
-        public const nint f_IsWayland = 0x1CD;
-        public const nint f_firstDraw = 0x1CE;
+        public const nint f_IsWayland = 0x1BD;
+        public const nint f_sdlEventLoggingVerbosity = 0x1A8;
+        public const nint f_firstDraw = 0x1BE;
         public const nint f_Update = 0x38;
         public const nint f_Suspended = 0x40;
         public const nint f_Resumed = 0x48;
@@ -31627,70 +32581,68 @@ public static class osu_Framework_dll
         public const nint f_ExitRequested = 0x58;
         public const nint f_Exited = 0x60;
         public const nint f_DragDrop = 0x68;
-        public const nint f_relativeMouseMode = 0x1CF;
+        public const nint f_relativeMouseMode = 0x1BF;
         public const nint f__CursorStateBindable_k__BackingField = 0x70;
         public const nint f_controllers = 0x78;
-        public const nint f_penDeviceTypes = 0x80;
-        public const nint f_ConfineMouseMode = 0x88;
-        public const nint f_pressedButtons = 0x1C0;
-        public const nint f_lastPreciseScroll = 0x1B8;
-        public const nint f_penProximityWorkaround = 0x1D0;
-        public const nint f_MouseEntered = 0x90;
-        public const nint f_MouseLeft = 0x98;
-        public const nint f_MouseWheel = 0xA0;
-        public const nint f_MouseMove = 0xA8;
-        public const nint f_MouseMoveRelative = 0xB0;
-        public const nint f_MouseDown = 0xB8;
-        public const nint f_MouseUp = 0xC0;
-        public const nint f_KeyDown = 0xC8;
-        public const nint f_KeyUp = 0xD0;
-        public const nint f_TextInput = 0xD8;
-        public const nint f_TextEditing = 0xE0;
-        public const nint f_KeymapChanged = 0xE8;
-        public const nint f_JoystickAxisChanged = 0xF0;
-        public const nint f_JoystickButtonDown = 0xF8;
-        public const nint f_JoystickButtonUp = 0x100;
-        public const nint f_TouchDown = 0x108;
-        public const nint f_TouchUp = 0x110;
-        public const nint f_PenMove = 0x118;
-        public const nint f_PenTouch = 0x120;
-        public const nint f_PenButton = 0x128;
-        public const nint f_focused = 0x1D1;
-        public const nint f_resizable = 0x1D2;
-        public const nint f__CurrentDisplayBindable_k__BackingField = 0x130;
-        public const nint f__WindowMode_k__BackingField = 0x138;
-        public const nint f_isActive = 0x140;
-        public const nint f_cursorInWindow = 0x148;
-        public const nint f_visible = 0x1D3;
-        public const nint f_windowState = 0x1C4;
-        public const nint f_windowMaximised = 0x1D4;
-        public const nint f__Scale_k__BackingField = 0x1C8;
-        public const nint f_DisplaysChanged = 0x150;
-        public const nint f_currentDisplay = 0x158;
-        public const nint f_currentDisplayMode = 0x160;
-        public const nint f_sizeFullscreen = 0x168;
-        public const nint f_sizeWindowed = 0x170;
-        public const nint f_windowPositionX = 0x178;
-        public const nint f_windowPositionY = 0x180;
-        public const nint f_windowDisplayIndexBindable = 0x188;
-        public const nint f_minimiseOnFocusLoss = 0x190;
-        public const nint f_storingSizeToConfig = 0x1D5;
-        public const nint f_updatingWindowStateAndSize = 0x1D6;
-        public const nint f_Resized = 0x198;
-        public const nint f_WindowStateChanged = 0x1A0;
-        public const nint f_Moved = 0x1A8;
-        public const nint f__ObjectHandle_k__BackingField = 0x1D8;
-        public const nint f_events = 0x1E8;
-        public const nint f_cursorConfineRect = 0x1F0;
-        public const nint f_previousPolledPoint = 0x208;
-        public const nint f_currentTextInputProperties = 0x210;
-        public const nint f_activeTouches = 0x220;
-        public const nint f_position = 0x230;
-        public const nint f_size = 0x238;
-        public const nint f_pendingWindowState = 0x240;
-        public const nint f__Displays_k__BackingField = 0x248;
-        public const nint f_displayID = 0x250;
-        public const nint f_bordersSizeSupported = 0x258;
+        public const nint f_ConfineMouseMode = 0x80;
+        public const nint f_pressedButtons = 0x1AC;
+        public const nint f_lastPreciseScroll = 0x1A0;
+        public const nint f_MouseWheel = 0x88;
+        public const nint f_MouseMove = 0x90;
+        public const nint f_MouseMoveRelative = 0x98;
+        public const nint f_MouseDown = 0xA0;
+        public const nint f_MouseUp = 0xA8;
+        public const nint f_KeyDown = 0xB0;
+        public const nint f_KeyUp = 0xB8;
+        public const nint f_TextInput = 0xC0;
+        public const nint f_TextEditing = 0xC8;
+        public const nint f_KeymapChanged = 0xD0;
+        public const nint f_JoystickAxisChanged = 0xD8;
+        public const nint f_JoystickButtonDown = 0xE0;
+        public const nint f_JoystickButtonUp = 0xE8;
+        public const nint f_TouchDown = 0xF0;
+        public const nint f_TouchUp = 0xF8;
+        public const nint f_PenMove = 0x100;
+        public const nint f_PenTouch = 0x108;
+        public const nint f_PenButton = 0x110;
+        public const nint f_focused = 0x1C0;
+        public const nint f_resizable = 0x1C1;
+        public const nint f__CurrentDisplayBindable_k__BackingField = 0x118;
+        public const nint f__WindowMode_k__BackingField = 0x120;
+        public const nint f_isActive = 0x128;
+        public const nint f_mouseInWindow = 0x1C2;
+        public const nint f_pensInWindow = 0x1B0;
+        public const nint f_cursorInWindow = 0x130;
+        public const nint f_visible = 0x1C3;
+        public const nint f_windowState = 0x1B4;
+        public const nint f_windowMaximised = 0x1C4;
+        public const nint f__Scale_k__BackingField = 0x1B8;
+        public const nint f_DisplaysChanged = 0x138;
+        public const nint f_currentDisplay = 0x140;
+        public const nint f_currentDisplayMode = 0x148;
+        public const nint f_sizeFullscreen = 0x150;
+        public const nint f_sizeWindowed = 0x158;
+        public const nint f_windowPositionX = 0x160;
+        public const nint f_windowPositionY = 0x168;
+        public const nint f_windowDisplayIndexBindable = 0x170;
+        public const nint f_minimiseOnFocusLoss = 0x178;
+        public const nint f_storingSizeToConfig = 0x1C5;
+        public const nint f_updatingWindowStateAndSize = 0x1C6;
+        public const nint f_Resized = 0x180;
+        public const nint f_WindowStateChanged = 0x188;
+        public const nint f_Moved = 0x190;
+        public const nint f__ObjectHandle_k__BackingField = 0x1C8;
+        public const nint f_events = 0x1D8;
+        public const nint f_cursorConfineRect = 0x1E0;
+        public const nint f_previousPolledPoint = 0x1F8;
+        public const nint f_currentTextInputProperties = 0x200;
+        public const nint f_activeTouches = 0x210;
+        public const nint f_position = 0x220;
+        public const nint f_size = 0x228;
+        public const nint f_pendingWindowState = 0x230;
+        public const nint f__Displays_k__BackingField = 0x238;
+        public const nint f_displayID = 0x240;
+        public const nint f_bordersSizeSupported = 0x248;
     }
     public static class t_osu_Framework_Platform_SDL3_SDL3Exception
     {
@@ -31718,16 +32670,17 @@ public static class osu_Framework_dll
     }
     public static class t_osu_Framework_Platform_SDL3_SDL3MobileWindow
     {
-        public const nint f__SDLWindowHandle_k__BackingField = 0x1B0;
+        public const nint f__SDLWindowHandle_k__BackingField = 0x198;
         public const nint f_graphicsSurface = 0x8;
-        public const nint f__Exists_k__BackingField = 0x1CC;
+        public const nint f__Exists_k__BackingField = 0x1BC;
         public const nint f__SafeAreaPadding_k__BackingField = 0x10;
         public const nint f_BorderSize = 0x18;
         public const nint f_commandScheduler = 0x20;
         public const nint f_EventScheduler = 0x28;
         public const nint f_title = 0x30;
-        public const nint f_IsWayland = 0x1CD;
-        public const nint f_firstDraw = 0x1CE;
+        public const nint f_IsWayland = 0x1BD;
+        public const nint f_sdlEventLoggingVerbosity = 0x1A8;
+        public const nint f_firstDraw = 0x1BE;
         public const nint f_Update = 0x38;
         public const nint f_Suspended = 0x40;
         public const nint f_Resumed = 0x48;
@@ -31735,70 +32688,68 @@ public static class osu_Framework_dll
         public const nint f_ExitRequested = 0x58;
         public const nint f_Exited = 0x60;
         public const nint f_DragDrop = 0x68;
-        public const nint f_relativeMouseMode = 0x1CF;
+        public const nint f_relativeMouseMode = 0x1BF;
         public const nint f__CursorStateBindable_k__BackingField = 0x70;
         public const nint f_controllers = 0x78;
-        public const nint f_penDeviceTypes = 0x80;
-        public const nint f_ConfineMouseMode = 0x88;
-        public const nint f_pressedButtons = 0x1C0;
-        public const nint f_lastPreciseScroll = 0x1B8;
-        public const nint f_penProximityWorkaround = 0x1D0;
-        public const nint f_MouseEntered = 0x90;
-        public const nint f_MouseLeft = 0x98;
-        public const nint f_MouseWheel = 0xA0;
-        public const nint f_MouseMove = 0xA8;
-        public const nint f_MouseMoveRelative = 0xB0;
-        public const nint f_MouseDown = 0xB8;
-        public const nint f_MouseUp = 0xC0;
-        public const nint f_KeyDown = 0xC8;
-        public const nint f_KeyUp = 0xD0;
-        public const nint f_TextInput = 0xD8;
-        public const nint f_TextEditing = 0xE0;
-        public const nint f_KeymapChanged = 0xE8;
-        public const nint f_JoystickAxisChanged = 0xF0;
-        public const nint f_JoystickButtonDown = 0xF8;
-        public const nint f_JoystickButtonUp = 0x100;
-        public const nint f_TouchDown = 0x108;
-        public const nint f_TouchUp = 0x110;
-        public const nint f_PenMove = 0x118;
-        public const nint f_PenTouch = 0x120;
-        public const nint f_PenButton = 0x128;
-        public const nint f_focused = 0x1D1;
-        public const nint f_resizable = 0x1D2;
-        public const nint f__CurrentDisplayBindable_k__BackingField = 0x130;
-        public const nint f__WindowMode_k__BackingField = 0x138;
-        public const nint f_isActive = 0x140;
-        public const nint f_cursorInWindow = 0x148;
-        public const nint f_visible = 0x1D3;
-        public const nint f_windowState = 0x1C4;
-        public const nint f_windowMaximised = 0x1D4;
-        public const nint f__Scale_k__BackingField = 0x1C8;
-        public const nint f_DisplaysChanged = 0x150;
-        public const nint f_currentDisplay = 0x158;
-        public const nint f_currentDisplayMode = 0x160;
-        public const nint f_sizeFullscreen = 0x168;
-        public const nint f_sizeWindowed = 0x170;
-        public const nint f_windowPositionX = 0x178;
-        public const nint f_windowPositionY = 0x180;
-        public const nint f_windowDisplayIndexBindable = 0x188;
-        public const nint f_minimiseOnFocusLoss = 0x190;
-        public const nint f_storingSizeToConfig = 0x1D5;
-        public const nint f_updatingWindowStateAndSize = 0x1D6;
-        public const nint f_Resized = 0x198;
-        public const nint f_WindowStateChanged = 0x1A0;
-        public const nint f_Moved = 0x1A8;
-        public const nint f__ObjectHandle_k__BackingField = 0x1D8;
-        public const nint f_events = 0x1E8;
-        public const nint f_cursorConfineRect = 0x1F0;
-        public const nint f_previousPolledPoint = 0x208;
-        public const nint f_currentTextInputProperties = 0x210;
-        public const nint f_activeTouches = 0x220;
-        public const nint f_position = 0x230;
-        public const nint f_size = 0x238;
-        public const nint f_pendingWindowState = 0x240;
-        public const nint f__Displays_k__BackingField = 0x248;
-        public const nint f_displayID = 0x250;
-        public const nint f_bordersSizeSupported = 0x258;
+        public const nint f_ConfineMouseMode = 0x80;
+        public const nint f_pressedButtons = 0x1AC;
+        public const nint f_lastPreciseScroll = 0x1A0;
+        public const nint f_MouseWheel = 0x88;
+        public const nint f_MouseMove = 0x90;
+        public const nint f_MouseMoveRelative = 0x98;
+        public const nint f_MouseDown = 0xA0;
+        public const nint f_MouseUp = 0xA8;
+        public const nint f_KeyDown = 0xB0;
+        public const nint f_KeyUp = 0xB8;
+        public const nint f_TextInput = 0xC0;
+        public const nint f_TextEditing = 0xC8;
+        public const nint f_KeymapChanged = 0xD0;
+        public const nint f_JoystickAxisChanged = 0xD8;
+        public const nint f_JoystickButtonDown = 0xE0;
+        public const nint f_JoystickButtonUp = 0xE8;
+        public const nint f_TouchDown = 0xF0;
+        public const nint f_TouchUp = 0xF8;
+        public const nint f_PenMove = 0x100;
+        public const nint f_PenTouch = 0x108;
+        public const nint f_PenButton = 0x110;
+        public const nint f_focused = 0x1C0;
+        public const nint f_resizable = 0x1C1;
+        public const nint f__CurrentDisplayBindable_k__BackingField = 0x118;
+        public const nint f__WindowMode_k__BackingField = 0x120;
+        public const nint f_isActive = 0x128;
+        public const nint f_mouseInWindow = 0x1C2;
+        public const nint f_pensInWindow = 0x1B0;
+        public const nint f_cursorInWindow = 0x130;
+        public const nint f_visible = 0x1C3;
+        public const nint f_windowState = 0x1B4;
+        public const nint f_windowMaximised = 0x1C4;
+        public const nint f__Scale_k__BackingField = 0x1B8;
+        public const nint f_DisplaysChanged = 0x138;
+        public const nint f_currentDisplay = 0x140;
+        public const nint f_currentDisplayMode = 0x148;
+        public const nint f_sizeFullscreen = 0x150;
+        public const nint f_sizeWindowed = 0x158;
+        public const nint f_windowPositionX = 0x160;
+        public const nint f_windowPositionY = 0x168;
+        public const nint f_windowDisplayIndexBindable = 0x170;
+        public const nint f_minimiseOnFocusLoss = 0x178;
+        public const nint f_storingSizeToConfig = 0x1C5;
+        public const nint f_updatingWindowStateAndSize = 0x1C6;
+        public const nint f_Resized = 0x180;
+        public const nint f_WindowStateChanged = 0x188;
+        public const nint f_Moved = 0x190;
+        public const nint f__ObjectHandle_k__BackingField = 0x1C8;
+        public const nint f_events = 0x1D8;
+        public const nint f_cursorConfineRect = 0x1E0;
+        public const nint f_previousPolledPoint = 0x1F8;
+        public const nint f_currentTextInputProperties = 0x200;
+        public const nint f_activeTouches = 0x210;
+        public const nint f_position = 0x220;
+        public const nint f_size = 0x228;
+        public const nint f_pendingWindowState = 0x230;
+        public const nint f__Displays_k__BackingField = 0x238;
+        public const nint f_displayID = 0x240;
+        public const nint f_bordersSizeSupported = 0x248;
     }
     public static class t_osu_Framework_Platform_SDL3_SDL3ReadableKeyCombinationProvider
     {
@@ -31806,16 +32757,17 @@ public static class osu_Framework_dll
     }
     public static class t_osu_Framework_Platform_SDL3_SDL3Window
     {
-        public const nint f__SDLWindowHandle_k__BackingField = 0x1B0;
+        public const nint f__SDLWindowHandle_k__BackingField = 0x198;
         public const nint f_graphicsSurface = 0x8;
-        public const nint f__Exists_k__BackingField = 0x1CC;
+        public const nint f__Exists_k__BackingField = 0x1BC;
         public const nint f__SafeAreaPadding_k__BackingField = 0x10;
         public const nint f_BorderSize = 0x18;
         public const nint f_commandScheduler = 0x20;
         public const nint f_EventScheduler = 0x28;
         public const nint f_title = 0x30;
-        public const nint f_IsWayland = 0x1CD;
-        public const nint f_firstDraw = 0x1CE;
+        public const nint f_IsWayland = 0x1BD;
+        public const nint f_sdlEventLoggingVerbosity = 0x1A8;
+        public const nint f_firstDraw = 0x1BE;
         public const nint f_Update = 0x38;
         public const nint f_Suspended = 0x40;
         public const nint f_Resumed = 0x48;
@@ -31823,139 +32775,137 @@ public static class osu_Framework_dll
         public const nint f_ExitRequested = 0x58;
         public const nint f_Exited = 0x60;
         public const nint f_DragDrop = 0x68;
-        public const nint f_relativeMouseMode = 0x1CF;
+        public const nint f_relativeMouseMode = 0x1BF;
         public const nint f__CursorStateBindable_k__BackingField = 0x70;
         public const nint f_controllers = 0x78;
-        public const nint f_penDeviceTypes = 0x80;
-        public const nint f_ConfineMouseMode = 0x88;
-        public const nint f_pressedButtons = 0x1C0;
-        public const nint f_lastPreciseScroll = 0x1B8;
-        public const nint f_penProximityWorkaround = 0x1D0;
-        public const nint f_MouseEntered = 0x90;
-        public const nint f_MouseLeft = 0x98;
-        public const nint f_MouseWheel = 0xA0;
-        public const nint f_MouseMove = 0xA8;
-        public const nint f_MouseMoveRelative = 0xB0;
-        public const nint f_MouseDown = 0xB8;
-        public const nint f_MouseUp = 0xC0;
-        public const nint f_KeyDown = 0xC8;
-        public const nint f_KeyUp = 0xD0;
-        public const nint f_TextInput = 0xD8;
-        public const nint f_TextEditing = 0xE0;
-        public const nint f_KeymapChanged = 0xE8;
-        public const nint f_JoystickAxisChanged = 0xF0;
-        public const nint f_JoystickButtonDown = 0xF8;
-        public const nint f_JoystickButtonUp = 0x100;
-        public const nint f_TouchDown = 0x108;
-        public const nint f_TouchUp = 0x110;
-        public const nint f_PenMove = 0x118;
-        public const nint f_PenTouch = 0x120;
-        public const nint f_PenButton = 0x128;
-        public const nint f_focused = 0x1D1;
-        public const nint f_resizable = 0x1D2;
-        public const nint f__CurrentDisplayBindable_k__BackingField = 0x130;
-        public const nint f__WindowMode_k__BackingField = 0x138;
-        public const nint f_isActive = 0x140;
-        public const nint f_cursorInWindow = 0x148;
-        public const nint f_visible = 0x1D3;
-        public const nint f_windowState = 0x1C4;
-        public const nint f_windowMaximised = 0x1D4;
-        public const nint f__Scale_k__BackingField = 0x1C8;
-        public const nint f_DisplaysChanged = 0x150;
-        public const nint f_currentDisplay = 0x158;
-        public const nint f_currentDisplayMode = 0x160;
-        public const nint f_sizeFullscreen = 0x168;
-        public const nint f_sizeWindowed = 0x170;
-        public const nint f_windowPositionX = 0x178;
-        public const nint f_windowPositionY = 0x180;
-        public const nint f_windowDisplayIndexBindable = 0x188;
-        public const nint f_minimiseOnFocusLoss = 0x190;
-        public const nint f_storingSizeToConfig = 0x1D5;
-        public const nint f_updatingWindowStateAndSize = 0x1D6;
-        public const nint f_Resized = 0x198;
-        public const nint f_WindowStateChanged = 0x1A0;
-        public const nint f_Moved = 0x1A8;
-        public const nint f__ObjectHandle_k__BackingField = 0x1D8;
-        public const nint f_events = 0x1E8;
-        public const nint f_cursorConfineRect = 0x1F0;
-        public const nint f_previousPolledPoint = 0x208;
-        public const nint f_currentTextInputProperties = 0x210;
-        public const nint f_activeTouches = 0x220;
-        public const nint f_position = 0x230;
-        public const nint f_size = 0x238;
-        public const nint f_pendingWindowState = 0x240;
-        public const nint f__Displays_k__BackingField = 0x248;
-        public const nint f_displayID = 0x250;
-        public const nint f_bordersSizeSupported = 0x258;
+        public const nint f_ConfineMouseMode = 0x80;
+        public const nint f_pressedButtons = 0x1AC;
+        public const nint f_lastPreciseScroll = 0x1A0;
+        public const nint f_MouseWheel = 0x88;
+        public const nint f_MouseMove = 0x90;
+        public const nint f_MouseMoveRelative = 0x98;
+        public const nint f_MouseDown = 0xA0;
+        public const nint f_MouseUp = 0xA8;
+        public const nint f_KeyDown = 0xB0;
+        public const nint f_KeyUp = 0xB8;
+        public const nint f_TextInput = 0xC0;
+        public const nint f_TextEditing = 0xC8;
+        public const nint f_KeymapChanged = 0xD0;
+        public const nint f_JoystickAxisChanged = 0xD8;
+        public const nint f_JoystickButtonDown = 0xE0;
+        public const nint f_JoystickButtonUp = 0xE8;
+        public const nint f_TouchDown = 0xF0;
+        public const nint f_TouchUp = 0xF8;
+        public const nint f_PenMove = 0x100;
+        public const nint f_PenTouch = 0x108;
+        public const nint f_PenButton = 0x110;
+        public const nint f_focused = 0x1C0;
+        public const nint f_resizable = 0x1C1;
+        public const nint f__CurrentDisplayBindable_k__BackingField = 0x118;
+        public const nint f__WindowMode_k__BackingField = 0x120;
+        public const nint f_isActive = 0x128;
+        public const nint f_mouseInWindow = 0x1C2;
+        public const nint f_pensInWindow = 0x1B0;
+        public const nint f_cursorInWindow = 0x130;
+        public const nint f_visible = 0x1C3;
+        public const nint f_windowState = 0x1B4;
+        public const nint f_windowMaximised = 0x1C4;
+        public const nint f__Scale_k__BackingField = 0x1B8;
+        public const nint f_DisplaysChanged = 0x138;
+        public const nint f_currentDisplay = 0x140;
+        public const nint f_currentDisplayMode = 0x148;
+        public const nint f_sizeFullscreen = 0x150;
+        public const nint f_sizeWindowed = 0x158;
+        public const nint f_windowPositionX = 0x160;
+        public const nint f_windowPositionY = 0x168;
+        public const nint f_windowDisplayIndexBindable = 0x170;
+        public const nint f_minimiseOnFocusLoss = 0x178;
+        public const nint f_storingSizeToConfig = 0x1C5;
+        public const nint f_updatingWindowStateAndSize = 0x1C6;
+        public const nint f_Resized = 0x180;
+        public const nint f_WindowStateChanged = 0x188;
+        public const nint f_Moved = 0x190;
+        public const nint f__ObjectHandle_k__BackingField = 0x1C8;
+        public const nint f_events = 0x1D8;
+        public const nint f_cursorConfineRect = 0x1E0;
+        public const nint f_previousPolledPoint = 0x1F8;
+        public const nint f_currentTextInputProperties = 0x200;
+        public const nint f_activeTouches = 0x210;
+        public const nint f_position = 0x220;
+        public const nint f_size = 0x228;
+        public const nint f_pendingWindowState = 0x230;
+        public const nint f__Displays_k__BackingField = 0x238;
+        public const nint f_displayID = 0x240;
+        public const nint f_bordersSizeSupported = 0x248;
     }
-    public static class t_osu_Framework_Platform_SDL3_SDL3Window___c__DisplayClass102_0
+    public static class t_osu_Framework_Platform_SDL3_SDL3Window___c__DisplayClass104_0
     {
         public const nint f___4__this = 0x8;
         public const nint f_value = 0x10;
     }
-    public static class t_osu_Framework_Platform_SDL3_SDL3Window___c__DisplayClass104_0
+    public static class t_osu_Framework_Platform_SDL3_SDL3Window___c__DisplayClass106_0
     {
         public const nint f_value = 0x8;
     }
-    public static class t_osu_Framework_Platform_SDL3_SDL3Window___c__DisplayClass117_0
+    public static class t_osu_Framework_Platform_SDL3_SDL3Window___c__DisplayClass118_0
     {
         public const nint f_cursorVisible = 0x8;
     }
-    public static class t_osu_Framework_Platform_SDL3_SDL3Window___c__DisplayClass118_0
+    public static class t_osu_Framework_Platform_SDL3_SDL3Window___c__DisplayClass119_0
     {
         public const nint f___4__this = 0x8;
         public const nint f_confined = 0x10;
     }
-    public static class t_osu_Framework_Platform_SDL3_SDL3Window___c__DisplayClass126_0
+    public static class t_osu_Framework_Platform_SDL3_SDL3Window___c__DisplayClass127_0
     {
         public const nint f___4__this = 0x8;
         public const nint f_properties = 0x10;
     }
-    public static class t_osu_Framework_Platform_SDL3_SDL3Window___c__DisplayClass129_0
+    public static class t_osu_Framework_Platform_SDL3_SDL3Window___c__DisplayClass130_0
     {
         public const nint f___4__this = 0x8;
         public const nint f_rect = 0x10;
     }
-    public static class t_osu_Framework_Platform_SDL3_SDL3Window___c__DisplayClass164_0
+    public static class t_osu_Framework_Platform_SDL3_SDL3Window___c__DisplayClass163_0
     {
         public const nint f___4__this = 0x8;
         public const nint f_mousePosition = 0x10;
     }
-    public static class t_osu_Framework_Platform_SDL3_SDL3Window___c__DisplayClass230_0
+    public static class t_osu_Framework_Platform_SDL3_SDL3Window___c__DisplayClass223_0
     {
         public const nint f_e = 0x8;
     }
-    public static class t_osu_Framework_Platform_SDL3_SDL3Window___c__DisplayClass230_1
+    public static class t_osu_Framework_Platform_SDL3_SDL3Window___c__DisplayClass223_1
     {
         public const nint f___4__this = 0x8;
         public const nint f_min = 0x10;
     }
-    public static class t_osu_Framework_Platform_SDL3_SDL3Window___c__DisplayClass230_2
+    public static class t_osu_Framework_Platform_SDL3_SDL3Window___c__DisplayClass223_2
     {
         public const nint f___4__this = 0x8;
         public const nint f_max = 0x10;
     }
-    public static class t_osu_Framework_Platform_SDL3_SDL3Window___c__DisplayClass243_0
+    public static class t_osu_Framework_Platform_SDL3_SDL3Window___c__DisplayClass236_0
     {
         public const nint f___4__this = 0x8;
         public const nint f_value = 0x10;
     }
-    public static class t_osu_Framework_Platform_SDL3_SDL3Window___c__DisplayClass249_0
+    public static class t_osu_Framework_Platform_SDL3_SDL3Window___c__DisplayClass242_0
     {
         public const nint f___4__this = 0x8;
         public const nint f_value = 0x10;
     }
-    public static class t_osu_Framework_Platform_SDL3_SDL3Window___c__DisplayClass275_0
+    public static class t_osu_Framework_Platform_SDL3_SDL3Window___c__DisplayClass271_0
     {
         public const nint f_value = 0x10;
         public const nint f___4__this = 0x8;
     }
-    public static class t_osu_Framework_Platform_SDL3_SDL3Window___c__DisplayClass60_0
+    public static class t_osu_Framework_Platform_SDL3_SDL3Window___c__DisplayClass62_0
     {
         public const nint f___4__this = 0x8;
         public const nint f_flashUntilFocused = 0x10;
     }
-    public static class t_osu_Framework_Platform_SDL3_SDL3Window___c__DisplayClass64_0
+    public static class t_osu_Framework_Platform_SDL3_SDL3Window___c__DisplayClass66_0
     {
         public const nint f___4__this = 0x8;
         public const nint f_pixelMemory = 0x10;
@@ -32212,16 +33162,17 @@ public static class osu_Framework_dll
     }
     public static class t_osu_Framework_Platform_Windows_SDL3WindowsWindow
     {
-        public const nint f__SDLWindowHandle_k__BackingField = 0x1B0;
+        public const nint f__SDLWindowHandle_k__BackingField = 0x198;
         public const nint f_graphicsSurface = 0x8;
-        public const nint f__Exists_k__BackingField = 0x1CC;
+        public const nint f__Exists_k__BackingField = 0x1BC;
         public const nint f__SafeAreaPadding_k__BackingField = 0x10;
         public const nint f_BorderSize = 0x18;
         public const nint f_commandScheduler = 0x20;
         public const nint f_EventScheduler = 0x28;
         public const nint f_title = 0x30;
-        public const nint f_IsWayland = 0x1CD;
-        public const nint f_firstDraw = 0x1CE;
+        public const nint f_IsWayland = 0x1BD;
+        public const nint f_sdlEventLoggingVerbosity = 0x1A8;
+        public const nint f_firstDraw = 0x1BE;
         public const nint f_Update = 0x38;
         public const nint f_Suspended = 0x40;
         public const nint f_Resumed = 0x48;
@@ -32229,74 +33180,72 @@ public static class osu_Framework_dll
         public const nint f_ExitRequested = 0x58;
         public const nint f_Exited = 0x60;
         public const nint f_DragDrop = 0x68;
-        public const nint f_relativeMouseMode = 0x1CF;
+        public const nint f_relativeMouseMode = 0x1BF;
         public const nint f__CursorStateBindable_k__BackingField = 0x70;
         public const nint f_controllers = 0x78;
-        public const nint f_penDeviceTypes = 0x80;
-        public const nint f_ConfineMouseMode = 0x88;
-        public const nint f_pressedButtons = 0x1C0;
-        public const nint f_lastPreciseScroll = 0x1B8;
-        public const nint f_penProximityWorkaround = 0x1D0;
-        public const nint f_MouseEntered = 0x90;
-        public const nint f_MouseLeft = 0x98;
-        public const nint f_MouseWheel = 0xA0;
-        public const nint f_MouseMove = 0xA8;
-        public const nint f_MouseMoveRelative = 0xB0;
-        public const nint f_MouseDown = 0xB8;
-        public const nint f_MouseUp = 0xC0;
-        public const nint f_KeyDown = 0xC8;
-        public const nint f_KeyUp = 0xD0;
-        public const nint f_TextInput = 0xD8;
-        public const nint f_TextEditing = 0xE0;
-        public const nint f_KeymapChanged = 0xE8;
-        public const nint f_JoystickAxisChanged = 0xF0;
-        public const nint f_JoystickButtonDown = 0xF8;
-        public const nint f_JoystickButtonUp = 0x100;
-        public const nint f_TouchDown = 0x108;
-        public const nint f_TouchUp = 0x110;
-        public const nint f_PenMove = 0x118;
-        public const nint f_PenTouch = 0x120;
-        public const nint f_PenButton = 0x128;
-        public const nint f_focused = 0x1D1;
-        public const nint f_resizable = 0x1D2;
-        public const nint f__CurrentDisplayBindable_k__BackingField = 0x130;
-        public const nint f__WindowMode_k__BackingField = 0x138;
-        public const nint f_isActive = 0x140;
-        public const nint f_cursorInWindow = 0x148;
-        public const nint f_visible = 0x1D3;
-        public const nint f_windowState = 0x1C4;
-        public const nint f_windowMaximised = 0x1D4;
-        public const nint f__Scale_k__BackingField = 0x1C8;
-        public const nint f_DisplaysChanged = 0x150;
-        public const nint f_currentDisplay = 0x158;
-        public const nint f_currentDisplayMode = 0x160;
-        public const nint f_sizeFullscreen = 0x168;
-        public const nint f_sizeWindowed = 0x170;
-        public const nint f_windowPositionX = 0x178;
-        public const nint f_windowPositionY = 0x180;
-        public const nint f_windowDisplayIndexBindable = 0x188;
-        public const nint f_minimiseOnFocusLoss = 0x190;
-        public const nint f_storingSizeToConfig = 0x1D5;
-        public const nint f_updatingWindowStateAndSize = 0x1D6;
-        public const nint f_Resized = 0x198;
-        public const nint f_WindowStateChanged = 0x1A0;
-        public const nint f_Moved = 0x1A8;
-        public const nint f__ObjectHandle_k__BackingField = 0x1D8;
-        public const nint f_events = 0x1E8;
-        public const nint f_cursorConfineRect = 0x1F0;
-        public const nint f_previousPolledPoint = 0x208;
-        public const nint f_currentTextInputProperties = 0x210;
-        public const nint f_activeTouches = 0x220;
-        public const nint f_position = 0x230;
-        public const nint f_size = 0x238;
-        public const nint f_pendingWindowState = 0x240;
-        public const nint f__Displays_k__BackingField = 0x248;
-        public const nint f_displayID = 0x250;
-        public const nint f_bordersSizeSupported = 0x258;
-        public const nint f_smallIcon = 0x260;
-        public const nint f_largeIcon = 0x268;
-        public const nint f_applyBorderlessWindowHack = 0x270;
-        public const nint f__LastMousePosition_k__BackingField = 0x274;
+        public const nint f_ConfineMouseMode = 0x80;
+        public const nint f_pressedButtons = 0x1AC;
+        public const nint f_lastPreciseScroll = 0x1A0;
+        public const nint f_MouseWheel = 0x88;
+        public const nint f_MouseMove = 0x90;
+        public const nint f_MouseMoveRelative = 0x98;
+        public const nint f_MouseDown = 0xA0;
+        public const nint f_MouseUp = 0xA8;
+        public const nint f_KeyDown = 0xB0;
+        public const nint f_KeyUp = 0xB8;
+        public const nint f_TextInput = 0xC0;
+        public const nint f_TextEditing = 0xC8;
+        public const nint f_KeymapChanged = 0xD0;
+        public const nint f_JoystickAxisChanged = 0xD8;
+        public const nint f_JoystickButtonDown = 0xE0;
+        public const nint f_JoystickButtonUp = 0xE8;
+        public const nint f_TouchDown = 0xF0;
+        public const nint f_TouchUp = 0xF8;
+        public const nint f_PenMove = 0x100;
+        public const nint f_PenTouch = 0x108;
+        public const nint f_PenButton = 0x110;
+        public const nint f_focused = 0x1C0;
+        public const nint f_resizable = 0x1C1;
+        public const nint f__CurrentDisplayBindable_k__BackingField = 0x118;
+        public const nint f__WindowMode_k__BackingField = 0x120;
+        public const nint f_isActive = 0x128;
+        public const nint f_mouseInWindow = 0x1C2;
+        public const nint f_pensInWindow = 0x1B0;
+        public const nint f_cursorInWindow = 0x130;
+        public const nint f_visible = 0x1C3;
+        public const nint f_windowState = 0x1B4;
+        public const nint f_windowMaximised = 0x1C4;
+        public const nint f__Scale_k__BackingField = 0x1B8;
+        public const nint f_DisplaysChanged = 0x138;
+        public const nint f_currentDisplay = 0x140;
+        public const nint f_currentDisplayMode = 0x148;
+        public const nint f_sizeFullscreen = 0x150;
+        public const nint f_sizeWindowed = 0x158;
+        public const nint f_windowPositionX = 0x160;
+        public const nint f_windowPositionY = 0x168;
+        public const nint f_windowDisplayIndexBindable = 0x170;
+        public const nint f_minimiseOnFocusLoss = 0x178;
+        public const nint f_storingSizeToConfig = 0x1C5;
+        public const nint f_updatingWindowStateAndSize = 0x1C6;
+        public const nint f_Resized = 0x180;
+        public const nint f_WindowStateChanged = 0x188;
+        public const nint f_Moved = 0x190;
+        public const nint f__ObjectHandle_k__BackingField = 0x1C8;
+        public const nint f_events = 0x1D8;
+        public const nint f_cursorConfineRect = 0x1E0;
+        public const nint f_previousPolledPoint = 0x1F8;
+        public const nint f_currentTextInputProperties = 0x200;
+        public const nint f_activeTouches = 0x210;
+        public const nint f_position = 0x220;
+        public const nint f_size = 0x228;
+        public const nint f_pendingWindowState = 0x230;
+        public const nint f__Displays_k__BackingField = 0x238;
+        public const nint f_displayID = 0x240;
+        public const nint f_bordersSizeSupported = 0x248;
+        public const nint f_smallIcon = 0x250;
+        public const nint f_largeIcon = 0x258;
+        public const nint f_applyBorderlessWindowHack = 0x260;
+        public const nint f__LastMousePosition_k__BackingField = 0x264;
     }
     public static class t_osu_Framework_Platform_Windows_SDL3WindowsWindow___c__DisplayClass16_0
     {
@@ -37303,16 +38252,16 @@ public static class osu_Framework_dll
         public const nint f_pauseRequested = 0x88;
         public const nint f_exitRequested = 0x89;
         public const nint f_managers = 0x90;
-        public const nint f_frameCount = 0xB0;
+        public const nint f_frameCount = 0xB8;
         public const nint f_wasapiProcedure = 0x98;
         public const nint f_wasapiNotifyProcedure = 0xA0;
-        public const nint f_globalMixerHandle = 0xA8;
+        public const nint f_wasapiPendingRecoveryInit = 0xA8;
+        public const nint f_globalMixerHandle = 0xB0;
     }
-    public static class t_osu_Framework_Threading_AudioThread___c__DisplayClass21_0
+    public static class t_osu_Framework_Threading_AudioThread___c__DisplayClass22_0
     {
         public const nint f_device = 0x10;
         public const nint f___4__this = 0x8;
-        public const nint f_notify = 0x18;
     }
     public static class t_osu_Framework_Threading_DrawThread
     {
@@ -37653,10 +38602,11 @@ public static class osu_Framework_dll
     public static class t_osu_Framework_Configuration_FrameSync
     {
         public const long f_VSync = 0;
-        public const long f_Limit2x = 1;
-        public const long f_Limit4x = 2;
-        public const long f_Limit8x = 3;
-        public const long f_Unlimited = 4;
+        public const long f_VSyncVRR = 1;
+        public const long f_Limit2x = 2;
+        public const long f_Limit4x = 3;
+        public const long f_Limit8x = 4;
+        public const long f_Unlimited = 5;
     }
     public static class t_osu_Framework_Configuration_FrameworkSetting
     {
@@ -38014,6 +38964,7 @@ public static class osu_Framework_dll
     {
         public const long f_R8G8B8A8Float = 0;
         public const long f_R16Float = 1;
+        public const long f_R8Float = 2;
     }
     public static class t_osu_Framework_Graphics_RotationDirection
     {
@@ -38104,6 +39055,14 @@ public static class osu_Framework_dll
     {
         public const long f_Properties = 0;
         public const long f_Transforms = 1;
+    }
+    public static class t_osu_Framework_Graphics_Visualisation_TextureInspector_Channel
+    {
+        public const long f_All = 0;
+        public const long f_R = 1;
+        public const long f_G = 2;
+        public const long f_B = 3;
+        public const long f_A = 4;
     }
     public static class t_osu_Framework_Graphics_Visualisation_TreeContainerStatus
     {

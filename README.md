@@ -2,7 +2,7 @@
 
 [![Rust](https://github.com/Kiy0w0/osunayo/actions/workflows/rust.yml/badge.svg)](https://github.com/Kiy0w0/osunayo/actions/workflows/rust.yml)
 [![license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![osu!lazer](https://img.shields.io/badge/osu%21lazer-2026.1005.0-ff66aa.svg)](output/info.json)
+[![osu!lazer](https://img.shields.io/badge/osu%21lazer-2026.1117.0-ff66aa.svg)](output/info.json)
 [![rustc](https://img.shields.io/badge/rustc-1.85%2B-dea584.svg?logo=rust)](https://doc.rust-lang.org/edition-guide/rust-2024/)
 
 Static field-offset dumper for [osu!lazer](https://github.com/ppy/osu), laid out like

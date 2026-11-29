@@ -3219,21 +3219,21 @@
         "metadata": [],
         "parent": "osu.Game.Rulesets.Edit.ScrollingHitObjectComposer`2"
       },
-      "osu.Game.Rulesets.Catch.Edit.CatchHitObjectComposer+<>c__DisplayClass24_0": {
+      "osu.Game.Rulesets.Catch.Edit.CatchHitObjectComposer+<>c__DisplayClass23_0": {
         "fields": {
           "time": 8
         },
         "metadata": [],
         "parent": "System.Object"
       },
-      "osu.Game.Rulesets.Catch.Edit.CatchHitObjectComposer+<>c__DisplayClass30_0": {
+      "osu.Game.Rulesets.Catch.Edit.CatchHitObjectComposer+<>c__DisplayClass29_0": {
         "fields": {
           "timestamp": 8
         },
         "metadata": [],
         "parent": "System.Object"
       },
-      "osu.Game.Rulesets.Catch.Edit.CatchHitObjectComposer+<>c__DisplayClass30_1": {
+      "osu.Game.Rulesets.Catch.Edit.CatchHitObjectComposer+<>c__DisplayClass29_1": {
         "fields": {
           "combo": 16,
           "current": 8
@@ -3690,7 +3690,7 @@
           "<Config>k__BackingField": 872,
           "playfield": 880,
           "<Overlays>k__BackingField": 888,
-          "audioContainer": 896,
+          "gameplayMixer": 896,
           "<FrameStableComponents>k__BackingField": 904,
           "Beatmap": 912,
           "<Mods>k__BackingField": 920,
@@ -3699,17 +3699,18 @@
           "configTracker": 944,
           "frameStabilityContainer": 952,
           "dependencies": 960,
-          "frameStablePlayback": 976,
-          "<config>k__BackingField": 968,
-          "Direction": 984,
-          "TimeRange": 992,
-          "ControlPoints": 1000,
-          "scrollingInfo": 1008,
-          "<player>k__BackingField": 1016,
-          "visualisationMethod": 1032,
-          "scheduledScrollSpeedAdjustment": 1024,
-          "<editorBeatmap>k__BackingField": 1040,
-          "TimeRangeMultiplier": 1048
+          "frameStablePlayback": 984,
+          "hitsoundVolume": 968,
+          "<config>k__BackingField": 976,
+          "Direction": 992,
+          "TimeRange": 1000,
+          "ControlPoints": 1008,
+          "scrollingInfo": 1016,
+          "<player>k__BackingField": 1024,
+          "visualisationMethod": 1040,
+          "scheduledScrollSpeedAdjustment": 1032,
+          "<editorBeatmap>k__BackingField": 1048,
+          "TimeRangeMultiplier": 1056
         },
         "metadata": [],
         "parent": "osu.Game.Rulesets.Catch.UI.DrawableCatchRuleset"
@@ -6343,21 +6344,22 @@
           "Failed": 560,
           "FailConditions": 568,
           "Health": 576,
-          "<HasFailed>k__BackingField": 584,
-          "<DrainRate>k__BackingField": 616,
-          "<Beatmap>k__BackingField": 592,
-          "DrainStartTime": 624,
-          "DrainLenience": 632,
-          "healthIncreases": 600,
-          "gameplayEndTime": 640,
-          "targetMinimumHealth": 648,
-          "noDrainPeriodTracker": 608,
-          "OnIterationFail": 656,
-          "OnIterationSuccess": 664,
-          "<HpMultiplierNormal>k__BackingField": 672,
-          "lowestHpEver": 680,
-          "lowestHpEnd": 688,
-          "hpRecoveryAvailable": 696
+          "<HasFailed>k__BackingField": 592,
+          "<healthGraph>k__BackingField": 584,
+          "<DrainRate>k__BackingField": 624,
+          "<Beatmap>k__BackingField": 600,
+          "DrainStartTime": 632,
+          "DrainLenience": 640,
+          "healthIncreases": 608,
+          "gameplayEndTime": 648,
+          "targetMinimumHealth": 656,
+          "noDrainPeriodTracker": 616,
+          "OnIterationFail": 664,
+          "OnIterationSuccess": 672,
+          "<HpMultiplierNormal>k__BackingField": 680,
+          "lowestHpEver": 688,
+          "lowestHpEnd": 696,
+          "hpRecoveryAvailable": 704
         },
         "metadata": [],
         "parent": "osu.Game.Rulesets.Scoring.LegacyDrainingHealthProcessor"
@@ -10987,7 +10989,7 @@
           "<Config>k__BackingField": 872,
           "playfield": 880,
           "<Overlays>k__BackingField": 888,
-          "audioContainer": 896,
+          "gameplayMixer": 896,
           "<FrameStableComponents>k__BackingField": 904,
           "Beatmap": 912,
           "<Mods>k__BackingField": 920,
@@ -10996,15 +10998,16 @@
           "configTracker": 944,
           "frameStabilityContainer": 952,
           "dependencies": 960,
-          "frameStablePlayback": 976,
-          "<config>k__BackingField": 968,
-          "Direction": 984,
-          "TimeRange": 992,
-          "ControlPoints": 1000,
-          "scrollingInfo": 1008,
-          "<player>k__BackingField": 1016,
-          "visualisationMethod": 1032,
-          "scheduledScrollSpeedAdjustment": 1024
+          "frameStablePlayback": 984,
+          "hitsoundVolume": 968,
+          "<config>k__BackingField": 976,
+          "Direction": 992,
+          "TimeRange": 1000,
+          "ControlPoints": 1008,
+          "scrollingInfo": 1016,
+          "<player>k__BackingField": 1024,
+          "visualisationMethod": 1040,
+          "scheduledScrollSpeedAdjustment": 1032
         },
         "metadata": [],
         "parent": "osu.Game.Rulesets.UI.Scrolling.DrawableScrollingRuleset`1"

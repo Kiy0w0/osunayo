@@ -1208,7 +1208,7 @@ public static class osu_Game_Rulesets_Taiko_dll
         public const nint f__Config_k__BackingField = 0x368;
         public const nint f_playfield = 0x370;
         public const nint f__Overlays_k__BackingField = 0x378;
-        public const nint f_audioContainer = 0x380;
+        public const nint f_gameplayMixer = 0x380;
         public const nint f__FrameStableComponents_k__BackingField = 0x388;
         public const nint f_Beatmap = 0x390;
         public const nint f__Mods_k__BackingField = 0x398;
@@ -1217,18 +1217,19 @@ public static class osu_Game_Rulesets_Taiko_dll
         public const nint f_configTracker = 0x3B0;
         public const nint f_frameStabilityContainer = 0x3B8;
         public const nint f_dependencies = 0x3C0;
-        public const nint f_frameStablePlayback = 0x3D0;
-        public const nint f__config_k__BackingField = 0x3C8;
-        public const nint f_Direction = 0x3D8;
-        public const nint f_TimeRange = 0x3E0;
-        public const nint f_ControlPoints = 0x3E8;
-        public const nint f_scrollingInfo = 0x3F0;
-        public const nint f__player_k__BackingField = 0x3F8;
-        public const nint f_visualisationMethod = 0x408;
-        public const nint f_scheduledScrollSpeedAdjustment = 0x400;
-        public const nint f_LockPlayfieldAspectRange = 0x410;
-        public const nint f_scroller = 0x418;
-        public const nint f__ShowSpeedChanges_k__BackingField = 0x420;
+        public const nint f_frameStablePlayback = 0x3D8;
+        public const nint f_hitsoundVolume = 0x3C8;
+        public const nint f__config_k__BackingField = 0x3D0;
+        public const nint f_Direction = 0x3E0;
+        public const nint f_TimeRange = 0x3E8;
+        public const nint f_ControlPoints = 0x3F0;
+        public const nint f_scrollingInfo = 0x3F8;
+        public const nint f__player_k__BackingField = 0x400;
+        public const nint f_visualisationMethod = 0x410;
+        public const nint f_scheduledScrollSpeedAdjustment = 0x408;
+        public const nint f_LockPlayfieldAspectRange = 0x418;
+        public const nint f_scroller = 0x420;
+        public const nint f__ShowSpeedChanges_k__BackingField = 0x428;
     }
     public static class t_osu_Game_Rulesets_Taiko_Edit_DrumRollCompositionTool
     {
@@ -4541,11 +4542,12 @@ public static class osu_Game_Rulesets_Taiko_dll
         public const nint f_Failed = 0x230;
         public const nint f_FailConditions = 0x238;
         public const nint f_Health = 0x240;
-        public const nint f__HasFailed_k__BackingField = 0x248;
-        public const nint f_requiredHealth = 0x250;
-        public const nint f_hpMultiplier = 0x258;
-        public const nint f_hpMissMultiplier = 0x260;
-        public const nint f_sumOfMaxHealthIncreases = 0x268;
+        public const nint f__HasFailed_k__BackingField = 0x250;
+        public const nint f__healthGraph_k__BackingField = 0x248;
+        public const nint f_requiredHealth = 0x258;
+        public const nint f_hpMultiplier = 0x260;
+        public const nint f_hpMissMultiplier = 0x268;
+        public const nint f_sumOfMaxHealthIncreases = 0x270;
     }
     public static class t_osu_Game_Rulesets_Taiko_Scoring_TaikoHitWindows
     {
@@ -11006,7 +11008,7 @@ public static class osu_Game_Rulesets_Taiko_dll
         public const nint f__Config_k__BackingField = 0x368;
         public const nint f_playfield = 0x370;
         public const nint f__Overlays_k__BackingField = 0x378;
-        public const nint f_audioContainer = 0x380;
+        public const nint f_gameplayMixer = 0x380;
         public const nint f__FrameStableComponents_k__BackingField = 0x388;
         public const nint f_Beatmap = 0x390;
         public const nint f__Mods_k__BackingField = 0x398;
@@ -11015,17 +11017,18 @@ public static class osu_Game_Rulesets_Taiko_dll
         public const nint f_configTracker = 0x3B0;
         public const nint f_frameStabilityContainer = 0x3B8;
         public const nint f_dependencies = 0x3C0;
-        public const nint f_frameStablePlayback = 0x3D0;
-        public const nint f__config_k__BackingField = 0x3C8;
-        public const nint f_Direction = 0x3D8;
-        public const nint f_TimeRange = 0x3E0;
-        public const nint f_ControlPoints = 0x3E8;
-        public const nint f_scrollingInfo = 0x3F0;
-        public const nint f__player_k__BackingField = 0x3F8;
-        public const nint f_visualisationMethod = 0x408;
-        public const nint f_scheduledScrollSpeedAdjustment = 0x400;
-        public const nint f_LockPlayfieldAspectRange = 0x410;
-        public const nint f_scroller = 0x418;
+        public const nint f_frameStablePlayback = 0x3D8;
+        public const nint f_hitsoundVolume = 0x3C8;
+        public const nint f__config_k__BackingField = 0x3D0;
+        public const nint f_Direction = 0x3E0;
+        public const nint f_TimeRange = 0x3E8;
+        public const nint f_ControlPoints = 0x3F0;
+        public const nint f_scrollingInfo = 0x3F8;
+        public const nint f__player_k__BackingField = 0x400;
+        public const nint f_visualisationMethod = 0x410;
+        public const nint f_scheduledScrollSpeedAdjustment = 0x408;
+        public const nint f_LockPlayfieldAspectRange = 0x418;
+        public const nint f_scroller = 0x420;
     }
     public static class t_osu_Game_Rulesets_Taiko_UI_DrumRollHitContainer
     {
@@ -11480,6 +11483,7 @@ public static class osu_Game_Rulesets_Taiko_dll
         public const nint f_leftRim = 0x370;
         public const nint f_rightRim = 0x378;
         public const nint f_configTouchControlScheme = 0x380;
+        public const nint f_configDrumTouchSize = 0x388;
     }
     public static class t_osu_Game_Rulesets_Taiko_UI_DrumTouchInputArea_DrumSegment
     {
@@ -13114,8 +13118,9 @@ public static class osu_Game_Rulesets_Taiko_dll
     public static class t_osu_Game_Rulesets_Taiko_Configuration_TaikoRulesetSetting
     {
         public const long f_TouchControlScheme = 0;
-        public const long f_RateAdjustedHitAnimation = 1;
-        public const long f_HitAnimations = 2;
+        public const long f_TouchDrumSize = 1;
+        public const long f_RateAdjustedHitAnimation = 2;
+        public const long f_HitAnimations = 3;
     }
     public static class t_osu_Game_Rulesets_Taiko_Configuration_TaikoTouchControlScheme
     {

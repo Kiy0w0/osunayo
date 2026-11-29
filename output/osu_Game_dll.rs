@@ -176,7 +176,7 @@ pub mod osu_Game_dll {
         pub const f__EditorAutoBank_k__BackingField: usize = 0x24;
         pub const f__UseBeatmapSamples_k__BackingField: usize = 0x25;
     }
-    pub mod t_osu_Game_Audio_HitSampleInfo__get_LookupNames_d__25 {
+    pub mod t_osu_Game_Audio_HitSampleInfo__get_LookupNames_d__27 {
         pub const f___1__state: usize = 0x18;
         pub const f___2__current: usize = 0x8;
         pub const f___l__initialThreadId: usize = 0x1C;
@@ -8791,13 +8791,13 @@ pub mod osu_Game_dll {
         pub const f_api: usize = 0x28;
         pub const f_CurrentDownloads: usize = 0x30;
     }
-    pub mod t_osu_Game_Database_ModelDownloader_2___c__DisplayClass17_0 {
+    pub mod t_osu_Game_Database_ModelDownloader_2___c__DisplayClass15_0 {
         pub const f_notification: usize = 0x8;
         pub const f_originalModel: usize = 0x10;
         pub const f___4__this: usize = 0x18;
         pub const f_request: usize = 0x20;
     }
-    pub mod t_osu_Game_Database_ModelDownloader_2___c__DisplayClass17_1 {
+    pub mod t_osu_Game_Database_ModelDownloader_2___c__DisplayClass15_1 {
         pub const f_filename: usize = 0x8;
         pub const f_CS___8__locals1: usize = 0x10;
     }
@@ -14241,11 +14241,13 @@ pub mod osu_Game_dll {
         pub const f_padding: usize = 0x2FC;
         pub const f_relativeChildSize: usize = 0x30C;
         pub const f_relativeChildOffset: usize = 0x314;
-        pub const f_textFlow: usize = 0x320;
-        pub const f_cell: usize = 0x328;
-        pub const f_definition: usize = 0x330;
-        pub const f__parentFlowComponent_k__BackingField: usize = 0x338;
-        pub const f_isHeading: usize = 0x340;
+        pub const f_InvalidateParentTable: usize = 0x320;
+        pub const f_textFlow: usize = 0x328;
+        pub const f_cell: usize = 0x330;
+        pub const f_definition: usize = 0x338;
+        pub const f_cellLayout: usize = 0x340;
+        pub const f__parentFlowComponent_k__BackingField: usize = 0x348;
+        pub const f_isHeading: usize = 0x350;
     }
     pub mod t_osu_Game_Graphics_Containers_Markdown_OsuMarkdownTableCell_TableBodyBorder {
         pub const f__TransformDelay_k__BackingField: usize = 0x10;
@@ -19375,22 +19377,39 @@ pub mod osu_Game_dll {
         pub const f_invalidationList: usize = 0x1F0;
         pub const f_cursorVisibility: usize = 0x200;
         pub const f__host_k__BackingField: usize = 0x208;
-        pub const f__clipboard_k__BackingField: usize = 0x210;
-        pub const f__notificationOverlay_k__BackingField: usize = 0x218;
-        pub const f__config_k__BackingField: usize = 0x220;
-        pub const f_storage: usize = 0x228;
-        pub const f_shutter: usize = 0x230;
-        pub const f_screenShotTasks: usize = 0x238;
+        pub const f__game_k__BackingField: usize = 0x210;
+        pub const f__clipboard_k__BackingField: usize = 0x218;
+        pub const f__notificationOverlay_k__BackingField: usize = 0x220;
+        pub const f__api_k__BackingField: usize = 0x228;
+        pub const f__config_k__BackingField: usize = 0x230;
+        pub const f_screenshotFormat: usize = 0x238;
+        pub const f_captureMenuCursor: usize = 0x240;
+        pub const f_storage: usize = 0x248;
+        pub const f_shutter: usize = 0x250;
+        pub const f_screenShotTasks: usize = 0x258;
     }
-    pub mod t_osu_Game_Graphics_ScreenshotManager___c__DisplayClass25_0 {
+    pub mod t_osu_Game_Graphics_ScreenshotManager___c__DisplayClass36_0 {
+        pub const f_notification: usize = 0x8;
+        pub const f___4__this: usize = 0x10;
+    }
+    pub mod t_osu_Game_Graphics_ScreenshotManager___c__DisplayClass36_1 {
+        pub const f_content: usize = 0x8;
+        pub const f_CS___8__locals1: usize = 0x10;
+    }
+    pub mod t_osu_Game_Graphics_ScreenshotManager___c__DisplayClass37_0 {
+        pub const f___4__this: usize = 0x8;
+        pub const f_copyToClipboard: usize = 0x10;
+        pub const f_showNotification: usize = 0x11;
+    }
+    pub mod t_osu_Game_Graphics_ScreenshotManager___c__DisplayClass37_1 {
         pub const f_framesWaited: usize = 0x10;
         pub const f_framesWaitedEvent: usize = 0x8;
     }
-    pub mod t_osu_Game_Graphics_ScreenshotManager___c__DisplayClass25_1 {
+    pub mod t_osu_Game_Graphics_ScreenshotManager___c__DisplayClass37_2 {
         pub const f_filename: usize = 0x8;
-        pub const f___4__this: usize = 0x10;
+        pub const f_CS___8__locals1: usize = 0x10;
     }
-    pub mod t_osu_Game_Graphics_ScreenshotManager___c__DisplayClass25_2 {
+    pub mod t_osu_Game_Graphics_ScreenshotManager___c__DisplayClass37_3 {
         pub const f_sizeX: usize = 0x8;
         pub const f_sizeY: usize = 0xC;
         pub const f_posX: usize = 0x10;
@@ -29700,6 +29719,127 @@ pub mod osu_Game_dll {
         pub const f_lighterColour: usize = 0x3AC;
         pub const f_textColour: usize = 0x3C0;
     }
+    pub mod t_osu_Game_Graphics_UserInterface_ShearedButtonWithIcon {
+        pub const f__TransformDelay_k__BackingField: usize = 0x10;
+        pub const f__RemoveCompletedTransforms_k__BackingField: usize = 0x20;
+        pub const f_lastUpdateTransformsTime: usize = 0x18;
+        pub const f_targetGroupingTrackers: usize = 0x8;
+        pub const f__renderer_k__BackingField: usize = 0x28;
+        pub const f__IsDisposed_k__BackingField: usize = 0x140;
+        pub const f_unbindComplete: usize = 0x141;
+        pub const f_loadState: usize = 0x100;
+        pub const f__LoadThread_k__BackingField: usize = 0x30;
+        pub const f_LoadLock: usize = 0x38;
+        pub const f__ChildID_k__BackingField: usize = 0xE0;
+        pub const f__IsAlive_k__BackingField: usize = 0x142;
+        pub const f_depth: usize = 0x104;
+        pub const f_OnUpdate: usize = 0x40;
+        pub const f_OnLoadComplete: usize = 0x48;
+        pub const f_Invalidated: usize = 0x50;
+        pub const f_OnDispose: usize = 0x58;
+        pub const f_OnUnbindAllBindables: usize = 0x60;
+        pub const f_scheduler: usize = 0x68;
+        pub const f_x: usize = 0x108;
+        pub const f_y: usize = 0x10C;
+        pub const f_relativePositionAxes: usize = 0x110;
+        pub const f_width: usize = 0x114;
+        pub const f_height: usize = 0x118;
+        pub const f_relativeSizeAxes: usize = 0x11C;
+        pub const f_drawSizeBacking: usize = 0x70;
+        pub const f_bypassAutoSizeAxes: usize = 0x120;
+        pub const f_bypassAutoSizeAdditionalAxes: usize = 0x124;
+        pub const f_fillAspectRatio: usize = 0x128;
+        pub const f_fillMode: usize = 0x12C;
+        pub const f_rotation: usize = 0x130;
+        pub const f_origin: usize = 0x134;
+        pub const f_anchor: usize = 0x138;
+        pub const f_alpha: usize = 0x13C;
+        pub const f_alwaysPresent: usize = 0x143;
+        pub const f_customClock: usize = 0x78;
+        pub const f_clock: usize = 0x80;
+        pub const f_ProcessCustomClock: usize = 0x144;
+        pub const f_lifetimeStart: usize = 0xE8;
+        pub const f_lifetimeEnd: usize = 0xF0;
+        pub const f_LifetimeChanged: usize = 0x88;
+        pub const f_parent: usize = 0x90;
+        pub const f_proxy: usize = 0x98;
+        pub const f__IsMaskedAway_k__BackingField: usize = 0x145;
+        pub const f_maskingBacking: usize = 0xA0;
+        pub const f_screenSpaceDrawQuadBacking: usize = 0xA8;
+        pub const f_drawInfoBacking: usize = 0xB0;
+        pub const f_drawColourInfoBacking: usize = 0xB8;
+        pub const f_requiredParentSizeToFitBacking: usize = 0xC0;
+        pub const f_layoutList: usize = 0xC8;
+        pub const f__InvalidationID_k__BackingField: usize = 0xF8;
+        pub const f_drawNodes: usize = 0xD0;
+        pub const f__RequestsNonPositionalInput_k__BackingField: usize = 0x146;
+        pub const f__RequestsPositionalInput_k__BackingField: usize = 0x147;
+        pub const f_RequestsNonPositionalInputSubTree: usize = 0x148;
+        pub const f_RequestsPositionalInputSubTree: usize = 0x149;
+        pub const f__HasFocus_k__BackingField: usize = 0x14A;
+        pub const f__IsHovered_k__BackingField: usize = 0x14B;
+        pub const f__IsDragged_k__BackingField: usize = 0x14C;
+        pub const f_Name: usize = 0xD8;
+        pub const f_lastMaskingBounds: usize = 0x150;
+        pub const f_margin: usize = 0x164;
+        pub const f_scale: usize = 0x174;
+        pub const f_shear: usize = 0x17C;
+        pub const f_customOrigin: usize = 0x184;
+        pub const f_customRelativeAnchorPosition: usize = 0x18C;
+        pub const f_colour: usize = 0x194;
+        pub const f_blending: usize = 0x1D8;
+        pub const f_invalidationList: usize = 0x1F0;
+        pub const f__Dependencies_k__BackingField: usize = 0x200;
+        pub const f_disposalCancellationSource: usize = 0x208;
+        pub const f_loadingComponents: usize = 0x210;
+        pub const f_ChildBecameAlive: usize = 0x218;
+        pub const f_ChildDied: usize = 0x220;
+        pub const f_ChildDepthChanged: usize = 0x228;
+        pub const f_internalChildren: usize = 0x230;
+        pub const f_aliveInternalChildren: usize = 0x238;
+        pub const f_currentChildID: usize = 0x268;
+        pub const f_schedulerAfterChildren: usize = 0x240;
+        pub const f_childMaskingBoundsBacking: usize = 0x248;
+        pub const f_hasCustomDrawNode: usize = 0x28C;
+        pub const f__Shader_k__BackingField: usize = 0x250;
+        pub const f_forceLocalVertexBatch: usize = 0x28D;
+        pub const f_masking: usize = 0x28E;
+        pub const f_maskingSmoothness: usize = 0x270;
+        pub const f_cornerRadius: usize = 0x274;
+        pub const f_cornerExponent: usize = 0x278;
+        pub const f_borderThickness: usize = 0x27C;
+        pub const f_autoSizeAxes: usize = 0x280;
+        pub const f__AutoSizeDuration_k__BackingField: usize = 0x284;
+        pub const f__AutoSizeEasing_k__BackingField: usize = 0x288;
+        pub const f_OnAutoSize: usize = 0x258;
+        pub const f_childrenSizeDependencies: usize = 0x260;
+        pub const f_isComputingChildrenSizeDependencies: usize = 0x28F;
+        pub const f_borderColour: usize = 0x290;
+        pub const f_edgeEffect: usize = 0x2D4;
+        pub const f_padding: usize = 0x2FC;
+        pub const f_relativeChildSize: usize = 0x30C;
+        pub const f_relativeChildOffset: usize = 0x314;
+        pub const f_enumeratorVersion: usize = 0x330;
+        pub const f_internalChildrenAsT: usize = 0x320;
+        pub const f_aliveInternalChildrenAsT: usize = 0x328;
+        pub const f_action: usize = 0x338;
+        pub const f_Enabled: usize = 0x340;
+        pub const f_sampleSet: usize = 0x358;
+        pub const f_content: usize = 0x348;
+        pub const f_samples: usize = 0x350;
+        pub const f__TooltipText_k__BackingField: usize = 0x360;
+        pub const f__ColourProvider_k__BackingField: usize = 0x368;
+        pub const f_background: usize = 0x370;
+        pub const f_text: usize = 0x378;
+        pub const f_backgroundLayer: usize = 0x380;
+        pub const f_flashLayer: usize = 0x388;
+        pub const f_ButtonContent: usize = 0x390;
+        pub const f_darkerColour: usize = 0x398;
+        pub const f_lighterColour: usize = 0x3AC;
+        pub const f_textColour: usize = 0x3C0;
+        pub const f_text_1: usize = 0x3D8;
+        pub const f_icon: usize = 0x3E0;
+    }
     pub mod t_osu_Game_Graphics_UserInterface_ShearedFilterTextBox {
         pub const f__TransformDelay_k__BackingField: usize = 0x10;
         pub const f__RemoveCompletedTransforms_k__BackingField: usize = 0x20;
@@ -39413,6 +39553,161 @@ pub mod osu_Game_dll {
     pub mod t_osu_Game_IPC_ArchiveImportMessage {
         pub const f_Path: usize = 0x8;
     }
+    pub mod t_osu_Game_IPC_DataSources_BeatmapStateWebSocketDataSource {
+        pub const f__TransformDelay_k__BackingField: usize = 0x10;
+        pub const f__RemoveCompletedTransforms_k__BackingField: usize = 0x20;
+        pub const f_lastUpdateTransformsTime: usize = 0x18;
+        pub const f_targetGroupingTrackers: usize = 0x8;
+        pub const f__renderer_k__BackingField: usize = 0x28;
+        pub const f__IsDisposed_k__BackingField: usize = 0x140;
+        pub const f_unbindComplete: usize = 0x141;
+        pub const f_loadState: usize = 0x100;
+        pub const f__LoadThread_k__BackingField: usize = 0x30;
+        pub const f_LoadLock: usize = 0x38;
+        pub const f__ChildID_k__BackingField: usize = 0xE0;
+        pub const f__IsAlive_k__BackingField: usize = 0x142;
+        pub const f_depth: usize = 0x104;
+        pub const f_OnUpdate: usize = 0x40;
+        pub const f_OnLoadComplete: usize = 0x48;
+        pub const f_Invalidated: usize = 0x50;
+        pub const f_OnDispose: usize = 0x58;
+        pub const f_OnUnbindAllBindables: usize = 0x60;
+        pub const f_scheduler: usize = 0x68;
+        pub const f_x: usize = 0x108;
+        pub const f_y: usize = 0x10C;
+        pub const f_relativePositionAxes: usize = 0x110;
+        pub const f_width: usize = 0x114;
+        pub const f_height: usize = 0x118;
+        pub const f_relativeSizeAxes: usize = 0x11C;
+        pub const f_drawSizeBacking: usize = 0x70;
+        pub const f_bypassAutoSizeAxes: usize = 0x120;
+        pub const f_bypassAutoSizeAdditionalAxes: usize = 0x124;
+        pub const f_fillAspectRatio: usize = 0x128;
+        pub const f_fillMode: usize = 0x12C;
+        pub const f_rotation: usize = 0x130;
+        pub const f_origin: usize = 0x134;
+        pub const f_anchor: usize = 0x138;
+        pub const f_alpha: usize = 0x13C;
+        pub const f_alwaysPresent: usize = 0x143;
+        pub const f_customClock: usize = 0x78;
+        pub const f_clock: usize = 0x80;
+        pub const f_ProcessCustomClock: usize = 0x144;
+        pub const f_lifetimeStart: usize = 0xE8;
+        pub const f_lifetimeEnd: usize = 0xF0;
+        pub const f_LifetimeChanged: usize = 0x88;
+        pub const f_parent: usize = 0x90;
+        pub const f_proxy: usize = 0x98;
+        pub const f__IsMaskedAway_k__BackingField: usize = 0x145;
+        pub const f_maskingBacking: usize = 0xA0;
+        pub const f_screenSpaceDrawQuadBacking: usize = 0xA8;
+        pub const f_drawInfoBacking: usize = 0xB0;
+        pub const f_drawColourInfoBacking: usize = 0xB8;
+        pub const f_requiredParentSizeToFitBacking: usize = 0xC0;
+        pub const f_layoutList: usize = 0xC8;
+        pub const f__InvalidationID_k__BackingField: usize = 0xF8;
+        pub const f_drawNodes: usize = 0xD0;
+        pub const f__RequestsNonPositionalInput_k__BackingField: usize = 0x146;
+        pub const f__RequestsPositionalInput_k__BackingField: usize = 0x147;
+        pub const f_RequestsNonPositionalInputSubTree: usize = 0x148;
+        pub const f_RequestsPositionalInputSubTree: usize = 0x149;
+        pub const f__HasFocus_k__BackingField: usize = 0x14A;
+        pub const f__IsHovered_k__BackingField: usize = 0x14B;
+        pub const f__IsDragged_k__BackingField: usize = 0x14C;
+        pub const f_Name: usize = 0xD8;
+        pub const f_lastMaskingBounds: usize = 0x150;
+        pub const f_margin: usize = 0x164;
+        pub const f_scale: usize = 0x174;
+        pub const f_shear: usize = 0x17C;
+        pub const f_customOrigin: usize = 0x184;
+        pub const f_customRelativeAnchorPosition: usize = 0x18C;
+        pub const f_colour: usize = 0x194;
+        pub const f_blending: usize = 0x1D8;
+        pub const f_invalidationList: usize = 0x1F0;
+        pub const f_provider: usize = 0x200;
+        pub const f_BroadcastMessageReceived: usize = 0x208;
+        pub const f_ClientMessageReceived: usize = 0x210;
+        pub const f__working_k__BackingField: usize = 0x218;
+        pub const f__ruleset_k__BackingField: usize = 0x220;
+        pub const f__mods_k__BackingField: usize = 0x228;
+        pub const f__difficultyCache_k__BackingField: usize = 0x230;
+        pub const f_modSettingChangeTracker: usize = 0x238;
+        pub const f_debouncedModSettingsChange: usize = 0x240;
+    }
+    pub mod t_osu_Game_IPC_DataSources_UserActivityWebSocketDataSource {
+        pub const f__TransformDelay_k__BackingField: usize = 0x10;
+        pub const f__RemoveCompletedTransforms_k__BackingField: usize = 0x20;
+        pub const f_lastUpdateTransformsTime: usize = 0x18;
+        pub const f_targetGroupingTrackers: usize = 0x8;
+        pub const f__renderer_k__BackingField: usize = 0x28;
+        pub const f__IsDisposed_k__BackingField: usize = 0x140;
+        pub const f_unbindComplete: usize = 0x141;
+        pub const f_loadState: usize = 0x100;
+        pub const f__LoadThread_k__BackingField: usize = 0x30;
+        pub const f_LoadLock: usize = 0x38;
+        pub const f__ChildID_k__BackingField: usize = 0xE0;
+        pub const f__IsAlive_k__BackingField: usize = 0x142;
+        pub const f_depth: usize = 0x104;
+        pub const f_OnUpdate: usize = 0x40;
+        pub const f_OnLoadComplete: usize = 0x48;
+        pub const f_Invalidated: usize = 0x50;
+        pub const f_OnDispose: usize = 0x58;
+        pub const f_OnUnbindAllBindables: usize = 0x60;
+        pub const f_scheduler: usize = 0x68;
+        pub const f_x: usize = 0x108;
+        pub const f_y: usize = 0x10C;
+        pub const f_relativePositionAxes: usize = 0x110;
+        pub const f_width: usize = 0x114;
+        pub const f_height: usize = 0x118;
+        pub const f_relativeSizeAxes: usize = 0x11C;
+        pub const f_drawSizeBacking: usize = 0x70;
+        pub const f_bypassAutoSizeAxes: usize = 0x120;
+        pub const f_bypassAutoSizeAdditionalAxes: usize = 0x124;
+        pub const f_fillAspectRatio: usize = 0x128;
+        pub const f_fillMode: usize = 0x12C;
+        pub const f_rotation: usize = 0x130;
+        pub const f_origin: usize = 0x134;
+        pub const f_anchor: usize = 0x138;
+        pub const f_alpha: usize = 0x13C;
+        pub const f_alwaysPresent: usize = 0x143;
+        pub const f_customClock: usize = 0x78;
+        pub const f_clock: usize = 0x80;
+        pub const f_ProcessCustomClock: usize = 0x144;
+        pub const f_lifetimeStart: usize = 0xE8;
+        pub const f_lifetimeEnd: usize = 0xF0;
+        pub const f_LifetimeChanged: usize = 0x88;
+        pub const f_parent: usize = 0x90;
+        pub const f_proxy: usize = 0x98;
+        pub const f__IsMaskedAway_k__BackingField: usize = 0x145;
+        pub const f_maskingBacking: usize = 0xA0;
+        pub const f_screenSpaceDrawQuadBacking: usize = 0xA8;
+        pub const f_drawInfoBacking: usize = 0xB0;
+        pub const f_drawColourInfoBacking: usize = 0xB8;
+        pub const f_requiredParentSizeToFitBacking: usize = 0xC0;
+        pub const f_layoutList: usize = 0xC8;
+        pub const f__InvalidationID_k__BackingField: usize = 0xF8;
+        pub const f_drawNodes: usize = 0xD0;
+        pub const f__RequestsNonPositionalInput_k__BackingField: usize = 0x146;
+        pub const f__RequestsPositionalInput_k__BackingField: usize = 0x147;
+        pub const f_RequestsNonPositionalInputSubTree: usize = 0x148;
+        pub const f_RequestsPositionalInputSubTree: usize = 0x149;
+        pub const f__HasFocus_k__BackingField: usize = 0x14A;
+        pub const f__IsHovered_k__BackingField: usize = 0x14B;
+        pub const f__IsDragged_k__BackingField: usize = 0x14C;
+        pub const f_Name: usize = 0xD8;
+        pub const f_lastMaskingBounds: usize = 0x150;
+        pub const f_margin: usize = 0x164;
+        pub const f_scale: usize = 0x174;
+        pub const f_shear: usize = 0x17C;
+        pub const f_customOrigin: usize = 0x184;
+        pub const f_customRelativeAnchorPosition: usize = 0x18C;
+        pub const f_colour: usize = 0x194;
+        pub const f_blending: usize = 0x1D8;
+        pub const f_invalidationList: usize = 0x1F0;
+        pub const f_provider: usize = 0x200;
+        pub const f_BroadcastMessageReceived: usize = 0x208;
+        pub const f_ClientMessageReceived: usize = 0x210;
+        pub const f_userActivity: usize = 0x218;
+    }
     pub mod t_osu_Game_IPC_IPCTimeoutException {
         pub const f__exceptionMethod: usize = 0x8;
         pub const f__message: usize = 0x10;
@@ -39429,6 +39724,66 @@ pub mod osu_Game_dll {
         pub const f__xcode: usize = 0x60;
         pub const f__HResult: usize = 0x64;
     }
+    pub mod t_osu_Game_IPC_Messages_BeatmapStateWebSocketMessage {
+        pub const f__Type_k__BackingField: usize = 0x8;
+        pub const f__Beatmap_k__BackingField: usize = 0x10;
+        pub const f__RulesetId_k__BackingField: usize = 0x20;
+        pub const f__Mods_k__BackingField: usize = 0x18;
+    }
+    pub mod t_osu_Game_IPC_Messages_OsuWebSocketMessage {
+        pub const f__Type_k__BackingField: usize = 0x8;
+    }
+    pub mod t_osu_Game_IPC_Messages_UserActivityWebSocketMessage {
+        pub const f__Type_k__BackingField: usize = 0x8;
+        pub const f__Status_k__BackingField: usize = 0x10;
+        pub const f__Data_k__BackingField: usize = 0x18;
+    }
+    pub mod t_osu_Game_IPC_Models_WebSocketBeatmap {
+        pub const f__BeatmapId_k__BackingField: usize = 0x40;
+        pub const f__BeatmapSetId_k__BackingField: usize = 0x44;
+        pub const f__BeatmapHash_k__BackingField: usize = 0x8;
+        pub const f__Metadata_k__BackingField: usize = 0x10;
+        pub const f__Difficulty_k__BackingField: usize = 0x18;
+        pub const f__DifficultyName_k__BackingField: usize = 0x20;
+        pub const f__RulesetId_k__BackingField: usize = 0x48;
+        pub const f__BPM_k__BackingField: usize = 0x28;
+        pub const f__StarRating_k__BackingField: usize = 0x30;
+        pub const f__MaximumPP_k__BackingField: usize = 0x38;
+        pub const f__MaxCombo_k__BackingField: usize = 0x4C;
+        pub const f__Status_k__BackingField: usize = 0x50;
+        pub const f__TotalLength_k__BackingField: usize = 0x54;
+        pub const f__DrainLength_k__BackingField: usize = 0x58;
+        pub const f__ObjectCount_k__BackingField: usize = 0x5C;
+    }
+    pub mod t_osu_Game_IPC_Models_WebSocketBeatmapDifficulty {
+        pub const f__ApproachRate_k__BackingField: usize = 0x8;
+        pub const f__CircleSize_k__BackingField: usize = 0x10;
+        pub const f__OverallDifficulty_k__BackingField: usize = 0x18;
+        pub const f__DrainRate_k__BackingField: usize = 0x20;
+    }
+    pub mod t_osu_Game_IPC_Models_WebSocketBeatmapMetadata {
+        pub const f__Artist_k__BackingField: usize = 0x8;
+        pub const f__ArtistUnicode_k__BackingField: usize = 0x10;
+        pub const f__Title_k__BackingField: usize = 0x18;
+        pub const f__TitleUnicode_k__BackingField: usize = 0x20;
+        pub const f__Author_k__BackingField: usize = 0x28;
+        pub const f__Source_k__BackingField: usize = 0x30;
+        pub const f__Tags_k__BackingField: usize = 0x38;
+        pub const f__UserTags_k__BackingField: usize = 0x40;
+    }
+    pub mod t_osu_Game_IPC_Models_WebSocketInLobbyUserActivityData {
+        pub const f__RoomId_k__BackingField: usize = 0x10;
+        pub const f__RoomName_k__BackingField: usize = 0x8;
+    }
+    pub mod t_osu_Game_IPC_Models_WebSocketMod {
+        pub const f__Acronym_k__BackingField: usize = 0x8;
+        pub const f__Settings_k__BackingField: usize = 0x10;
+    }
+    pub mod t_osu_Game_IPC_Models_WebSocketWatchingReplayUserActivityData {
+        pub const f__ScoreId_k__BackingField: usize = 0x8;
+        pub const f__UserId_k__BackingField: usize = 0x10;
+        pub const f__BeatmapId_k__BackingField: usize = 0x14;
+    }
     pub mod t_osu_Game_IPC_OsuSchemeLinkIPCChannel {
         pub const f_host: usize = 0x8;
         pub const f_MessageReceived: usize = 0x10;
@@ -39443,26 +39798,101 @@ pub mod osu_Game_dll {
     pub mod t_osu_Game_IPC_WebSocketChannel {
         pub const f_MessageReceived: usize = 0x8;
         pub const f_ClosedPrematurely: usize = 0x10;
-        pub const f_receiveBuffer: usize = 0x34;
-        pub const f_currentBufferPosition: usize = 0x30;
+        pub const f_receiveBuffer: usize = 0x3C;
+        pub const f_currentBufferPosition: usize = 0x38;
         pub const f_webSocket: usize = 0x18;
         pub const f_readWriteTask: usize = 0x20;
         pub const f_runningTokenSource: usize = 0x28;
-        pub const f_isDisposed: usize = 0x35;
+        pub const f_isDisposed: usize = 0x3D;
+        pub const f_sendLock: usize = 0x30;
+    }
+    pub mod t_osu_Game_IPC_WebSocketDataSource {
+        pub const f__TransformDelay_k__BackingField: usize = 0x10;
+        pub const f__RemoveCompletedTransforms_k__BackingField: usize = 0x20;
+        pub const f_lastUpdateTransformsTime: usize = 0x18;
+        pub const f_targetGroupingTrackers: usize = 0x8;
+        pub const f__renderer_k__BackingField: usize = 0x28;
+        pub const f__IsDisposed_k__BackingField: usize = 0x140;
+        pub const f_unbindComplete: usize = 0x141;
+        pub const f_loadState: usize = 0x100;
+        pub const f__LoadThread_k__BackingField: usize = 0x30;
+        pub const f_LoadLock: usize = 0x38;
+        pub const f__ChildID_k__BackingField: usize = 0xE0;
+        pub const f__IsAlive_k__BackingField: usize = 0x142;
+        pub const f_depth: usize = 0x104;
+        pub const f_OnUpdate: usize = 0x40;
+        pub const f_OnLoadComplete: usize = 0x48;
+        pub const f_Invalidated: usize = 0x50;
+        pub const f_OnDispose: usize = 0x58;
+        pub const f_OnUnbindAllBindables: usize = 0x60;
+        pub const f_scheduler: usize = 0x68;
+        pub const f_x: usize = 0x108;
+        pub const f_y: usize = 0x10C;
+        pub const f_relativePositionAxes: usize = 0x110;
+        pub const f_width: usize = 0x114;
+        pub const f_height: usize = 0x118;
+        pub const f_relativeSizeAxes: usize = 0x11C;
+        pub const f_drawSizeBacking: usize = 0x70;
+        pub const f_bypassAutoSizeAxes: usize = 0x120;
+        pub const f_bypassAutoSizeAdditionalAxes: usize = 0x124;
+        pub const f_fillAspectRatio: usize = 0x128;
+        pub const f_fillMode: usize = 0x12C;
+        pub const f_rotation: usize = 0x130;
+        pub const f_origin: usize = 0x134;
+        pub const f_anchor: usize = 0x138;
+        pub const f_alpha: usize = 0x13C;
+        pub const f_alwaysPresent: usize = 0x143;
+        pub const f_customClock: usize = 0x78;
+        pub const f_clock: usize = 0x80;
+        pub const f_ProcessCustomClock: usize = 0x144;
+        pub const f_lifetimeStart: usize = 0xE8;
+        pub const f_lifetimeEnd: usize = 0xF0;
+        pub const f_LifetimeChanged: usize = 0x88;
+        pub const f_parent: usize = 0x90;
+        pub const f_proxy: usize = 0x98;
+        pub const f__IsMaskedAway_k__BackingField: usize = 0x145;
+        pub const f_maskingBacking: usize = 0xA0;
+        pub const f_screenSpaceDrawQuadBacking: usize = 0xA8;
+        pub const f_drawInfoBacking: usize = 0xB0;
+        pub const f_drawColourInfoBacking: usize = 0xB8;
+        pub const f_requiredParentSizeToFitBacking: usize = 0xC0;
+        pub const f_layoutList: usize = 0xC8;
+        pub const f__InvalidationID_k__BackingField: usize = 0xF8;
+        pub const f_drawNodes: usize = 0xD0;
+        pub const f__RequestsNonPositionalInput_k__BackingField: usize = 0x146;
+        pub const f__RequestsPositionalInput_k__BackingField: usize = 0x147;
+        pub const f_RequestsNonPositionalInputSubTree: usize = 0x148;
+        pub const f_RequestsPositionalInputSubTree: usize = 0x149;
+        pub const f__HasFocus_k__BackingField: usize = 0x14A;
+        pub const f__IsHovered_k__BackingField: usize = 0x14B;
+        pub const f__IsDragged_k__BackingField: usize = 0x14C;
+        pub const f_Name: usize = 0xD8;
+        pub const f_lastMaskingBounds: usize = 0x150;
+        pub const f_margin: usize = 0x164;
+        pub const f_scale: usize = 0x174;
+        pub const f_shear: usize = 0x17C;
+        pub const f_customOrigin: usize = 0x184;
+        pub const f_customRelativeAnchorPosition: usize = 0x18C;
+        pub const f_colour: usize = 0x194;
+        pub const f_blending: usize = 0x1D8;
+        pub const f_invalidationList: usize = 0x1F0;
+        pub const f_provider: usize = 0x200;
+        pub const f_BroadcastMessageReceived: usize = 0x208;
+        pub const f_ClientMessageReceived: usize = 0x210;
     }
     pub mod t_osu_Game_IPC_WebSocketServer {
         pub const f_ClientConnected: usize = 0x8;
         pub const f_MessageReceived: usize = 0x10;
         pub const f_syncRoot: usize = 0x18;
-        pub const f_prefix: usize = 0x20;
-        pub const f_logger: usize = 0x28;
-        pub const f_listener: usize = 0x30;
-        pub const f_contextResetEvent: usize = 0x38;
-        pub const f_handleRequestTask: usize = 0x40;
-        pub const f_channelCounter: usize = 0x58;
-        pub const f_channels: usize = 0x48;
-        pub const f_runningTokenSource: usize = 0x50;
-        pub const f_isDisposed: usize = 0x5C;
+        pub const f_port: usize = 0x50;
+        pub const f_logger: usize = 0x20;
+        pub const f_listener: usize = 0x28;
+        pub const f_contextResetEvent: usize = 0x30;
+        pub const f_handleRequestTask: usize = 0x38;
+        pub const f_channelCounter: usize = 0x54;
+        pub const f_channels: usize = 0x40;
+        pub const f_runningTokenSource: usize = 0x48;
+        pub const f_isDisposed: usize = 0x58;
     }
     pub mod t_osu_Game_IPC_WebSocketServer___c__DisplayClass19_0 {
         pub const f___4__this: usize = 0x8;
@@ -41058,6 +41488,23 @@ pub mod osu_Game_dll {
         pub const f_current: usize = 0x10;
         pub const f_total: usize = 0x18;
     }
+    pub mod t_osu_Game_Online_API_Requests_APIUploadRequest_1 {
+        pub const f_API: usize = 0x8;
+        pub const f_WebRequest: usize = 0x10;
+        pub const f__User_k__BackingField: usize = 0x18;
+        pub const f_Success: usize = 0x20;
+        pub const f_Failure: usize = 0x28;
+        pub const f_completionStateLock: usize = 0x30;
+        pub const f__CompletionState_k__BackingField: usize = 0x38;
+        pub const f__Response_k__BackingField: usize = 0x40;
+        pub const f_Success_1: usize = 0x48;
+        pub const f_Progressed: usize = 0x50;
+    }
+    pub mod t_osu_Game_Online_API_Requests_APIUploadRequest_1___c__DisplayClass1_0 {
+        pub const f___4__this: usize = 0x8;
+        pub const f_current: usize = 0x10;
+        pub const f_total: usize = 0x18;
+    }
     pub mod t_osu_Game_Online_API_Requests_AddBeatmapTagRequest {
         pub const f_API: usize = 0x8;
         pub const f_WebRequest: usize = 0x10;
@@ -41571,6 +42018,19 @@ pub mod osu_Game_dll {
         pub const f__CompletionState_k__BackingField: usize = 0x38;
         pub const f__Response_k__BackingField: usize = 0x40;
         pub const f_Success_1: usize = 0x48;
+    }
+    pub mod t_osu_Game_Online_API_Requests_GetTeamRequest {
+        pub const f_API: usize = 0x8;
+        pub const f_WebRequest: usize = 0x10;
+        pub const f__User_k__BackingField: usize = 0x18;
+        pub const f_Success: usize = 0x20;
+        pub const f_Failure: usize = 0x28;
+        pub const f_completionStateLock: usize = 0x30;
+        pub const f__CompletionState_k__BackingField: usize = 0x38;
+        pub const f__Response_k__BackingField: usize = 0x40;
+        pub const f_Success_1: usize = 0x48;
+        pub const f_Lookup: usize = 0x50;
+        pub const f_Ruleset: usize = 0x58;
     }
     pub mod t_osu_Game_Online_API_Requests_GetTopUsersRequest {
         pub const f_API: usize = 0x8;
@@ -42149,6 +42609,12 @@ pub mod osu_Game_dll {
         pub const f_Mode: usize = 0x8;
         pub const f_Data: usize = 0x10;
     }
+    pub mod t_osu_Game_Online_API_Requests_Responses_APIRankedPlayDivision {
+        pub const f_Tier: usize = 0x8;
+        pub const f_Division: usize = 0xC;
+        pub const f_StartRating: usize = 0x10;
+        pub const f_EndRating: usize = 0x14;
+    }
     pub mod t_osu_Game_Online_API_Requests_Responses_APIRecentActivity {
         pub const f_ID: usize = 0x30;
         pub const f_Type: usize = 0x34;
@@ -42191,6 +42657,9 @@ pub mod osu_Game_dll {
         pub const f_Scores: usize = 0x8;
         pub const f_UserScore: usize = 0x10;
     }
+    pub mod t_osu_Game_Online_API_Requests_Responses_APIScreenshot {
+        pub const f__Url_k__BackingField: usize = 0x8;
+    }
     pub mod t_osu_Game_Online_API_Requests_Responses_APISeasonalBackground {
         pub const f__Url_k__BackingField: usize = 0x8;
     }
@@ -42217,10 +42686,26 @@ pub mod osu_Game_dll {
         pub const f__Tags_k__BackingField: usize = 0x8;
     }
     pub mod t_osu_Game_Online_API_Requests_Responses_APITeam {
-        pub const f__Id_k__BackingField: usize = 0x20;
+        pub const f__Id_k__BackingField: usize = 0x50;
         pub const f__Name_k__BackingField: usize = 0x8;
         pub const f__ShortName_k__BackingField: usize = 0x10;
         pub const f_FlagUrl: usize = 0x18;
+        pub const f__CoverUrl_k__BackingField: usize = 0x20;
+        pub const f_DefaultRulesetId: usize = 0x54;
+        pub const f_Description: usize = 0x28;
+        pub const f_Leader: usize = 0x30;
+        pub const f_Members: usize = 0x38;
+        pub const f_IsOpen: usize = 0x5C;
+        pub const f_Url: usize = 0x40;
+        pub const f_EmptySlots: usize = 0x58;
+        pub const f_Statistics: usize = 0x48;
+        pub const f_CreatedAt: usize = 0x60;
+    }
+    pub mod t_osu_Game_Online_API_Requests_Responses_APITeamStatistics {
+        pub const f_PlayCount: usize = 0x10;
+        pub const f_RankedScore: usize = 0x8;
+        pub const f_Performance: usize = 0x14;
+        pub const f_Rank: usize = 0x18;
     }
     pub mod t_osu_Game_Online_API_Requests_Responses_APIUpdateStream {
         pub const f__Id_k__BackingField: usize = 0x20;
@@ -42484,7 +42969,7 @@ pub mod osu_Game_dll {
         pub const f__ID_k__BackingField: usize = 0xE8;
         pub const f__PP_k__BackingField: usize = 0xF8;
     }
-    pub mod t_osu_Game_Online_API_Requests_Responses_SoloScoreInfo___c__DisplayClass150_0 {
+    pub mod t_osu_Game_Online_API_Requests_Responses_SoloScoreInfo___c__DisplayClass156_0 {
         pub const f_rulesetInstance: usize = 0x8;
     }
     pub mod t_osu_Game_Online_API_Requests_SearchBeatmapSetsRequest {
@@ -42562,6 +43047,19 @@ pub mod osu_Game_dll {
     }
     pub mod t_osu_Game_Online_API_Requests_UpdateUserOptionsRequest_UserSettingUpdate {
         pub const f__PMFriendsOnly_k__BackingField: usize = 0x8;
+    }
+    pub mod t_osu_Game_Online_API_Requests_UploadScreenshot {
+        pub const f_API: usize = 0x8;
+        pub const f_WebRequest: usize = 0x10;
+        pub const f__User_k__BackingField: usize = 0x18;
+        pub const f_Success: usize = 0x20;
+        pub const f_Failure: usize = 0x28;
+        pub const f_completionStateLock: usize = 0x30;
+        pub const f__CompletionState_k__BackingField: usize = 0x38;
+        pub const f__Response_k__BackingField: usize = 0x40;
+        pub const f_Success_1: usize = 0x48;
+        pub const f_Progressed: usize = 0x50;
+        pub const f_File: usize = 0x58;
     }
     pub mod t_osu_Game_Online_API_Requests_UserReportRequest {
         pub const f_API: usize = 0x8;
@@ -42712,9 +43210,10 @@ pub mod osu_Game_dll {
         pub const f_MessagesLoaded: usize = 0x6C;
         pub const f_LastMessageId: usize = 0x70;
         pub const f_LastReadId: usize = 0x80;
-        pub const f_MessageLengthLimit: usize = 0x90;
+        pub const f_ActiveUserCount: usize = 0x90;
+        pub const f_MessageLengthLimit: usize = 0xA0;
     }
-    pub mod t_osu_Game_Online_Chat_Channel___c__DisplayClass34_0 {
+    pub mod t_osu_Game_Online_Chat_Channel___c__DisplayClass35_0 {
         pub const f_m: usize = 0x8;
     }
     pub mod t_osu_Game_Online_Chat_ChannelManager {
@@ -46684,6 +47183,8 @@ pub mod osu_Game_dll {
         pub const f__RecentMatches_k__BackingField: usize = 0x8;
         pub const f__RatingDistribution_k__BackingField: usize = 0x18;
         pub const f__UserRating_k__BackingField: usize = 0x28;
+        pub const f__UserSigma_k__BackingField: usize = 0x30;
+        pub const f__UserRank_k__BackingField: usize = 0x40;
     }
     pub mod t_osu_Game_Online_Matchmaking_MatchmakingPool {
         pub const f__Id_k__BackingField: usize = 0x10;
@@ -46699,6 +47200,11 @@ pub mod osu_Game_dll {
         pub const f__ID_k__BackingField: usize = 0x8;
         pub const f__TimeRemaining_k__BackingField: usize = 0x10;
         pub const f__Stage_k__BackingField: usize = 0x18;
+    }
+    pub mod t_osu_Game_Online_Matchmaking_MatchmakingUserStats {
+        pub const f__Rating_k__BackingField: usize = 0x10;
+        pub const f__Sigma_k__BackingField: usize = 0x8;
+        pub const f__Rank_k__BackingField: usize = 0x14;
     }
     pub mod t_osu_Game_Online_Matchmaking_Requests_MatchmakingAcceptDuelRequest {
         pub const f__Id_k__BackingField: usize = 0x8;
@@ -48624,6 +49130,80 @@ pub mod osu_Game_dll {
     pub mod t_osu_Game_Online_RankedPlay_RankedPlayCardHandReplayRequest {
         pub const f__Frames_k__BackingField: usize = 0x8;
     }
+    pub mod t_osu_Game_Online_RankedPlay_RankedPlayDivisionStore {
+        pub const f__TransformDelay_k__BackingField: usize = 0x10;
+        pub const f__RemoveCompletedTransforms_k__BackingField: usize = 0x20;
+        pub const f_lastUpdateTransformsTime: usize = 0x18;
+        pub const f_targetGroupingTrackers: usize = 0x8;
+        pub const f__renderer_k__BackingField: usize = 0x28;
+        pub const f__IsDisposed_k__BackingField: usize = 0x140;
+        pub const f_unbindComplete: usize = 0x141;
+        pub const f_loadState: usize = 0x100;
+        pub const f__LoadThread_k__BackingField: usize = 0x30;
+        pub const f_LoadLock: usize = 0x38;
+        pub const f__ChildID_k__BackingField: usize = 0xE0;
+        pub const f__IsAlive_k__BackingField: usize = 0x142;
+        pub const f_depth: usize = 0x104;
+        pub const f_OnUpdate: usize = 0x40;
+        pub const f_OnLoadComplete: usize = 0x48;
+        pub const f_Invalidated: usize = 0x50;
+        pub const f_OnDispose: usize = 0x58;
+        pub const f_OnUnbindAllBindables: usize = 0x60;
+        pub const f_scheduler: usize = 0x68;
+        pub const f_x: usize = 0x108;
+        pub const f_y: usize = 0x10C;
+        pub const f_relativePositionAxes: usize = 0x110;
+        pub const f_width: usize = 0x114;
+        pub const f_height: usize = 0x118;
+        pub const f_relativeSizeAxes: usize = 0x11C;
+        pub const f_drawSizeBacking: usize = 0x70;
+        pub const f_bypassAutoSizeAxes: usize = 0x120;
+        pub const f_bypassAutoSizeAdditionalAxes: usize = 0x124;
+        pub const f_fillAspectRatio: usize = 0x128;
+        pub const f_fillMode: usize = 0x12C;
+        pub const f_rotation: usize = 0x130;
+        pub const f_origin: usize = 0x134;
+        pub const f_anchor: usize = 0x138;
+        pub const f_alpha: usize = 0x13C;
+        pub const f_alwaysPresent: usize = 0x143;
+        pub const f_customClock: usize = 0x78;
+        pub const f_clock: usize = 0x80;
+        pub const f_ProcessCustomClock: usize = 0x144;
+        pub const f_lifetimeStart: usize = 0xE8;
+        pub const f_lifetimeEnd: usize = 0xF0;
+        pub const f_LifetimeChanged: usize = 0x88;
+        pub const f_parent: usize = 0x90;
+        pub const f_proxy: usize = 0x98;
+        pub const f__IsMaskedAway_k__BackingField: usize = 0x145;
+        pub const f_maskingBacking: usize = 0xA0;
+        pub const f_screenSpaceDrawQuadBacking: usize = 0xA8;
+        pub const f_drawInfoBacking: usize = 0xB0;
+        pub const f_drawColourInfoBacking: usize = 0xB8;
+        pub const f_requiredParentSizeToFitBacking: usize = 0xC0;
+        pub const f_layoutList: usize = 0xC8;
+        pub const f__InvalidationID_k__BackingField: usize = 0xF8;
+        pub const f_drawNodes: usize = 0xD0;
+        pub const f__RequestsNonPositionalInput_k__BackingField: usize = 0x146;
+        pub const f__RequestsPositionalInput_k__BackingField: usize = 0x147;
+        pub const f_RequestsNonPositionalInputSubTree: usize = 0x148;
+        pub const f_RequestsPositionalInputSubTree: usize = 0x149;
+        pub const f__HasFocus_k__BackingField: usize = 0x14A;
+        pub const f__IsHovered_k__BackingField: usize = 0x14B;
+        pub const f__IsDragged_k__BackingField: usize = 0x14C;
+        pub const f_Name: usize = 0xD8;
+        pub const f_lastMaskingBounds: usize = 0x150;
+        pub const f_margin: usize = 0x164;
+        pub const f_scale: usize = 0x174;
+        pub const f_shear: usize = 0x17C;
+        pub const f_customOrigin: usize = 0x184;
+        pub const f_customRelativeAnchorPosition: usize = 0x18C;
+        pub const f_colour: usize = 0x194;
+        pub const f_blending: usize = 0x1D8;
+        pub const f_invalidationList: usize = 0x1F0;
+    }
+    pub mod t_osu_Game_Online_RankedPlay_RankedPlayDivisionStore___c__DisplayClass2_0 {
+        pub const f_rating: usize = 0x8;
+    }
     pub mod t_osu_Game_Online_RankedPlay_RankedPlayStageCountdown {
         pub const f__ID_k__BackingField: usize = 0x8;
         pub const f__TimeRemaining_k__BackingField: usize = 0x10;
@@ -49699,145 +50279,146 @@ pub mod osu_Game_dll {
         pub const f_beatmapCache: usize = 0x4A8;
         pub const f__LeaderboardManager_k__BackingField: usize = 0x4B0;
         pub const f_rulesetConfigCache: usize = 0x4B8;
-        pub const f_hitErrorTracker: usize = 0x4C0;
-        pub const f__SpectatorClient_k__BackingField: usize = 0x4C8;
-        pub const f__MultiplayerClient_k__BackingField: usize = 0x4D0;
-        pub const f_metadataClient: usize = 0x4D8;
-        pub const f_realm: usize = 0x4E0;
-        pub const f__SafeAreaContainer_k__BackingField: usize = 0x4E8;
-        pub const f_beatmapClock: usize = 0x4F0;
-        pub const f_content_1: usize = 0x4F8;
-        pub const f_dependencies_1: usize = 0x500;
-        pub const f_globalTrackVolumeAdjust: usize = 0x508;
-        pub const f_frameworkLocale: usize = 0x510;
-        pub const f_localisationParameters: usize = 0x518;
-        pub const f__RestartOnExitAction_k__BackingField: usize = 0x520;
-        pub const f_allowableExceptions: usize = 0x530;
-        pub const f_fileImporters: usize = 0x528;
-        pub const f__Toolbar_k__BackingField: usize = 0x538;
-        pub const f_chatOverlay: usize = 0x540;
-        pub const f_channelManager: usize = 0x548;
-        pub const f_Notifications: usize = 0x550;
-        pub const f_beatmapListing: usize = 0x558;
-        pub const f_dashboard: usize = 0x560;
-        pub const f_news: usize = 0x568;
-        pub const f_userProfile: usize = 0x570;
-        pub const f_loginOverlay: usize = 0x578;
-        pub const f_nowPlayingOverlay: usize = 0x580;
-        pub const f_beatmapSetOverlay: usize = 0x588;
-        pub const f_wikiOverlay: usize = 0x590;
-        pub const f_changelogOverlay: usize = 0x598;
-        pub const f_skinEditor: usize = 0x5A0;
-        pub const f_overlayContent_1: usize = 0x5A8;
-        pub const f_rightFloatingOverlayContent: usize = 0x5B0;
-        pub const f_leftFloatingOverlayContent: usize = 0x5B8;
-        pub const f_topMostOverlayContent: usize = 0x5C0;
-        pub const f_footerBasedOverlayContent: usize = 0x5C8;
-        pub const f__ScreenContainer_k__BackingField: usize = 0x5D0;
-        pub const f__ScreenOffsetContainer_k__BackingField: usize = 0x5D8;
-        pub const f_overlayOffsetContainer: usize = 0x5E0;
-        pub const f_onScreenDisplay: usize = 0x5E8;
-        pub const f_dialogOverlay: usize = 0x5F0;
-        pub const f__frameworkConfig_k__BackingField: usize = 0x5F8;
-        pub const f_difficultyRecommender: usize = 0x600;
-        pub const f_legacyImportManager: usize = 0x608;
-        pub const f_screenshotManager: usize = 0x610;
-        pub const f_sentryLogger: usize = 0x618;
-        pub const f_idleTracker: usize = 0x620;
-        pub const f_OverlayActivationMode: usize = 0x628;
-        pub const f_UserPlayingState: usize = 0x630;
-        pub const f__ScreenStack_k__BackingField: usize = 0x638;
-        pub const f_Settings: usize = 0x640;
-        pub const f__FirstRunOverlay_k__BackingField: usize = 0x648;
-        pub const f_fpsCounter: usize = 0x650;
-        pub const f_volume: usize = 0x658;
-        pub const f_osuLogo: usize = 0x660;
-        pub const f_menuScreen: usize = 0x668;
-        pub const f_devBuildBanner: usize = 0x670;
-        pub const f_introScreen: usize = 0x678;
-        pub const f_configRuleset: usize = 0x680;
-        pub const f_applySafeAreaConsiderations: usize = 0x688;
-        pub const f_uiScale: usize = 0x690;
-        pub const f_configUserActivity: usize = 0x698;
-        pub const f_configSkin: usize = 0x6A0;
-        pub const f_detachedBeatmapStore: usize = 0x6A8;
-        pub const f_screenStackFooter: usize = 0x6B0;
-        pub const f_args: usize = 0x6B8;
-        pub const f_focusedOverlays: usize = 0x6C0;
-        pub const f_externalOverlays: usize = 0x6C8;
-        pub const f_visibleBlockingOverlays: usize = 0x6D0;
-        pub const f_tabletLogNotifyOnWarning: usize = 0x718;
-        pub const f_tabletLogNotifyOnError: usize = 0x719;
-        pub const f_generalLogRecentCount: usize = 0x710;
-        pub const f_dependencies_2: usize = 0x6D8;
-        pub const f_dragDropFiles: usize = 0x6E0;
-        pub const f_dragDropImportSchedule: usize = 0x6E8;
-        pub const f_externalLinkOpener: usize = 0x6F0;
-        pub const f_performFromMainMenuTask: usize = 0x6F8;
-        pub const f_asyncLoadStream: usize = 0x700;
-        pub const f_inactiveVolumeFade: usize = 0x708;
-        pub const f_horizontalOffsetAdjust: usize = 0x714;
-        pub const f__ScalingContainerTargetDrawSize_k__BackingField: usize = 0x71C;
+        pub const f_rankedPlayDivisionStore: usize = 0x4C0;
+        pub const f_hitErrorTracker: usize = 0x4C8;
+        pub const f__SpectatorClient_k__BackingField: usize = 0x4D0;
+        pub const f__MultiplayerClient_k__BackingField: usize = 0x4D8;
+        pub const f_metadataClient: usize = 0x4E0;
+        pub const f_realm: usize = 0x4E8;
+        pub const f__SafeAreaContainer_k__BackingField: usize = 0x4F0;
+        pub const f_beatmapClock: usize = 0x4F8;
+        pub const f_content_1: usize = 0x500;
+        pub const f_dependencies_1: usize = 0x508;
+        pub const f_globalTrackVolumeAdjust: usize = 0x510;
+        pub const f_frameworkLocale: usize = 0x518;
+        pub const f_localisationParameters: usize = 0x520;
+        pub const f__RestartOnExitAction_k__BackingField: usize = 0x528;
+        pub const f_allowableExceptions: usize = 0x538;
+        pub const f_fileImporters: usize = 0x530;
+        pub const f__Toolbar_k__BackingField: usize = 0x540;
+        pub const f_chatOverlay: usize = 0x548;
+        pub const f_channelManager: usize = 0x550;
+        pub const f_Notifications: usize = 0x558;
+        pub const f_beatmapListing: usize = 0x560;
+        pub const f_dashboard: usize = 0x568;
+        pub const f_news: usize = 0x570;
+        pub const f_userProfile: usize = 0x578;
+        pub const f_loginOverlay: usize = 0x580;
+        pub const f_nowPlayingOverlay: usize = 0x588;
+        pub const f_beatmapSetOverlay: usize = 0x590;
+        pub const f_wikiOverlay: usize = 0x598;
+        pub const f_changelogOverlay: usize = 0x5A0;
+        pub const f_skinEditor: usize = 0x5A8;
+        pub const f_overlayContent_1: usize = 0x5B0;
+        pub const f_rightFloatingOverlayContent: usize = 0x5B8;
+        pub const f_leftFloatingOverlayContent: usize = 0x5C0;
+        pub const f_topMostOverlayContent: usize = 0x5C8;
+        pub const f_footerBasedOverlayContent: usize = 0x5D0;
+        pub const f__ScreenContainer_k__BackingField: usize = 0x5D8;
+        pub const f__ScreenOffsetContainer_k__BackingField: usize = 0x5E0;
+        pub const f_overlayOffsetContainer: usize = 0x5E8;
+        pub const f_onScreenDisplay: usize = 0x5F0;
+        pub const f_dialogOverlay: usize = 0x5F8;
+        pub const f__frameworkConfig_k__BackingField: usize = 0x600;
+        pub const f_difficultyRecommender: usize = 0x608;
+        pub const f_legacyImportManager: usize = 0x610;
+        pub const f_screenshotManager: usize = 0x618;
+        pub const f_sentryLogger: usize = 0x620;
+        pub const f_idleTracker: usize = 0x628;
+        pub const f_OverlayActivationMode: usize = 0x630;
+        pub const f_UserPlayingState: usize = 0x638;
+        pub const f__ScreenStack_k__BackingField: usize = 0x640;
+        pub const f_Settings: usize = 0x648;
+        pub const f__FirstRunOverlay_k__BackingField: usize = 0x650;
+        pub const f_fpsCounter: usize = 0x658;
+        pub const f_volume: usize = 0x660;
+        pub const f_osuLogo: usize = 0x668;
+        pub const f_menuScreen: usize = 0x670;
+        pub const f_devBuildBanner: usize = 0x678;
+        pub const f_introScreen: usize = 0x680;
+        pub const f_configRuleset: usize = 0x688;
+        pub const f_applySafeAreaConsiderations: usize = 0x690;
+        pub const f_uiScale: usize = 0x698;
+        pub const f_configUserActivity: usize = 0x6A0;
+        pub const f_configSkin: usize = 0x6A8;
+        pub const f_detachedBeatmapStore: usize = 0x6B0;
+        pub const f_screenStackFooter: usize = 0x6B8;
+        pub const f_args: usize = 0x6C0;
+        pub const f_focusedOverlays: usize = 0x6C8;
+        pub const f_externalOverlays: usize = 0x6D0;
+        pub const f_visibleBlockingOverlays: usize = 0x6D8;
+        pub const f_tabletLogNotifyOnWarning: usize = 0x720;
+        pub const f_tabletLogNotifyOnError: usize = 0x721;
+        pub const f_generalLogRecentCount: usize = 0x718;
+        pub const f__Dependencies_k__BackingField_1: usize = 0x6E0;
+        pub const f_dragDropFiles: usize = 0x6E8;
+        pub const f_dragDropImportSchedule: usize = 0x6F0;
+        pub const f_externalLinkOpener: usize = 0x6F8;
+        pub const f_performFromMainMenuTask: usize = 0x700;
+        pub const f_asyncLoadStream: usize = 0x708;
+        pub const f_inactiveVolumeFade: usize = 0x710;
+        pub const f_horizontalOffsetAdjust: usize = 0x71C;
+        pub const f__ScalingContainerTargetDrawSize_k__BackingField: usize = 0x724;
     }
-    pub mod t_osu_Game_OsuGame___c__DisplayClass108_0 {
+    pub mod t_osu_Game_OsuGame___c__DisplayClass111_0 {
         pub const f_paths: usize = 0x8;
         pub const f___4__this: usize = 0x10;
     }
-    pub mod t_osu_Game_OsuGame___c__DisplayClass112_0 {
+    pub mod t_osu_Game_OsuGame___c__DisplayClass115_0 {
         pub const f_link: usize = 0x8;
         pub const f___4__this: usize = 0x10;
         pub const f___9__1: usize = 0x18;
         pub const f___9__2: usize = 0x20;
     }
-    pub mod t_osu_Game_OsuGame___c__DisplayClass113_0 {
+    pub mod t_osu_Game_OsuGame___c__DisplayClass116_0 {
         pub const f___4__this: usize = 0x8;
         pub const f_value: usize = 0x10;
     }
-    pub mod t_osu_Game_OsuGame___c__DisplayClass114_0 {
+    pub mod t_osu_Game_OsuGame___c__DisplayClass117_0 {
         pub const f___4__this: usize = 0x8;
         pub const f_url: usize = 0x10;
         pub const f_warnMode: usize = 0x18;
     }
-    pub mod t_osu_Game_OsuGame___c__DisplayClass115_0 {
+    pub mod t_osu_Game_OsuGame___c__DisplayClass118_0 {
         pub const f___4__this: usize = 0x8;
         pub const f_channel: usize = 0x10;
     }
-    pub mod t_osu_Game_OsuGame___c__DisplayClass116_0 {
+    pub mod t_osu_Game_OsuGame___c__DisplayClass119_0 {
         pub const f___4__this: usize = 0x8;
         pub const f_setId: usize = 0x10;
     }
-    pub mod t_osu_Game_OsuGame___c__DisplayClass117_0 {
+    pub mod t_osu_Game_OsuGame___c__DisplayClass120_0 {
         pub const f___4__this: usize = 0x8;
         pub const f_user: usize = 0x10;
     }
-    pub mod t_osu_Game_OsuGame___c__DisplayClass118_0 {
+    pub mod t_osu_Game_OsuGame___c__DisplayClass121_0 {
         pub const f___4__this: usize = 0x8;
         pub const f_beatmapId: usize = 0x10;
     }
-    pub mod t_osu_Game_OsuGame___c__DisplayClass119_0 {
+    pub mod t_osu_Game_OsuGame___c__DisplayClass122_0 {
         pub const f___4__this: usize = 0x8;
         pub const f_query: usize = 0x10;
     }
-    pub mod t_osu_Game_OsuGame___c__DisplayClass120_0 {
+    pub mod t_osu_Game_OsuGame___c__DisplayClass123_0 {
         pub const f___4__this: usize = 0x8;
         pub const f_genre: usize = 0x10;
     }
-    pub mod t_osu_Game_OsuGame___c__DisplayClass121_0 {
+    pub mod t_osu_Game_OsuGame___c__DisplayClass124_0 {
         pub const f___4__this: usize = 0x8;
         pub const f_language: usize = 0x10;
     }
-    pub mod t_osu_Game_OsuGame___c__DisplayClass122_0 {
+    pub mod t_osu_Game_OsuGame___c__DisplayClass125_0 {
         pub const f___4__this: usize = 0x8;
         pub const f_path: usize = 0x10;
     }
-    pub mod t_osu_Game_OsuGame___c__DisplayClass124_0 {
+    pub mod t_osu_Game_OsuGame___c__DisplayClass127_0 {
         pub const f___4__this: usize = 0x8;
         pub const f_version: usize = 0x10;
     }
-    pub mod t_osu_Game_OsuGame___c__DisplayClass127_0 {
+    pub mod t_osu_Game_OsuGame___c__DisplayClass130_0 {
         pub const f_skin: usize = 0x8;
     }
-    pub mod t_osu_Game_OsuGame___c__DisplayClass128_0 {
+    pub mod t_osu_Game_OsuGame___c__DisplayClass131_0 {
         pub const f_beatmap: usize = 0x8;
         pub const f_localBeatmap: usize = 0x10;
         pub const f_detachedSet: usize = 0x18;
@@ -49846,95 +50427,95 @@ pub mod osu_Game_dll {
         pub const f___9__4: usize = 0x30;
         pub const f___9__5: usize = 0x38;
     }
-    pub mod t_osu_Game_OsuGame___c__DisplayClass129_0 {
+    pub mod t_osu_Game_OsuGame___c__DisplayClass132_0 {
         pub const f___4__this: usize = 0x8;
         pub const f_room: usize = 0x10;
         pub const f_password: usize = 0x18;
     }
-    pub mod t_osu_Game_OsuGame___c__DisplayClass130_0 {
+    pub mod t_osu_Game_OsuGame___c__DisplayClass133_0 {
         pub const f_room: usize = 0x8;
     }
-    pub mod t_osu_Game_OsuGame___c__DisplayClass131_0 {
+    pub mod t_osu_Game_OsuGame___c__DisplayClass134_0 {
         pub const f___4__this: usize = 0x8;
         pub const f_databasedBeatmap: usize = 0x10;
         pub const f_databasedScore: usize = 0x18;
         pub const f_presentType: usize = 0x20;
     }
-    pub mod t_osu_Game_OsuGame___c__DisplayClass131_1 {
+    pub mod t_osu_Game_OsuGame___c__DisplayClass134_1 {
         pub const f_notFound: usize = 0x8;
         pub const f_CS___8__locals1: usize = 0x10;
     }
-    pub mod t_osu_Game_OsuGame___c__DisplayClass132_0 {
+    pub mod t_osu_Game_OsuGame___c__DisplayClass135_0 {
         pub const f___4__this: usize = 0x8;
         pub const f_imports: usize = 0x10;
         pub const f_importTask: usize = 0x18;
         pub const f_parameters: usize = 0x20;
     }
-    pub mod t_osu_Game_OsuGame___c__DisplayClass145_0_1 {
+    pub mod t_osu_Game_OsuGame___c__DisplayClass148_0_1 {
         pub const f___4__this: usize = 0x8;
         pub const f_retrieveInstance: usize = 0x10;
         pub const f_action: usize = 0x18;
     }
-    pub mod t_osu_Game_OsuGame___c__DisplayClass148_0 {
+    pub mod t_osu_Game_OsuGame___c__DisplayClass151_0 {
         pub const f___4__this: usize = 0x8;
         pub const f_logoContainer: usize = 0x10;
         pub const f_singleDisplaySideOverlays: usize = 0x18;
         pub const f_informationalOverlays: usize = 0x20;
         pub const f_singleDisplayOverlays: usize = 0x28;
     }
-    pub mod t_osu_Game_OsuGame___c__DisplayClass148_1 {
+    pub mod t_osu_Game_OsuGame___c__DisplayClass151_1 {
         pub const f_overlay: usize = 0x8;
         pub const f_CS___8__locals1: usize = 0x10;
         pub const f___9__19: usize = 0x18;
     }
-    pub mod t_osu_Game_OsuGame___c__DisplayClass148_2 {
+    pub mod t_osu_Game_OsuGame___c__DisplayClass151_2 {
         pub const f_overlay: usize = 0x8;
         pub const f_CS___8__locals2: usize = 0x10;
     }
-    pub mod t_osu_Game_OsuGame___c__DisplayClass148_3 {
+    pub mod t_osu_Game_OsuGame___c__DisplayClass151_3 {
         pub const f_overlay: usize = 0x8;
         pub const f_CS___8__locals3: usize = 0x10;
     }
-    pub mod t_osu_Game_OsuGame___c__DisplayClass151_0 {
+    pub mod t_osu_Game_OsuGame___c__DisplayClass154_0 {
         pub const f___4__this: usize = 0x8;
         pub const f_paths: usize = 0x10;
     }
-    pub mod t_osu_Game_OsuGame___c__DisplayClass152_0 {
+    pub mod t_osu_Game_OsuGame___c__DisplayClass155_0 {
         pub const f_overlay: usize = 0x8;
     }
-    pub mod t_osu_Game_OsuGame___c__DisplayClass153_0 {
+    pub mod t_osu_Game_OsuGame___c__DisplayClass156_0 {
         pub const f___4__this: usize = 0x8;
         pub const f_entry: usize = 0x10;
     }
-    pub mod t_osu_Game_OsuGame___c__DisplayClass153_1 {
+    pub mod t_osu_Game_OsuGame___c__DisplayClass156_1 {
         pub const f_CS___8__locals1: usize = 0x8;
         pub const f_message: usize = 0x10;
     }
-    pub mod t_osu_Game_OsuGame___c__DisplayClass153_2 {
+    pub mod t_osu_Game_OsuGame___c__DisplayClass156_2 {
         pub const f_logFile: usize = 0x8;
         pub const f_CS___8__locals2: usize = 0x10;
         pub const f___9__3: usize = 0x18;
     }
-    pub mod t_osu_Game_OsuGame___c__DisplayClass154_0 {
+    pub mod t_osu_Game_OsuGame___c__DisplayClass157_0 {
         pub const f___4__this: usize = 0x8;
         pub const f_message: usize = 0x10;
         pub const f___9__2: usize = 0x18;
     }
-    pub mod t_osu_Game_OsuGame___c__DisplayClass156_0_1 {
+    pub mod t_osu_Game_OsuGame___c__DisplayClass159_0_1 {
         pub const f___4__this: usize = 0x8;
         pub const f_component: usize = 0x10;
         pub const f_drawableComponent: usize = 0x18;
         pub const f_loadCompleteAction: usize = 0x20;
     }
-    pub mod t_osu_Game_OsuGame___c__DisplayClass156_1_1 {
+    pub mod t_osu_Game_OsuGame___c__DisplayClass159_1_1 {
         pub const f_previousLoadStream: usize = 0x8;
         pub const f_CS___8__locals1: usize = 0x10;
     }
-    pub mod t_osu_Game_OsuGame___c__DisplayClass156_2_1 {
+    pub mod t_osu_Game_OsuGame___c__DisplayClass159_2_1 {
         pub const f_task: usize = 0x8;
         pub const f_CS___8__locals2: usize = 0x10;
     }
-    pub mod t_osu_Game_OsuGame___c__DisplayClass166_0 {
+    pub mod t_osu_Game_OsuGame___c__DisplayClass169_0 {
         pub const f_newScreen: usize = 0x8;
         pub const f_current: usize = 0x10;
     }
@@ -50102,42 +50683,43 @@ pub mod osu_Game_dll {
         pub const f_beatmapCache: usize = 0x4A8;
         pub const f__LeaderboardManager_k__BackingField: usize = 0x4B0;
         pub const f_rulesetConfigCache: usize = 0x4B8;
-        pub const f_hitErrorTracker: usize = 0x4C0;
-        pub const f__SpectatorClient_k__BackingField: usize = 0x4C8;
-        pub const f__MultiplayerClient_k__BackingField: usize = 0x4D0;
-        pub const f_metadataClient: usize = 0x4D8;
-        pub const f_realm: usize = 0x4E0;
-        pub const f__SafeAreaContainer_k__BackingField: usize = 0x4E8;
-        pub const f_beatmapClock: usize = 0x4F0;
-        pub const f_content_1: usize = 0x4F8;
-        pub const f_dependencies_1: usize = 0x500;
-        pub const f_globalTrackVolumeAdjust: usize = 0x508;
-        pub const f_frameworkLocale: usize = 0x510;
-        pub const f_localisationParameters: usize = 0x518;
-        pub const f__RestartOnExitAction_k__BackingField: usize = 0x520;
-        pub const f_allowableExceptions: usize = 0x530;
-        pub const f_fileImporters: usize = 0x528;
+        pub const f_rankedPlayDivisionStore: usize = 0x4C0;
+        pub const f_hitErrorTracker: usize = 0x4C8;
+        pub const f__SpectatorClient_k__BackingField: usize = 0x4D0;
+        pub const f__MultiplayerClient_k__BackingField: usize = 0x4D8;
+        pub const f_metadataClient: usize = 0x4E0;
+        pub const f_realm: usize = 0x4E8;
+        pub const f__SafeAreaContainer_k__BackingField: usize = 0x4F0;
+        pub const f_beatmapClock: usize = 0x4F8;
+        pub const f_content_1: usize = 0x500;
+        pub const f_dependencies_1: usize = 0x508;
+        pub const f_globalTrackVolumeAdjust: usize = 0x510;
+        pub const f_frameworkLocale: usize = 0x518;
+        pub const f_localisationParameters: usize = 0x520;
+        pub const f__RestartOnExitAction_k__BackingField: usize = 0x528;
+        pub const f_allowableExceptions: usize = 0x538;
+        pub const f_fileImporters: usize = 0x530;
     }
-    pub mod t_osu_Game_OsuGameBase___c__DisplayClass125_0 {
+    pub mod t_osu_Game_OsuGameBase___c__DisplayClass126_0 {
         pub const f_id: usize = 0x8;
     }
-    pub mod t_osu_Game_OsuGameBase___c__DisplayClass140_0 {
+    pub mod t_osu_Game_OsuGameBase___c__DisplayClass141_0 {
         pub const f_realmBlocker: usize = 0x8;
         pub const f___4__this: usize = 0x10;
         pub const f_success: usize = 0x20;
         pub const f_readyToRun: usize = 0x18;
     }
-    pub mod t_osu_Game_OsuGameBase___c__DisplayClass148_0 {
+    pub mod t_osu_Game_OsuGameBase___c__DisplayClass149_0 {
         pub const f_instance: usize = 0x8;
         pub const f_convertedMods: usize = 0x10;
         pub const f___4__this: usize = 0x18;
         pub const f_r: usize = 0x20;
     }
-    pub mod t_osu_Game_OsuGameBase___c__DisplayClass162_0 {
+    pub mod t_osu_Game_OsuGameBase___c__DisplayClass163_0 {
         pub const f___4__this: usize = 0x8;
         pub const f_parameters: usize = 0x10;
     }
-    pub mod t_osu_Game_OsuGameBase___c__DisplayClass162_1 {
+    pub mod t_osu_Game_OsuGameBase___c__DisplayClass163_1 {
         pub const f_taskGroup: usize = 0x8;
     }
     pub mod t_osu_Game_Overlays_AccountCreation_AccountCreationBackground {
@@ -66425,7 +67007,8 @@ pub mod osu_Game_dll {
         pub const f_MessagesLoaded: usize = 0x6C;
         pub const f_LastMessageId: usize = 0x70;
         pub const f_LastReadId: usize = 0x80;
-        pub const f_MessageLengthLimit: usize = 0x90;
+        pub const f_ActiveUserCount: usize = 0x90;
+        pub const f_MessageLengthLimit: usize = 0xA0;
     }
     pub mod t_osu_Game_Overlays_Chat_Listing_ChannelListingItem {
         pub const f__TransformDelay_k__BackingField: usize = 0x10;
@@ -76910,7 +77493,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -93526,6 +94109,196 @@ pub mod osu_Game_dll {
         pub const f_maximumCombo: usize = 0x358;
         pub const f_replaysWatched: usize = 0x360;
     }
+    pub mod t_osu_Game_Overlays_Profile_Header_Components_ExtendedDetails_ExtendedDetailsEntryLabel {
+        pub const f__TransformDelay_k__BackingField: usize = 0x10;
+        pub const f__RemoveCompletedTransforms_k__BackingField: usize = 0x20;
+        pub const f_lastUpdateTransformsTime: usize = 0x18;
+        pub const f_targetGroupingTrackers: usize = 0x8;
+        pub const f__renderer_k__BackingField: usize = 0x28;
+        pub const f__IsDisposed_k__BackingField: usize = 0x140;
+        pub const f_unbindComplete: usize = 0x141;
+        pub const f_loadState: usize = 0x100;
+        pub const f__LoadThread_k__BackingField: usize = 0x30;
+        pub const f_LoadLock: usize = 0x38;
+        pub const f__ChildID_k__BackingField: usize = 0xE0;
+        pub const f__IsAlive_k__BackingField: usize = 0x142;
+        pub const f_depth: usize = 0x104;
+        pub const f_OnUpdate: usize = 0x40;
+        pub const f_OnLoadComplete: usize = 0x48;
+        pub const f_Invalidated: usize = 0x50;
+        pub const f_OnDispose: usize = 0x58;
+        pub const f_OnUnbindAllBindables: usize = 0x60;
+        pub const f_scheduler: usize = 0x68;
+        pub const f_x: usize = 0x108;
+        pub const f_y: usize = 0x10C;
+        pub const f_relativePositionAxes: usize = 0x110;
+        pub const f_width: usize = 0x114;
+        pub const f_height: usize = 0x118;
+        pub const f_relativeSizeAxes: usize = 0x11C;
+        pub const f_drawSizeBacking: usize = 0x70;
+        pub const f_bypassAutoSizeAxes: usize = 0x120;
+        pub const f_bypassAutoSizeAdditionalAxes: usize = 0x124;
+        pub const f_fillAspectRatio: usize = 0x128;
+        pub const f_fillMode: usize = 0x12C;
+        pub const f_rotation: usize = 0x130;
+        pub const f_origin: usize = 0x134;
+        pub const f_anchor: usize = 0x138;
+        pub const f_alpha: usize = 0x13C;
+        pub const f_alwaysPresent: usize = 0x143;
+        pub const f_customClock: usize = 0x78;
+        pub const f_clock: usize = 0x80;
+        pub const f_ProcessCustomClock: usize = 0x144;
+        pub const f_lifetimeStart: usize = 0xE8;
+        pub const f_lifetimeEnd: usize = 0xF0;
+        pub const f_LifetimeChanged: usize = 0x88;
+        pub const f_parent: usize = 0x90;
+        pub const f_proxy: usize = 0x98;
+        pub const f__IsMaskedAway_k__BackingField: usize = 0x145;
+        pub const f_maskingBacking: usize = 0xA0;
+        pub const f_screenSpaceDrawQuadBacking: usize = 0xA8;
+        pub const f_drawInfoBacking: usize = 0xB0;
+        pub const f_drawColourInfoBacking: usize = 0xB8;
+        pub const f_requiredParentSizeToFitBacking: usize = 0xC0;
+        pub const f_layoutList: usize = 0xC8;
+        pub const f__InvalidationID_k__BackingField: usize = 0xF8;
+        pub const f_drawNodes: usize = 0xD0;
+        pub const f__RequestsNonPositionalInput_k__BackingField: usize = 0x146;
+        pub const f__RequestsPositionalInput_k__BackingField: usize = 0x147;
+        pub const f_RequestsNonPositionalInputSubTree: usize = 0x148;
+        pub const f_RequestsPositionalInputSubTree: usize = 0x149;
+        pub const f__HasFocus_k__BackingField: usize = 0x14A;
+        pub const f__IsHovered_k__BackingField: usize = 0x14B;
+        pub const f__IsDragged_k__BackingField: usize = 0x14C;
+        pub const f_Name: usize = 0xD8;
+        pub const f_lastMaskingBounds: usize = 0x150;
+        pub const f_margin: usize = 0x164;
+        pub const f_scale: usize = 0x174;
+        pub const f_shear: usize = 0x17C;
+        pub const f_customOrigin: usize = 0x184;
+        pub const f_customRelativeAnchorPosition: usize = 0x18C;
+        pub const f_colour: usize = 0x194;
+        pub const f_blending: usize = 0x1D8;
+        pub const f_invalidationList: usize = 0x1F0;
+        pub const f__store_k__BackingField: usize = 0x200;
+        pub const f__localisation_k__BackingField: usize = 0x208;
+        pub const f_localisedText: usize = 0x210;
+        pub const f__TextureShader_k__BackingField: usize = 0x218;
+        pub const f_current: usize = 0x220;
+        pub const f_allowMultiline: usize = 0x254;
+        pub const f_shadow: usize = 0x255;
+        pub const f_useFullGlyphHeight: usize = 0x256;
+        pub const f_truncate: usize = 0x257;
+        pub const f_ellipsisString: usize = 0x228;
+        pub const f__IsTruncated_k__BackingField: usize = 0x258;
+        pub const f_maxWidth: usize = 0x250;
+        pub const f_charactersCache: usize = 0x230;
+        pub const f_charactersBacking: usize = 0x238;
+        pub const f_shadowOffsetCache: usize = 0x240;
+        pub const f_textBuilderCache: usize = 0x248;
+        pub const f_text: usize = 0x260;
+        pub const f_font: usize = 0x268;
+        pub const f_shadowColour: usize = 0x290;
+        pub const f_shadowOffset: usize = 0x2A0;
+        pub const f_explicitWidth: usize = 0x2A8;
+        pub const f_explicitHeight: usize = 0x2B0;
+        pub const f_spacing: usize = 0x2B8;
+        pub const f_padding: usize = 0x2C0;
+    }
+    pub mod t_osu_Game_Overlays_Profile_Header_Components_ExtendedDetails_ExtendedDetailsEntryValue {
+        pub const f__TransformDelay_k__BackingField: usize = 0x10;
+        pub const f__RemoveCompletedTransforms_k__BackingField: usize = 0x20;
+        pub const f_lastUpdateTransformsTime: usize = 0x18;
+        pub const f_targetGroupingTrackers: usize = 0x8;
+        pub const f__renderer_k__BackingField: usize = 0x28;
+        pub const f__IsDisposed_k__BackingField: usize = 0x140;
+        pub const f_unbindComplete: usize = 0x141;
+        pub const f_loadState: usize = 0x100;
+        pub const f__LoadThread_k__BackingField: usize = 0x30;
+        pub const f_LoadLock: usize = 0x38;
+        pub const f__ChildID_k__BackingField: usize = 0xE0;
+        pub const f__IsAlive_k__BackingField: usize = 0x142;
+        pub const f_depth: usize = 0x104;
+        pub const f_OnUpdate: usize = 0x40;
+        pub const f_OnLoadComplete: usize = 0x48;
+        pub const f_Invalidated: usize = 0x50;
+        pub const f_OnDispose: usize = 0x58;
+        pub const f_OnUnbindAllBindables: usize = 0x60;
+        pub const f_scheduler: usize = 0x68;
+        pub const f_x: usize = 0x108;
+        pub const f_y: usize = 0x10C;
+        pub const f_relativePositionAxes: usize = 0x110;
+        pub const f_width: usize = 0x114;
+        pub const f_height: usize = 0x118;
+        pub const f_relativeSizeAxes: usize = 0x11C;
+        pub const f_drawSizeBacking: usize = 0x70;
+        pub const f_bypassAutoSizeAxes: usize = 0x120;
+        pub const f_bypassAutoSizeAdditionalAxes: usize = 0x124;
+        pub const f_fillAspectRatio: usize = 0x128;
+        pub const f_fillMode: usize = 0x12C;
+        pub const f_rotation: usize = 0x130;
+        pub const f_origin: usize = 0x134;
+        pub const f_anchor: usize = 0x138;
+        pub const f_alpha: usize = 0x13C;
+        pub const f_alwaysPresent: usize = 0x143;
+        pub const f_customClock: usize = 0x78;
+        pub const f_clock: usize = 0x80;
+        pub const f_ProcessCustomClock: usize = 0x144;
+        pub const f_lifetimeStart: usize = 0xE8;
+        pub const f_lifetimeEnd: usize = 0xF0;
+        pub const f_LifetimeChanged: usize = 0x88;
+        pub const f_parent: usize = 0x90;
+        pub const f_proxy: usize = 0x98;
+        pub const f__IsMaskedAway_k__BackingField: usize = 0x145;
+        pub const f_maskingBacking: usize = 0xA0;
+        pub const f_screenSpaceDrawQuadBacking: usize = 0xA8;
+        pub const f_drawInfoBacking: usize = 0xB0;
+        pub const f_drawColourInfoBacking: usize = 0xB8;
+        pub const f_requiredParentSizeToFitBacking: usize = 0xC0;
+        pub const f_layoutList: usize = 0xC8;
+        pub const f__InvalidationID_k__BackingField: usize = 0xF8;
+        pub const f_drawNodes: usize = 0xD0;
+        pub const f__RequestsNonPositionalInput_k__BackingField: usize = 0x146;
+        pub const f__RequestsPositionalInput_k__BackingField: usize = 0x147;
+        pub const f_RequestsNonPositionalInputSubTree: usize = 0x148;
+        pub const f_RequestsPositionalInputSubTree: usize = 0x149;
+        pub const f__HasFocus_k__BackingField: usize = 0x14A;
+        pub const f__IsHovered_k__BackingField: usize = 0x14B;
+        pub const f__IsDragged_k__BackingField: usize = 0x14C;
+        pub const f_Name: usize = 0xD8;
+        pub const f_lastMaskingBounds: usize = 0x150;
+        pub const f_margin: usize = 0x164;
+        pub const f_scale: usize = 0x174;
+        pub const f_shear: usize = 0x17C;
+        pub const f_customOrigin: usize = 0x184;
+        pub const f_customRelativeAnchorPosition: usize = 0x18C;
+        pub const f_colour: usize = 0x194;
+        pub const f_blending: usize = 0x1D8;
+        pub const f_invalidationList: usize = 0x1F0;
+        pub const f__store_k__BackingField: usize = 0x200;
+        pub const f__localisation_k__BackingField: usize = 0x208;
+        pub const f_localisedText: usize = 0x210;
+        pub const f__TextureShader_k__BackingField: usize = 0x218;
+        pub const f_current: usize = 0x220;
+        pub const f_allowMultiline: usize = 0x254;
+        pub const f_shadow: usize = 0x255;
+        pub const f_useFullGlyphHeight: usize = 0x256;
+        pub const f_truncate: usize = 0x257;
+        pub const f_ellipsisString: usize = 0x228;
+        pub const f__IsTruncated_k__BackingField: usize = 0x258;
+        pub const f_maxWidth: usize = 0x250;
+        pub const f_charactersCache: usize = 0x230;
+        pub const f_charactersBacking: usize = 0x238;
+        pub const f_shadowOffsetCache: usize = 0x240;
+        pub const f_textBuilderCache: usize = 0x248;
+        pub const f_text: usize = 0x260;
+        pub const f_font: usize = 0x268;
+        pub const f_shadowColour: usize = 0x290;
+        pub const f_shadowOffset: usize = 0x2A0;
+        pub const f_explicitWidth: usize = 0x2A8;
+        pub const f_explicitHeight: usize = 0x2B0;
+        pub const f_spacing: usize = 0x2B8;
+        pub const f_padding: usize = 0x2C0;
+    }
     pub mod t_osu_Game_Overlays_Profile_Header_Components_FollowersButton {
         pub const f__TransformDelay_k__BackingField: usize = 0x10;
         pub const f__RemoveCompletedTransforms_k__BackingField: usize = 0x20;
@@ -106348,11 +107121,11 @@ pub mod osu_Game_dll {
         pub const f_applySuggestion: usize = 0x348;
         pub const f__colourProvider_k__BackingField: usize = 0x350;
     }
-    pub mod t_osu_Game_Overlays_Settings_Sections_Audio_AudioOffsetAdjustControl___c__DisplayClass13_0 {
+    pub mod t_osu_Game_Overlays_Settings_Sections_Audio_AudioOffsetAdjustControl___c__DisplayClass14_0 {
         pub const f___4__this: usize = 0x8;
         pub const f_hitErrorTracker: usize = 0x10;
     }
-    pub mod t_osu_Game_Overlays_Settings_Sections_Audio_AudioOffsetAdjustControl___c__DisplayClass15_0 {
+    pub mod t_osu_Game_Overlays_Settings_Sections_Audio_AudioOffsetAdjustControl___c__DisplayClass16_0 {
         pub const f___4__this: usize = 0x8;
         pub const f_dataPoint: usize = 0x10;
     }
@@ -112242,41 +113015,40 @@ pub mod osu_Game_dll {
         pub const f_header: usize = 0x390;
         pub const f__AreaSelection_k__BackingField: usize = 0x398;
         pub const f_tabletHandler: usize = 0x3A0;
-        pub const f_enabled: usize = 0x3A8;
-        pub const f_areaOffset: usize = 0x3B0;
-        pub const f_areaSize: usize = 0x3B8;
-        pub const f_outputAreaSize: usize = 0x3C0;
-        pub const f_outputAreaOffset: usize = 0x3C8;
-        pub const f_tablet: usize = 0x3D0;
-        pub const f_offsetX: usize = 0x3D8;
-        pub const f_offsetY: usize = 0x3E0;
-        pub const f_sizeX: usize = 0x3E8;
-        pub const f_sizeY: usize = 0x3F0;
-        pub const f_rotation_1: usize = 0x3F8;
-        pub const f_pressureThreshold: usize = 0x400;
-        pub const f_scalingMode: usize = 0x408;
-        pub const f_scalingSizeX: usize = 0x410;
-        pub const f_scalingSizeY: usize = 0x418;
-        pub const f__host_k__BackingField: usize = 0x420;
-        pub const f_aspectRatio: usize = 0x428;
-        pub const f_aspectLock: usize = 0x430;
-        pub const f_aspectRatioApplication: usize = 0x438;
-        pub const f_mainSettings: usize = 0x440;
-        pub const f_noTabletMessage: usize = 0x448;
+        pub const f_areaOffset: usize = 0x3A8;
+        pub const f_areaSize: usize = 0x3B0;
+        pub const f_outputAreaSize: usize = 0x3B8;
+        pub const f_outputAreaOffset: usize = 0x3C0;
+        pub const f_tablet: usize = 0x3C8;
+        pub const f_offsetX: usize = 0x3D0;
+        pub const f_offsetY: usize = 0x3D8;
+        pub const f_sizeX: usize = 0x3E0;
+        pub const f_sizeY: usize = 0x3E8;
+        pub const f_rotation_1: usize = 0x3F0;
+        pub const f_pressureThreshold: usize = 0x3F8;
+        pub const f_scalingMode: usize = 0x400;
+        pub const f_scalingSizeX: usize = 0x408;
+        pub const f_scalingSizeY: usize = 0x410;
+        pub const f__host_k__BackingField: usize = 0x418;
+        pub const f_aspectRatio: usize = 0x420;
+        pub const f_aspectLock: usize = 0x428;
+        pub const f_aspectRatioApplication: usize = 0x430;
+        pub const f_mainSettings: usize = 0x438;
+        pub const f_noTabletMessage: usize = 0x440;
     }
-    pub mod t_osu_Game_Overlays_Settings_Sections_Input_TabletSettings___c__DisplayClass36_0 {
+    pub mod t_osu_Game_Overlays_Settings_Sections_Input_TabletSettings___c__DisplayClass35_0 {
         pub const f___4__this: usize = 0x8;
         pub const f_val: usize = 0x10;
     }
-    pub mod t_osu_Game_Overlays_Settings_Sections_Input_TabletSettings___c__DisplayClass36_1 {
+    pub mod t_osu_Game_Overlays_Settings_Sections_Input_TabletSettings___c__DisplayClass35_1 {
         pub const f___4__this: usize = 0x8;
         pub const f_val: usize = 0x10;
     }
-    pub mod t_osu_Game_Overlays_Settings_Sections_Input_TabletSettings___c__DisplayClass36_2 {
+    pub mod t_osu_Game_Overlays_Settings_Sections_Input_TabletSettings___c__DisplayClass35_2 {
         pub const f___4__this: usize = 0x8;
         pub const f_aspect: usize = 0x10;
     }
-    pub mod t_osu_Game_Overlays_Settings_Sections_Input_TabletSettings___c__DisplayClass36_3 {
+    pub mod t_osu_Game_Overlays_Settings_Sections_Input_TabletSettings___c__DisplayClass35_3 {
         pub const f___4__this: usize = 0x8;
         pub const f_val: usize = 0x10;
     }
@@ -113426,7 +114198,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -113794,7 +114566,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -113917,7 +114689,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -114544,7 +115316,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -121958,42 +122730,43 @@ pub mod osu_Game_dll {
         pub const f__skinEditorOverlay_k__BackingField: usize = 0x390;
         pub const f_colourProvider: usize = 0x398;
         pub const f_selectedTarget: usize = 0x3A0;
-        pub const f_hasBegunMutating: usize = 0x440;
+        pub const f_hasBegunMutating: usize = 0x448;
         pub const f_content: usize = 0x3A8;
         pub const f_componentsSidebar: usize = 0x3B0;
         pub const f_settingsSidebar: usize = 0x3B8;
         pub const f_changeHandler: usize = 0x3C0;
-        pub const f_undoMenuItem: usize = 0x3C8;
-        pub const f_redoMenuItem: usize = 0x3D0;
-        pub const f_cutMenuItem: usize = 0x3D8;
-        pub const f_copyMenuItem: usize = 0x3E0;
-        pub const f_cloneMenuItem: usize = 0x3E8;
-        pub const f_pasteMenuItem: usize = 0x3F0;
-        pub const f_canCut: usize = 0x3F8;
-        pub const f_canCopy: usize = 0x400;
-        pub const f_canPaste: usize = 0x408;
-        pub const f__onScreenDisplay_k__BackingField: usize = 0x410;
-        pub const f__dialogOverlay_k__BackingField: usize = 0x418;
-        pub const f__externalEditOverlay_k__BackingField: usize = 0x420;
-        pub const f_externalEditOperation: usize = 0x428;
-        pub const f_OnStateChange: usize = 0x430;
-        pub const f_beginChangeHandler: usize = 0x438;
+        pub const f_components: usize = 0x3C8;
+        pub const f_undoMenuItem: usize = 0x3D0;
+        pub const f_redoMenuItem: usize = 0x3D8;
+        pub const f_cutMenuItem: usize = 0x3E0;
+        pub const f_copyMenuItem: usize = 0x3E8;
+        pub const f_cloneMenuItem: usize = 0x3F0;
+        pub const f_pasteMenuItem: usize = 0x3F8;
+        pub const f_canCut: usize = 0x400;
+        pub const f_canCopy: usize = 0x408;
+        pub const f_canPaste: usize = 0x410;
+        pub const f__onScreenDisplay_k__BackingField: usize = 0x418;
+        pub const f__dialogOverlay_k__BackingField: usize = 0x420;
+        pub const f__externalEditOverlay_k__BackingField: usize = 0x428;
+        pub const f_externalEditOperation: usize = 0x430;
+        pub const f_OnStateChange: usize = 0x438;
+        pub const f_beginChangeHandler: usize = 0x440;
     }
-    pub mod t_osu_Game_Overlays_SkinEditor_SkinEditor___c__DisplayClass70_0 {
+    pub mod t_osu_Game_Overlays_SkinEditor_SkinEditor___c__DisplayClass71_0 {
         pub const f_container: usize = 0x8;
         pub const f___4__this: usize = 0x10;
     }
-    pub mod t_osu_Game_Overlays_SkinEditor_SkinEditor___c__DisplayClass77_0 {
+    pub mod t_osu_Game_Overlays_SkinEditor_SkinEditor___c__DisplayClass79_0 {
         pub const f_target: usize = 0x8;
     }
-    pub mod t_osu_Game_Overlays_SkinEditor_SkinEditor___c__DisplayClass93_0 {
+    pub mod t_osu_Game_Overlays_SkinEditor_SkinEditor___c__DisplayClass95_0 {
         pub const f_item: usize = 0x8;
     }
-    pub mod t_osu_Game_Overlays_SkinEditor_SkinEditor___c__DisplayClass96_0 {
+    pub mod t_osu_Game_Overlays_SkinEditor_SkinEditor___c__DisplayClass98_0 {
         pub const f_paths: usize = 0x8;
         pub const f___4__this: usize = 0x10;
     }
-    pub mod t_osu_Game_Overlays_SkinEditor_SkinEditor___c__DisplayClass96_1 {
+    pub mod t_osu_Game_Overlays_SkinEditor_SkinEditor___c__DisplayClass98_1 {
         pub const f_file: usize = 0x8;
         pub const f_CS___8__locals1: usize = 0x10;
     }
@@ -122550,7 +123323,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -122952,6 +123725,9 @@ pub mod osu_Game_dll {
     }
     pub mod t_osu_Game_Overlays_SkinEditor_SkinSelectionHandler___c__DisplayClass10_1 {
         pub const f_origin: usize = 0x8;
+    }
+    pub mod t_osu_Game_Overlays_SkinEditor_SkinSelectionHandler___c__DisplayClass11_0 {
+        pub const f_direction: usize = 0x8;
     }
     pub mod t_osu_Game_Overlays_SkinEditor_SkinSelectionHandler___c__DisplayClass17_0 {
         pub const f_applyFunction: usize = 0x8;
@@ -127883,111 +128659,6 @@ pub mod osu_Game_dll {
         pub const f_lastKnownScroll: usize = 0x3A8;
         pub const f_scroll: usize = 0x3B0;
     }
-    pub mod t_osu_Game_Overlays_Volume_GlobalScrollAdjustsVolume {
-        pub const f__TransformDelay_k__BackingField: usize = 0x10;
-        pub const f__RemoveCompletedTransforms_k__BackingField: usize = 0x20;
-        pub const f_lastUpdateTransformsTime: usize = 0x18;
-        pub const f_targetGroupingTrackers: usize = 0x8;
-        pub const f__renderer_k__BackingField: usize = 0x28;
-        pub const f__IsDisposed_k__BackingField: usize = 0x140;
-        pub const f_unbindComplete: usize = 0x141;
-        pub const f_loadState: usize = 0x100;
-        pub const f__LoadThread_k__BackingField: usize = 0x30;
-        pub const f_LoadLock: usize = 0x38;
-        pub const f__ChildID_k__BackingField: usize = 0xE0;
-        pub const f__IsAlive_k__BackingField: usize = 0x142;
-        pub const f_depth: usize = 0x104;
-        pub const f_OnUpdate: usize = 0x40;
-        pub const f_OnLoadComplete: usize = 0x48;
-        pub const f_Invalidated: usize = 0x50;
-        pub const f_OnDispose: usize = 0x58;
-        pub const f_OnUnbindAllBindables: usize = 0x60;
-        pub const f_scheduler: usize = 0x68;
-        pub const f_x: usize = 0x108;
-        pub const f_y: usize = 0x10C;
-        pub const f_relativePositionAxes: usize = 0x110;
-        pub const f_width: usize = 0x114;
-        pub const f_height: usize = 0x118;
-        pub const f_relativeSizeAxes: usize = 0x11C;
-        pub const f_drawSizeBacking: usize = 0x70;
-        pub const f_bypassAutoSizeAxes: usize = 0x120;
-        pub const f_bypassAutoSizeAdditionalAxes: usize = 0x124;
-        pub const f_fillAspectRatio: usize = 0x128;
-        pub const f_fillMode: usize = 0x12C;
-        pub const f_rotation: usize = 0x130;
-        pub const f_origin: usize = 0x134;
-        pub const f_anchor: usize = 0x138;
-        pub const f_alpha: usize = 0x13C;
-        pub const f_alwaysPresent: usize = 0x143;
-        pub const f_customClock: usize = 0x78;
-        pub const f_clock: usize = 0x80;
-        pub const f_ProcessCustomClock: usize = 0x144;
-        pub const f_lifetimeStart: usize = 0xE8;
-        pub const f_lifetimeEnd: usize = 0xF0;
-        pub const f_LifetimeChanged: usize = 0x88;
-        pub const f_parent: usize = 0x90;
-        pub const f_proxy: usize = 0x98;
-        pub const f__IsMaskedAway_k__BackingField: usize = 0x145;
-        pub const f_maskingBacking: usize = 0xA0;
-        pub const f_screenSpaceDrawQuadBacking: usize = 0xA8;
-        pub const f_drawInfoBacking: usize = 0xB0;
-        pub const f_drawColourInfoBacking: usize = 0xB8;
-        pub const f_requiredParentSizeToFitBacking: usize = 0xC0;
-        pub const f_layoutList: usize = 0xC8;
-        pub const f__InvalidationID_k__BackingField: usize = 0xF8;
-        pub const f_drawNodes: usize = 0xD0;
-        pub const f__RequestsNonPositionalInput_k__BackingField: usize = 0x146;
-        pub const f__RequestsPositionalInput_k__BackingField: usize = 0x147;
-        pub const f_RequestsNonPositionalInputSubTree: usize = 0x148;
-        pub const f_RequestsPositionalInputSubTree: usize = 0x149;
-        pub const f__HasFocus_k__BackingField: usize = 0x14A;
-        pub const f__IsHovered_k__BackingField: usize = 0x14B;
-        pub const f__IsDragged_k__BackingField: usize = 0x14C;
-        pub const f_Name: usize = 0xD8;
-        pub const f_lastMaskingBounds: usize = 0x150;
-        pub const f_margin: usize = 0x164;
-        pub const f_scale: usize = 0x174;
-        pub const f_shear: usize = 0x17C;
-        pub const f_customOrigin: usize = 0x184;
-        pub const f_customRelativeAnchorPosition: usize = 0x18C;
-        pub const f_colour: usize = 0x194;
-        pub const f_blending: usize = 0x1D8;
-        pub const f_invalidationList: usize = 0x1F0;
-        pub const f__Dependencies_k__BackingField: usize = 0x200;
-        pub const f_disposalCancellationSource: usize = 0x208;
-        pub const f_loadingComponents: usize = 0x210;
-        pub const f_ChildBecameAlive: usize = 0x218;
-        pub const f_ChildDied: usize = 0x220;
-        pub const f_ChildDepthChanged: usize = 0x228;
-        pub const f_internalChildren: usize = 0x230;
-        pub const f_aliveInternalChildren: usize = 0x238;
-        pub const f_currentChildID: usize = 0x268;
-        pub const f_schedulerAfterChildren: usize = 0x240;
-        pub const f_childMaskingBoundsBacking: usize = 0x248;
-        pub const f_hasCustomDrawNode: usize = 0x28C;
-        pub const f__Shader_k__BackingField: usize = 0x250;
-        pub const f_forceLocalVertexBatch: usize = 0x28D;
-        pub const f_masking: usize = 0x28E;
-        pub const f_maskingSmoothness: usize = 0x270;
-        pub const f_cornerRadius: usize = 0x274;
-        pub const f_cornerExponent: usize = 0x278;
-        pub const f_borderThickness: usize = 0x27C;
-        pub const f_autoSizeAxes: usize = 0x280;
-        pub const f__AutoSizeDuration_k__BackingField: usize = 0x284;
-        pub const f__AutoSizeEasing_k__BackingField: usize = 0x288;
-        pub const f_OnAutoSize: usize = 0x258;
-        pub const f_childrenSizeDependencies: usize = 0x260;
-        pub const f_isComputingChildrenSizeDependencies: usize = 0x28F;
-        pub const f_borderColour: usize = 0x290;
-        pub const f_edgeEffect: usize = 0x2D4;
-        pub const f_padding: usize = 0x2FC;
-        pub const f_relativeChildSize: usize = 0x30C;
-        pub const f_relativeChildOffset: usize = 0x314;
-        pub const f_enumeratorVersion: usize = 0x330;
-        pub const f_internalChildrenAsT: usize = 0x320;
-        pub const f_aliveInternalChildrenAsT: usize = 0x328;
-        pub const f__volumeOverlay_k__BackingField: usize = 0x338;
-    }
     pub mod t_osu_Game_Overlays_Volume_MasterVolumeMeter {
         pub const f__TransformDelay_k__BackingField: usize = 0x10;
         pub const f__RemoveCompletedTransforms_k__BackingField: usize = 0x20;
@@ -128240,6 +128911,112 @@ pub mod osu_Game_dll {
     pub mod t_osu_Game_Overlays_Volume_MuteButton___c__DisplayClass8_0 {
         pub const f_icon: usize = 0x8;
     }
+    pub mod t_osu_Game_Overlays_Volume_ScrollAdjustsVolume {
+        pub const f__TransformDelay_k__BackingField: usize = 0x10;
+        pub const f__RemoveCompletedTransforms_k__BackingField: usize = 0x20;
+        pub const f_lastUpdateTransformsTime: usize = 0x18;
+        pub const f_targetGroupingTrackers: usize = 0x8;
+        pub const f__renderer_k__BackingField: usize = 0x28;
+        pub const f__IsDisposed_k__BackingField: usize = 0x140;
+        pub const f_unbindComplete: usize = 0x141;
+        pub const f_loadState: usize = 0x100;
+        pub const f__LoadThread_k__BackingField: usize = 0x30;
+        pub const f_LoadLock: usize = 0x38;
+        pub const f__ChildID_k__BackingField: usize = 0xE0;
+        pub const f__IsAlive_k__BackingField: usize = 0x142;
+        pub const f_depth: usize = 0x104;
+        pub const f_OnUpdate: usize = 0x40;
+        pub const f_OnLoadComplete: usize = 0x48;
+        pub const f_Invalidated: usize = 0x50;
+        pub const f_OnDispose: usize = 0x58;
+        pub const f_OnUnbindAllBindables: usize = 0x60;
+        pub const f_scheduler: usize = 0x68;
+        pub const f_x: usize = 0x108;
+        pub const f_y: usize = 0x10C;
+        pub const f_relativePositionAxes: usize = 0x110;
+        pub const f_width: usize = 0x114;
+        pub const f_height: usize = 0x118;
+        pub const f_relativeSizeAxes: usize = 0x11C;
+        pub const f_drawSizeBacking: usize = 0x70;
+        pub const f_bypassAutoSizeAxes: usize = 0x120;
+        pub const f_bypassAutoSizeAdditionalAxes: usize = 0x124;
+        pub const f_fillAspectRatio: usize = 0x128;
+        pub const f_fillMode: usize = 0x12C;
+        pub const f_rotation: usize = 0x130;
+        pub const f_origin: usize = 0x134;
+        pub const f_anchor: usize = 0x138;
+        pub const f_alpha: usize = 0x13C;
+        pub const f_alwaysPresent: usize = 0x143;
+        pub const f_customClock: usize = 0x78;
+        pub const f_clock: usize = 0x80;
+        pub const f_ProcessCustomClock: usize = 0x144;
+        pub const f_lifetimeStart: usize = 0xE8;
+        pub const f_lifetimeEnd: usize = 0xF0;
+        pub const f_LifetimeChanged: usize = 0x88;
+        pub const f_parent: usize = 0x90;
+        pub const f_proxy: usize = 0x98;
+        pub const f__IsMaskedAway_k__BackingField: usize = 0x145;
+        pub const f_maskingBacking: usize = 0xA0;
+        pub const f_screenSpaceDrawQuadBacking: usize = 0xA8;
+        pub const f_drawInfoBacking: usize = 0xB0;
+        pub const f_drawColourInfoBacking: usize = 0xB8;
+        pub const f_requiredParentSizeToFitBacking: usize = 0xC0;
+        pub const f_layoutList: usize = 0xC8;
+        pub const f__InvalidationID_k__BackingField: usize = 0xF8;
+        pub const f_drawNodes: usize = 0xD0;
+        pub const f__RequestsNonPositionalInput_k__BackingField: usize = 0x146;
+        pub const f__RequestsPositionalInput_k__BackingField: usize = 0x147;
+        pub const f_RequestsNonPositionalInputSubTree: usize = 0x148;
+        pub const f_RequestsPositionalInputSubTree: usize = 0x149;
+        pub const f__HasFocus_k__BackingField: usize = 0x14A;
+        pub const f__IsHovered_k__BackingField: usize = 0x14B;
+        pub const f__IsDragged_k__BackingField: usize = 0x14C;
+        pub const f_Name: usize = 0xD8;
+        pub const f_lastMaskingBounds: usize = 0x150;
+        pub const f_margin: usize = 0x164;
+        pub const f_scale: usize = 0x174;
+        pub const f_shear: usize = 0x17C;
+        pub const f_customOrigin: usize = 0x184;
+        pub const f_customRelativeAnchorPosition: usize = 0x18C;
+        pub const f_colour: usize = 0x194;
+        pub const f_blending: usize = 0x1D8;
+        pub const f_invalidationList: usize = 0x1F0;
+        pub const f__Dependencies_k__BackingField: usize = 0x200;
+        pub const f_disposalCancellationSource: usize = 0x208;
+        pub const f_loadingComponents: usize = 0x210;
+        pub const f_ChildBecameAlive: usize = 0x218;
+        pub const f_ChildDied: usize = 0x220;
+        pub const f_ChildDepthChanged: usize = 0x228;
+        pub const f_internalChildren: usize = 0x230;
+        pub const f_aliveInternalChildren: usize = 0x238;
+        pub const f_currentChildID: usize = 0x268;
+        pub const f_schedulerAfterChildren: usize = 0x240;
+        pub const f_childMaskingBoundsBacking: usize = 0x248;
+        pub const f_hasCustomDrawNode: usize = 0x28C;
+        pub const f__Shader_k__BackingField: usize = 0x250;
+        pub const f_forceLocalVertexBatch: usize = 0x28D;
+        pub const f_masking: usize = 0x28E;
+        pub const f_maskingSmoothness: usize = 0x270;
+        pub const f_cornerRadius: usize = 0x274;
+        pub const f_cornerExponent: usize = 0x278;
+        pub const f_borderThickness: usize = 0x27C;
+        pub const f_autoSizeAxes: usize = 0x280;
+        pub const f__AutoSizeDuration_k__BackingField: usize = 0x284;
+        pub const f__AutoSizeEasing_k__BackingField: usize = 0x288;
+        pub const f_OnAutoSize: usize = 0x258;
+        pub const f_childrenSizeDependencies: usize = 0x260;
+        pub const f_isComputingChildrenSizeDependencies: usize = 0x28F;
+        pub const f_borderColour: usize = 0x290;
+        pub const f_edgeEffect: usize = 0x2D4;
+        pub const f_padding: usize = 0x2FC;
+        pub const f_relativeChildSize: usize = 0x30C;
+        pub const f_relativeChildOffset: usize = 0x314;
+        pub const f_enumeratorVersion: usize = 0x330;
+        pub const f_internalChildrenAsT: usize = 0x320;
+        pub const f_aliveInternalChildrenAsT: usize = 0x328;
+        pub const f_requireAltPressed: usize = 0x340;
+        pub const f__volumeOverlay_k__BackingField: usize = 0x338;
+    }
     pub mod t_osu_Game_Overlays_Volume_VolumeMeter {
         pub const f__TransformDelay_k__BackingField: usize = 0x10;
         pub const f__RemoveCompletedTransforms_k__BackingField: usize = 0x20;
@@ -128473,8 +129250,10 @@ pub mod osu_Game_dll {
         pub const f_volumeMeterMaster: usize = 0x350;
         pub const f_volumeMeterEffect: usize = 0x358;
         pub const f_volumeMeterMusic: usize = 0x360;
-        pub const f_volumeMeters: usize = 0x368;
-        pub const f_popOutDelegate: usize = 0x370;
+        pub const f_volumeMeterHitsound: usize = 0x368;
+        pub const f_volumeGameplay: usize = 0x370;
+        pub const f_volumeMeters: usize = 0x378;
+        pub const f_popOutDelegate: usize = 0x380;
     }
     pub mod t_osu_Game_Overlays_WaveOverlayContainer {
         pub const f__TransformDelay_k__BackingField: usize = 0x10;
@@ -131413,6 +132192,10 @@ pub mod osu_Game_dll {
         pub const f_type: usize = 0x8;
         pub const f___9__1: usize = 0x10;
     }
+    pub mod t_osu_Game_Performance_HighPerformanceSessionManager {
+        pub const f_activeSessions: usize = 0x8;
+        pub const f_originalGCMode: usize = 0xC;
+    }
     pub mod t_osu_Game_Replays_Legacy_LegacyReplayFrame {
         pub const f_Time: usize = 0x10;
         pub const f_Header: usize = 0x8;
@@ -133451,95 +134234,95 @@ pub mod osu_Game_dll {
         pub const f__AutoSelectionBankEnabled_k__BackingField: usize = 0x400;
     }
     pub mod t_osu_Game_Rulesets_Edit_HitObjectComposer_2___c__DisplayClass101_0 {
+        pub const f_sampleName: usize = 0x8;
+        pub const f___9__4: usize = 0x10;
+    }
+    pub mod t_osu_Game_Rulesets_Edit_HitObjectComposer_2___c__DisplayClass101_1 {
+        pub const f_bankName: usize = 0x8;
+    }
+    pub mod t_osu_Game_Rulesets_Edit_HitObjectComposer_2___c__DisplayClass101_2 {
+        pub const f_bankName: usize = 0x8;
+    }
+    pub mod t_osu_Game_Rulesets_Edit_HitObjectComposer_2___c__DisplayClass103_0 {
         pub const f_kvp: usize = 0x8;
     }
-    pub mod t_osu_Game_Rulesets_Edit_HitObjectComposer_2___c__DisplayClass102_0 {
+    pub mod t_osu_Game_Rulesets_Edit_HitObjectComposer_2___c__DisplayClass104_0 {
         pub const f_bankName: usize = 0x8;
         pub const f___4__this: usize = 0x10;
     }
-    pub mod t_osu_Game_Rulesets_Edit_HitObjectComposer_2___c__DisplayClass107_0 {
+    pub mod t_osu_Game_Rulesets_Edit_HitObjectComposer_2___c__DisplayClass109_0 {
         pub const f_bankName: usize = 0x8;
         pub const f___9__5: usize = 0x10;
         pub const f___9__6: usize = 0x18;
         pub const f___9__7: usize = 0x20;
     }
-    pub mod t_osu_Game_Rulesets_Edit_HitObjectComposer_2___c__DisplayClass108_0 {
+    pub mod t_osu_Game_Rulesets_Edit_HitObjectComposer_2___c__DisplayClass110_0 {
         pub const f_bankName: usize = 0x8;
         pub const f___4__this: usize = 0x10;
     }
-    pub mod t_osu_Game_Rulesets_Edit_HitObjectComposer_2___c__DisplayClass108_1 {
+    pub mod t_osu_Game_Rulesets_Edit_HitObjectComposer_2___c__DisplayClass110_1 {
         pub const f_normalBank: usize = 0x8;
         pub const f_CS___8__locals1: usize = 0x10;
         pub const f___9__11: usize = 0x18;
     }
-    pub mod t_osu_Game_Rulesets_Edit_HitObjectComposer_2___c__DisplayClass109_0 {
+    pub mod t_osu_Game_Rulesets_Edit_HitObjectComposer_2___c__DisplayClass111_0 {
         pub const f_sampleName: usize = 0x8;
         pub const f___9__1: usize = 0x10;
     }
-    pub mod t_osu_Game_Rulesets_Edit_HitObjectComposer_2___c__DisplayClass110_0 {
+    pub mod t_osu_Game_Rulesets_Edit_HitObjectComposer_2___c__DisplayClass112_0 {
         pub const f___4__this: usize = 0x8;
         pub const f_sampleName: usize = 0x10;
         pub const f___9__4: usize = 0x18;
         pub const f___9__5: usize = 0x20;
     }
-    pub mod t_osu_Game_Rulesets_Edit_HitObjectComposer_2___c__DisplayClass111_0 {
+    pub mod t_osu_Game_Rulesets_Edit_HitObjectComposer_2___c__DisplayClass113_0 {
         pub const f___4__this: usize = 0x8;
         pub const f_sampleName: usize = 0x10;
         pub const f___9__2: usize = 0x18;
         pub const f___9__3: usize = 0x20;
     }
-    pub mod t_osu_Game_Rulesets_Edit_HitObjectComposer_2___c__DisplayClass112_0 {
+    pub mod t_osu_Game_Rulesets_Edit_HitObjectComposer_2___c__DisplayClass114_0 {
         pub const f_state: usize = 0x8;
     }
-    pub mod t_osu_Game_Rulesets_Edit_HitObjectComposer_2___c__DisplayClass97_0 {
+    pub mod t_osu_Game_Rulesets_Edit_HitObjectComposer_2___c__DisplayClass99_0 {
         pub const f_bankName: usize = 0x8;
         pub const f___4__this: usize = 0x10;
         pub const f___9__5: usize = 0x18;
         pub const f___9__3: usize = 0x20;
     }
-    pub mod t_osu_Game_Rulesets_Edit_HitObjectComposer_2___c__DisplayClass97_1 {
+    pub mod t_osu_Game_Rulesets_Edit_HitObjectComposer_2___c__DisplayClass99_1 {
         pub const f_bindable: usize = 0x8;
         pub const f_CS___8__locals1: usize = 0x10;
     }
-    pub mod t_osu_Game_Rulesets_Edit_HitObjectComposer_2___c__DisplayClass97_2 {
+    pub mod t_osu_Game_Rulesets_Edit_HitObjectComposer_2___c__DisplayClass99_2 {
         pub const f_bankName: usize = 0x8;
         pub const f___4__this: usize = 0x10;
         pub const f___9__16: usize = 0x18;
         pub const f___9__10: usize = 0x20;
     }
-    pub mod t_osu_Game_Rulesets_Edit_HitObjectComposer_2___c__DisplayClass97_3 {
+    pub mod t_osu_Game_Rulesets_Edit_HitObjectComposer_2___c__DisplayClass99_3 {
         pub const f_bindable: usize = 0x8;
         pub const f_CS___8__locals2: usize = 0x10;
     }
-    pub mod t_osu_Game_Rulesets_Edit_HitObjectComposer_2___c__DisplayClass97_4 {
+    pub mod t_osu_Game_Rulesets_Edit_HitObjectComposer_2___c__DisplayClass99_4 {
         pub const f_sampleName: usize = 0x8;
         pub const f___4__this: usize = 0x10;
     }
-    pub mod t_osu_Game_Rulesets_Edit_HitObjectComposer_2___c__DisplayClass99_0 {
-        pub const f_sampleName: usize = 0x8;
-        pub const f___9__4: usize = 0x10;
-    }
-    pub mod t_osu_Game_Rulesets_Edit_HitObjectComposer_2___c__DisplayClass99_1 {
-        pub const f_bankName: usize = 0x8;
-    }
-    pub mod t_osu_Game_Rulesets_Edit_HitObjectComposer_2___c__DisplayClass99_2 {
-        pub const f_bankName: usize = 0x8;
-    }
-    pub mod t_osu_Game_Rulesets_Edit_HitObjectComposer_2__CreateTernaryButtons_d__101 {
+    pub mod t_osu_Game_Rulesets_Edit_HitObjectComposer_2__CreateTernaryButtons_d__103 {
         pub const f___1__state: usize = 0x20;
         pub const f___2__current: usize = 0x8;
         pub const f___l__initialThreadId: usize = 0x24;
         pub const f___4__this: usize = 0x10;
         pub const f___7__wrap1: usize = 0x18;
     }
-    pub mod t_osu_Game_Rulesets_Edit_HitObjectComposer_2__createSampleBankTernaryButtons_d__102 {
+    pub mod t_osu_Game_Rulesets_Edit_HitObjectComposer_2__createSampleBankTernaryButtons_d__104 {
         pub const f___1__state: usize = 0x20;
         pub const f___2__current: usize = 0x8;
         pub const f___l__initialThreadId: usize = 0x24;
         pub const f___4__this: usize = 0x10;
         pub const f___7__wrap1: usize = 0x18;
     }
-    pub mod t_osu_Game_Rulesets_Edit_HitObjectComposer_2__enumerateAllSamples_d__100 {
+    pub mod t_osu_Game_Rulesets_Edit_HitObjectComposer_2__enumerateAllSamples_d__102 {
         pub const f___1__state: usize = 0x28;
         pub const f___2__current: usize = 0x8;
         pub const f___l__initialThreadId: usize = 0x2C;
@@ -137312,8 +138095,9 @@ pub mod osu_Game_dll {
         pub const f_Failed: usize = 0x230;
         pub const f_FailConditions: usize = 0x238;
         pub const f_Health: usize = 0x240;
-        pub const f__HasFailed_k__BackingField: usize = 0x248;
-        pub const f_requiredHealth: usize = 0x250;
+        pub const f__HasFailed_k__BackingField: usize = 0x250;
+        pub const f__healthGraph_k__BackingField: usize = 0x248;
+        pub const f_requiredHealth: usize = 0x258;
     }
     pub mod t_osu_Game_Rulesets_Scoring_DefaultHitWindows {
         pub const f_perfect: usize = 0x8;
@@ -137403,15 +138187,16 @@ pub mod osu_Game_dll {
         pub const f_Failed: usize = 0x230;
         pub const f_FailConditions: usize = 0x238;
         pub const f_Health: usize = 0x240;
-        pub const f__HasFailed_k__BackingField: usize = 0x248;
-        pub const f__DrainRate_k__BackingField: usize = 0x268;
-        pub const f__Beatmap_k__BackingField: usize = 0x250;
-        pub const f_DrainStartTime: usize = 0x270;
-        pub const f_DrainLenience: usize = 0x278;
-        pub const f_healthIncreases: usize = 0x258;
-        pub const f_gameplayEndTime: usize = 0x280;
-        pub const f_targetMinimumHealth: usize = 0x288;
-        pub const f_noDrainPeriodTracker: usize = 0x260;
+        pub const f__HasFailed_k__BackingField: usize = 0x250;
+        pub const f__healthGraph_k__BackingField: usize = 0x248;
+        pub const f__DrainRate_k__BackingField: usize = 0x270;
+        pub const f__Beatmap_k__BackingField: usize = 0x258;
+        pub const f_DrainStartTime: usize = 0x278;
+        pub const f_DrainLenience: usize = 0x280;
+        pub const f_healthIncreases: usize = 0x260;
+        pub const f_gameplayEndTime: usize = 0x288;
+        pub const f_targetMinimumHealth: usize = 0x290;
+        pub const f_noDrainPeriodTracker: usize = 0x268;
     }
     pub mod t_osu_Game_Rulesets_Scoring_DrainingHealthProcessor___c__DisplayClass20_0 {
         pub const f_beatmap: usize = 0x8;
@@ -137499,7 +138284,8 @@ pub mod osu_Game_dll {
         pub const f_Failed: usize = 0x230;
         pub const f_FailConditions: usize = 0x238;
         pub const f_Health: usize = 0x240;
-        pub const f__HasFailed_k__BackingField: usize = 0x248;
+        pub const f__HasFailed_k__BackingField: usize = 0x250;
+        pub const f__healthGraph_k__BackingField: usize = 0x248;
     }
     pub mod t_osu_Game_Rulesets_Scoring_HitEventExtensions_UnstableRateCalculationResult {
         pub const f_LastProcessedIndex: usize = 0x18;
@@ -137692,21 +138478,22 @@ pub mod osu_Game_dll {
         pub const f_Failed: usize = 0x230;
         pub const f_FailConditions: usize = 0x238;
         pub const f_Health: usize = 0x240;
-        pub const f__HasFailed_k__BackingField: usize = 0x248;
-        pub const f__DrainRate_k__BackingField: usize = 0x268;
-        pub const f__Beatmap_k__BackingField: usize = 0x250;
-        pub const f_DrainStartTime: usize = 0x270;
-        pub const f_DrainLenience: usize = 0x278;
-        pub const f_healthIncreases: usize = 0x258;
-        pub const f_gameplayEndTime: usize = 0x280;
-        pub const f_targetMinimumHealth: usize = 0x288;
-        pub const f_noDrainPeriodTracker: usize = 0x260;
-        pub const f_OnIterationFail: usize = 0x290;
-        pub const f_OnIterationSuccess: usize = 0x298;
-        pub const f__HpMultiplierNormal_k__BackingField: usize = 0x2A0;
-        pub const f_lowestHpEver: usize = 0x2A8;
-        pub const f_lowestHpEnd: usize = 0x2B0;
-        pub const f_hpRecoveryAvailable: usize = 0x2B8;
+        pub const f__HasFailed_k__BackingField: usize = 0x250;
+        pub const f__healthGraph_k__BackingField: usize = 0x248;
+        pub const f__DrainRate_k__BackingField: usize = 0x270;
+        pub const f__Beatmap_k__BackingField: usize = 0x258;
+        pub const f_DrainStartTime: usize = 0x278;
+        pub const f_DrainLenience: usize = 0x280;
+        pub const f_healthIncreases: usize = 0x260;
+        pub const f_gameplayEndTime: usize = 0x288;
+        pub const f_targetMinimumHealth: usize = 0x290;
+        pub const f_noDrainPeriodTracker: usize = 0x268;
+        pub const f_OnIterationFail: usize = 0x298;
+        pub const f_OnIterationSuccess: usize = 0x2A0;
+        pub const f__HpMultiplierNormal_k__BackingField: usize = 0x2A8;
+        pub const f_lowestHpEver: usize = 0x2B0;
+        pub const f_lowestHpEnd: usize = 0x2B8;
+        pub const f_hpRecoveryAvailable: usize = 0x2C0;
     }
     pub mod t_osu_Game_Rulesets_Scoring_ScoreMultiplierCalculator {
         pub const f__Context_k__BackingField: usize = 0x8;
@@ -138229,7 +139016,7 @@ pub mod osu_Game_dll {
         pub const f__Config_k__BackingField: usize = 0x368;
         pub const f_playfield: usize = 0x370;
         pub const f__Overlays_k__BackingField: usize = 0x378;
-        pub const f_audioContainer: usize = 0x380;
+        pub const f_gameplayMixer: usize = 0x380;
         pub const f__FrameStableComponents_k__BackingField: usize = 0x388;
         pub const f_Beatmap: usize = 0x390;
         pub const f__Mods_k__BackingField: usize = 0x398;
@@ -138238,13 +139025,14 @@ pub mod osu_Game_dll {
         pub const f_configTracker: usize = 0x3B0;
         pub const f_frameStabilityContainer: usize = 0x3B8;
         pub const f_dependencies: usize = 0x3C0;
-        pub const f_frameStablePlayback: usize = 0x3D0;
-        pub const f__config_k__BackingField: usize = 0x3C8;
-    }
-    pub mod t_osu_Game_Rulesets_UI_DrawableRuleset_1___c__DisplayClass64_0 {
-        pub const f_hitObject: usize = 0x8;
+        pub const f_frameStablePlayback: usize = 0x3D8;
+        pub const f_hitsoundVolume: usize = 0x3C8;
+        pub const f__config_k__BackingField: usize = 0x3D0;
     }
     pub mod t_osu_Game_Rulesets_UI_DrawableRuleset_1___c__DisplayClass65_0 {
+        pub const f_hitObject: usize = 0x8;
+    }
+    pub mod t_osu_Game_Rulesets_UI_DrawableRuleset_1___c__DisplayClass66_0 {
         pub const f_recordingInputManager: usize = 0x8;
     }
     pub mod t_osu_Game_Rulesets_UI_FrameStabilityContainer {
@@ -140632,7 +141420,7 @@ pub mod osu_Game_dll {
         pub const f__Config_k__BackingField: usize = 0x368;
         pub const f_playfield: usize = 0x370;
         pub const f__Overlays_k__BackingField: usize = 0x378;
-        pub const f_audioContainer: usize = 0x380;
+        pub const f_gameplayMixer: usize = 0x380;
         pub const f__FrameStableComponents_k__BackingField: usize = 0x388;
         pub const f_Beatmap: usize = 0x390;
         pub const f__Mods_k__BackingField: usize = 0x398;
@@ -140641,15 +141429,16 @@ pub mod osu_Game_dll {
         pub const f_configTracker: usize = 0x3B0;
         pub const f_frameStabilityContainer: usize = 0x3B8;
         pub const f_dependencies: usize = 0x3C0;
-        pub const f_frameStablePlayback: usize = 0x3D0;
-        pub const f__config_k__BackingField: usize = 0x3C8;
-        pub const f_Direction: usize = 0x3D8;
-        pub const f_TimeRange: usize = 0x3E0;
-        pub const f_ControlPoints: usize = 0x3E8;
-        pub const f_scrollingInfo: usize = 0x3F0;
-        pub const f__player_k__BackingField: usize = 0x3F8;
-        pub const f_visualisationMethod: usize = 0x408;
-        pub const f_scheduledScrollSpeedAdjustment: usize = 0x400;
+        pub const f_frameStablePlayback: usize = 0x3D8;
+        pub const f_hitsoundVolume: usize = 0x3C8;
+        pub const f__config_k__BackingField: usize = 0x3D0;
+        pub const f_Direction: usize = 0x3E0;
+        pub const f_TimeRange: usize = 0x3E8;
+        pub const f_ControlPoints: usize = 0x3F0;
+        pub const f_scrollingInfo: usize = 0x3F8;
+        pub const f__player_k__BackingField: usize = 0x400;
+        pub const f_visualisationMethod: usize = 0x410;
+        pub const f_scheduledScrollSpeedAdjustment: usize = 0x408;
     }
     pub mod t_osu_Game_Rulesets_UI_Scrolling_DrawableScrollingRuleset_1___c__DisplayClass21_0 {
         pub const f_lastTimingPoint: usize = 0x8;
@@ -140993,44 +141782,46 @@ pub mod osu_Game_dll {
         pub const f__Ruleset_k__BackingField: usize = 0x30;
         pub const f__Files_k__BackingField: usize = 0x38;
         pub const f__Hash_k__BackingField: usize = 0x40;
-        pub const f__DeletePending_k__BackingField: usize = 0xD8;
-        pub const f__TotalScore_k__BackingField: usize = 0xA0;
-        pub const f__TotalScoreWithoutMods_k__BackingField: usize = 0xA8;
-        pub const f__TotalScoreVersion_k__BackingField: usize = 0xC8;
-        pub const f__BackgroundReprocessingFailed_k__BackingField: usize = 0xD9;
-        pub const f__MaxCombo_k__BackingField: usize = 0xCC;
-        pub const f__Accuracy_k__BackingField: usize = 0xB0;
-        pub const f__HasOnlineReplay_k__BackingField: usize = 0xDA;
-        pub const f__Ranked_k__BackingField: usize = 0xDB;
-        pub const f__OnlineID_k__BackingField: usize = 0xB8;
-        pub const f__LegacyOnlineID_k__BackingField: usize = 0xC0;
+        pub const f__DeletePending_k__BackingField: usize = 0xE0;
+        pub const f__TotalScore_k__BackingField: usize = 0xA8;
+        pub const f__TotalScoreWithoutMods_k__BackingField: usize = 0xB0;
+        pub const f__TotalScoreVersion_k__BackingField: usize = 0xD0;
+        pub const f__BackgroundReprocessingFailed_k__BackingField: usize = 0xE1;
+        pub const f__MaxCombo_k__BackingField: usize = 0xD4;
+        pub const f__Accuracy_k__BackingField: usize = 0xB8;
+        pub const f__HasOnlineReplay_k__BackingField: usize = 0xE2;
+        pub const f__Ranked_k__BackingField: usize = 0xE3;
+        pub const f__OnlineID_k__BackingField: usize = 0xC0;
+        pub const f__LegacyOnlineID_k__BackingField: usize = 0xC8;
         pub const f__RealmUser_k__BackingField: usize = 0x48;
         pub const f__ModsJson_k__BackingField: usize = 0x50;
         pub const f__StatisticsJson_k__BackingField: usize = 0x58;
         pub const f__MaximumStatisticsJson_k__BackingField: usize = 0x60;
         pub const f__Pauses_k__BackingField: usize = 0x68;
         pub const f_user: usize = 0x70;
-        pub const f__RankInt_k__BackingField: usize = 0xD0;
+        pub const f__RankInt_k__BackingField: usize = 0xD8;
         pub const f__HitEvents_k__BackingField: usize = 0x78;
-        pub const f__Passed_k__BackingField: usize = 0xDC;
-        pub const f__Combo_k__BackingField: usize = 0xD4;
-        pub const f__IsLegacyScore_k__BackingField: usize = 0xDD;
-        pub const f_statistics: usize = 0x80;
-        pub const f_maximumStatistics: usize = 0x88;
-        pub const f_mods: usize = 0x90;
-        pub const f_apiMods: usize = 0x98;
-        pub const f__ID_k__BackingField: usize = 0xE0;
-        pub const f__LegacyTotalScore_k__BackingField: usize = 0xF0;
-        pub const f__Date_k__BackingField: usize = 0x100;
-        pub const f__PP_k__BackingField: usize = 0x110;
-        pub const f__Position_k__BackingField: usize = 0x120;
+        pub const f__HealthGraph_k__BackingField: usize = 0x80;
+        pub const f__Passed_k__BackingField: usize = 0xE4;
+        pub const f__Combo_k__BackingField: usize = 0xDC;
+        pub const f__IsLegacyScore_k__BackingField: usize = 0xE5;
+        pub const f_statistics: usize = 0x88;
+        pub const f_maximumStatistics: usize = 0x90;
+        pub const f_mods: usize = 0x98;
+        pub const f_apiMods: usize = 0xA0;
+        pub const f__ID_k__BackingField: usize = 0xE8;
+        pub const f__LegacyTotalScore_k__BackingField: usize = 0xF8;
+        pub const f__Date_k__BackingField: usize = 0x108;
+        pub const f__PP_k__BackingField: usize = 0x118;
+        pub const f__Position_k__BackingField: usize = 0x128;
     }
-    pub mod t_osu_Game_Scoring_ScoreInfo__GetStatisticsForDisplay_d__166 {
-        pub const f___1__state: usize = 0x20;
+    pub mod t_osu_Game_Scoring_ScoreInfoExtensions__GetStatisticsForDisplay_d__5 {
+        pub const f___1__state: usize = 0x28;
         pub const f___2__current: usize = 0x8;
-        pub const f___l__initialThreadId: usize = 0x24;
-        pub const f___4__this: usize = 0x10;
-        pub const f___7__wrap1: usize = 0x18;
+        pub const f___l__initialThreadId: usize = 0x2C;
+        pub const f_scoreInfo: usize = 0x10;
+        pub const f___3__scoreInfo: usize = 0x18;
+        pub const f___7__wrap1: usize = 0x20;
     }
     pub mod t_osu_Game_Scoring_ScoreManager {
         pub const f__PauseImports_k__BackingField: usize = 0x20;
@@ -141102,6 +141893,10 @@ pub mod osu_Game_dll {
     }
     pub mod t_osu_Game_Scoring_ScoreModelDownloader___c__DisplayClass2_0 {
         pub const f_model: usize = 0x8;
+    }
+    pub mod t_osu_Game_Scoring_ScoreWithPosition {
+        pub const f__Score_k__BackingField: usize = 0x8;
+        pub const f__Position_k__BackingField: usize = 0x10;
     }
     pub mod t_osu_Game_Screens_BackgroundScreen {
         pub const f__TransformDelay_k__BackingField: usize = 0x10;
@@ -153588,23 +154383,24 @@ pub mod osu_Game_dll {
         pub const f_maxZoom: usize = 0x3F8;
         pub const f_zoomTarget: usize = 0x3FC;
         pub const f_userContent: usize = 0x408;
-        pub const f_alwaysShowControlPoints: usize = 0x47C;
+        pub const f_alwaysShowControlPoints: usize = 0x484;
         pub const f__editorClock_k__BackingField_1: usize = 0x410;
         pub const f__editorBeatmap_k__BackingField: usize = 0x418;
         pub const f__beatmap_k__BackingField: usize = 0x420;
-        pub const f_lastScrollPosition: usize = 0x460;
-        pub const f_lastTrackTime: usize = 0x468;
-        pub const f_handlingDragInput: usize = 0x47D;
-        pub const f_trackWasPlaying: usize = 0x47E;
-        pub const f_defaultTimelineZoom: usize = 0x478;
+        pub const f_lastScrollPosition: usize = 0x468;
+        pub const f_lastTrackTime: usize = 0x470;
+        pub const f_handlingDragInput: usize = 0x485;
+        pub const f_trackWasPlaying: usize = 0x486;
+        pub const f_defaultTimelineZoom: usize = 0x480;
         pub const f_waveform: usize = 0x428;
         pub const f_ticks: usize = 0x430;
         pub const f_controlPoints: usize = 0x438;
-        pub const f_waveformOpacity: usize = 0x440;
-        pub const f_controlPointsVisible: usize = 0x448;
-        pub const f_ticksVisible: usize = 0x450;
-        pub const f_trackLengthForZoom: usize = 0x470;
-        pub const f__beatSnapProvider_k__BackingField: usize = 0x458;
+        pub const f_effectPoints: usize = 0x440;
+        pub const f_waveformOpacity: usize = 0x448;
+        pub const f_controlPointsVisible: usize = 0x450;
+        pub const f_ticksVisible: usize = 0x458;
+        pub const f_trackLengthForZoom: usize = 0x478;
+        pub const f__beatSnapProvider_k__BackingField: usize = 0x460;
     }
     pub mod t_osu_Game_Screens_Edit_Compose_Components_Timeline_TimelineArea {
         pub const f__TransformDelay_k__BackingField: usize = 0x10;
@@ -154616,6 +155412,226 @@ pub mod osu_Game_dll {
         pub const f__MaxTime_k__BackingField: usize = 0x348;
         pub const f__timeline_k__BackingField: usize = 0x338;
         pub const f_startTime: usize = 0x350;
+    }
+    pub mod t_osu_Game_Screens_Edit_Compose_Components_Timeline_TimelineEffectChangeDisplay {
+        pub const f__TransformDelay_k__BackingField: usize = 0x10;
+        pub const f__RemoveCompletedTransforms_k__BackingField: usize = 0x20;
+        pub const f_lastUpdateTransformsTime: usize = 0x18;
+        pub const f_targetGroupingTrackers: usize = 0x8;
+        pub const f__renderer_k__BackingField: usize = 0x28;
+        pub const f__IsDisposed_k__BackingField: usize = 0x140;
+        pub const f_unbindComplete: usize = 0x141;
+        pub const f_loadState: usize = 0x100;
+        pub const f__LoadThread_k__BackingField: usize = 0x30;
+        pub const f_LoadLock: usize = 0x38;
+        pub const f__ChildID_k__BackingField: usize = 0xE0;
+        pub const f__IsAlive_k__BackingField: usize = 0x142;
+        pub const f_depth: usize = 0x104;
+        pub const f_OnUpdate: usize = 0x40;
+        pub const f_OnLoadComplete: usize = 0x48;
+        pub const f_Invalidated: usize = 0x50;
+        pub const f_OnDispose: usize = 0x58;
+        pub const f_OnUnbindAllBindables: usize = 0x60;
+        pub const f_scheduler: usize = 0x68;
+        pub const f_x: usize = 0x108;
+        pub const f_y: usize = 0x10C;
+        pub const f_relativePositionAxes: usize = 0x110;
+        pub const f_width: usize = 0x114;
+        pub const f_height: usize = 0x118;
+        pub const f_relativeSizeAxes: usize = 0x11C;
+        pub const f_drawSizeBacking: usize = 0x70;
+        pub const f_bypassAutoSizeAxes: usize = 0x120;
+        pub const f_bypassAutoSizeAdditionalAxes: usize = 0x124;
+        pub const f_fillAspectRatio: usize = 0x128;
+        pub const f_fillMode: usize = 0x12C;
+        pub const f_rotation: usize = 0x130;
+        pub const f_origin: usize = 0x134;
+        pub const f_anchor: usize = 0x138;
+        pub const f_alpha: usize = 0x13C;
+        pub const f_alwaysPresent: usize = 0x143;
+        pub const f_customClock: usize = 0x78;
+        pub const f_clock: usize = 0x80;
+        pub const f_ProcessCustomClock: usize = 0x144;
+        pub const f_lifetimeStart: usize = 0xE8;
+        pub const f_lifetimeEnd: usize = 0xF0;
+        pub const f_LifetimeChanged: usize = 0x88;
+        pub const f_parent: usize = 0x90;
+        pub const f_proxy: usize = 0x98;
+        pub const f__IsMaskedAway_k__BackingField: usize = 0x145;
+        pub const f_maskingBacking: usize = 0xA0;
+        pub const f_screenSpaceDrawQuadBacking: usize = 0xA8;
+        pub const f_drawInfoBacking: usize = 0xB0;
+        pub const f_drawColourInfoBacking: usize = 0xB8;
+        pub const f_requiredParentSizeToFitBacking: usize = 0xC0;
+        pub const f_layoutList: usize = 0xC8;
+        pub const f__InvalidationID_k__BackingField: usize = 0xF8;
+        pub const f_drawNodes: usize = 0xD0;
+        pub const f__RequestsNonPositionalInput_k__BackingField: usize = 0x146;
+        pub const f__RequestsPositionalInput_k__BackingField: usize = 0x147;
+        pub const f_RequestsNonPositionalInputSubTree: usize = 0x148;
+        pub const f_RequestsPositionalInputSubTree: usize = 0x149;
+        pub const f__HasFocus_k__BackingField: usize = 0x14A;
+        pub const f__IsHovered_k__BackingField: usize = 0x14B;
+        pub const f__IsDragged_k__BackingField: usize = 0x14C;
+        pub const f_Name: usize = 0xD8;
+        pub const f_lastMaskingBounds: usize = 0x150;
+        pub const f_margin: usize = 0x164;
+        pub const f_scale: usize = 0x174;
+        pub const f_shear: usize = 0x17C;
+        pub const f_customOrigin: usize = 0x184;
+        pub const f_customRelativeAnchorPosition: usize = 0x18C;
+        pub const f_colour: usize = 0x194;
+        pub const f_blending: usize = 0x1D8;
+        pub const f_invalidationList: usize = 0x1F0;
+        pub const f__Dependencies_k__BackingField: usize = 0x200;
+        pub const f_disposalCancellationSource: usize = 0x208;
+        pub const f_loadingComponents: usize = 0x210;
+        pub const f_ChildBecameAlive: usize = 0x218;
+        pub const f_ChildDied: usize = 0x220;
+        pub const f_ChildDepthChanged: usize = 0x228;
+        pub const f_internalChildren: usize = 0x230;
+        pub const f_aliveInternalChildren: usize = 0x238;
+        pub const f_currentChildID: usize = 0x268;
+        pub const f_schedulerAfterChildren: usize = 0x240;
+        pub const f_childMaskingBoundsBacking: usize = 0x248;
+        pub const f_hasCustomDrawNode: usize = 0x28C;
+        pub const f__Shader_k__BackingField: usize = 0x250;
+        pub const f_forceLocalVertexBatch: usize = 0x28D;
+        pub const f_masking: usize = 0x28E;
+        pub const f_maskingSmoothness: usize = 0x270;
+        pub const f_cornerRadius: usize = 0x274;
+        pub const f_cornerExponent: usize = 0x278;
+        pub const f_borderThickness: usize = 0x27C;
+        pub const f_autoSizeAxes: usize = 0x280;
+        pub const f__AutoSizeDuration_k__BackingField: usize = 0x284;
+        pub const f__AutoSizeEasing_k__BackingField: usize = 0x288;
+        pub const f_OnAutoSize: usize = 0x258;
+        pub const f_childrenSizeDependencies: usize = 0x260;
+        pub const f_isComputingChildrenSizeDependencies: usize = 0x28F;
+        pub const f_borderColour: usize = 0x290;
+        pub const f_edgeEffect: usize = 0x2D4;
+        pub const f_padding: usize = 0x2FC;
+        pub const f_relativeChildSize: usize = 0x30C;
+        pub const f_relativeChildOffset: usize = 0x314;
+        pub const f_enumeratorVersion: usize = 0x330;
+        pub const f_internalChildrenAsT: usize = 0x320;
+        pub const f_aliveInternalChildrenAsT: usize = 0x328;
+        pub const f_beatmap: usize = 0x338;
+        pub const f__EditorBeatmap_k__BackingField: usize = 0x340;
+        pub const f__editorClock_k__BackingField: usize = 0x348;
+        pub const f_content: usize = 0x350;
+        pub const f__timeline_k__BackingField: usize = 0x358;
+        pub const f_groupCache: usize = 0x360;
+        pub const f_controlPointInfo: usize = 0x368;
+        pub const f_showScrollSpeed: usize = 0x370;
+        pub const f_visibleRange: usize = 0x378;
+    }
+    pub mod t_osu_Game_Screens_Edit_Compose_Components_Timeline_TimelineEffectChangeDisplay_EffectPointPiece {
+        pub const f__TransformDelay_k__BackingField: usize = 0x10;
+        pub const f__RemoveCompletedTransforms_k__BackingField: usize = 0x20;
+        pub const f_lastUpdateTransformsTime: usize = 0x18;
+        pub const f_targetGroupingTrackers: usize = 0x8;
+        pub const f__renderer_k__BackingField: usize = 0x28;
+        pub const f__IsDisposed_k__BackingField: usize = 0x140;
+        pub const f_unbindComplete: usize = 0x141;
+        pub const f_loadState: usize = 0x100;
+        pub const f__LoadThread_k__BackingField: usize = 0x30;
+        pub const f_LoadLock: usize = 0x38;
+        pub const f__ChildID_k__BackingField: usize = 0xE0;
+        pub const f__IsAlive_k__BackingField: usize = 0x142;
+        pub const f_depth: usize = 0x104;
+        pub const f_OnUpdate: usize = 0x40;
+        pub const f_OnLoadComplete: usize = 0x48;
+        pub const f_Invalidated: usize = 0x50;
+        pub const f_OnDispose: usize = 0x58;
+        pub const f_OnUnbindAllBindables: usize = 0x60;
+        pub const f_scheduler: usize = 0x68;
+        pub const f_x: usize = 0x108;
+        pub const f_y: usize = 0x10C;
+        pub const f_relativePositionAxes: usize = 0x110;
+        pub const f_width: usize = 0x114;
+        pub const f_height: usize = 0x118;
+        pub const f_relativeSizeAxes: usize = 0x11C;
+        pub const f_drawSizeBacking: usize = 0x70;
+        pub const f_bypassAutoSizeAxes: usize = 0x120;
+        pub const f_bypassAutoSizeAdditionalAxes: usize = 0x124;
+        pub const f_fillAspectRatio: usize = 0x128;
+        pub const f_fillMode: usize = 0x12C;
+        pub const f_rotation: usize = 0x130;
+        pub const f_origin: usize = 0x134;
+        pub const f_anchor: usize = 0x138;
+        pub const f_alpha: usize = 0x13C;
+        pub const f_alwaysPresent: usize = 0x143;
+        pub const f_customClock: usize = 0x78;
+        pub const f_clock: usize = 0x80;
+        pub const f_ProcessCustomClock: usize = 0x144;
+        pub const f_lifetimeStart: usize = 0xE8;
+        pub const f_lifetimeEnd: usize = 0xF0;
+        pub const f_LifetimeChanged: usize = 0x88;
+        pub const f_parent: usize = 0x90;
+        pub const f_proxy: usize = 0x98;
+        pub const f__IsMaskedAway_k__BackingField: usize = 0x145;
+        pub const f_maskingBacking: usize = 0xA0;
+        pub const f_screenSpaceDrawQuadBacking: usize = 0xA8;
+        pub const f_drawInfoBacking: usize = 0xB0;
+        pub const f_drawColourInfoBacking: usize = 0xB8;
+        pub const f_requiredParentSizeToFitBacking: usize = 0xC0;
+        pub const f_layoutList: usize = 0xC8;
+        pub const f__InvalidationID_k__BackingField: usize = 0xF8;
+        pub const f_drawNodes: usize = 0xD0;
+        pub const f__RequestsNonPositionalInput_k__BackingField: usize = 0x146;
+        pub const f__RequestsPositionalInput_k__BackingField: usize = 0x147;
+        pub const f_RequestsNonPositionalInputSubTree: usize = 0x148;
+        pub const f_RequestsPositionalInputSubTree: usize = 0x149;
+        pub const f__HasFocus_k__BackingField: usize = 0x14A;
+        pub const f__IsHovered_k__BackingField: usize = 0x14B;
+        pub const f__IsDragged_k__BackingField: usize = 0x14C;
+        pub const f_Name: usize = 0xD8;
+        pub const f_lastMaskingBounds: usize = 0x150;
+        pub const f_margin: usize = 0x164;
+        pub const f_scale: usize = 0x174;
+        pub const f_shear: usize = 0x17C;
+        pub const f_customOrigin: usize = 0x184;
+        pub const f_customRelativeAnchorPosition: usize = 0x18C;
+        pub const f_colour: usize = 0x194;
+        pub const f_blending: usize = 0x1D8;
+        pub const f_invalidationList: usize = 0x1F0;
+        pub const f__Dependencies_k__BackingField: usize = 0x200;
+        pub const f_disposalCancellationSource: usize = 0x208;
+        pub const f_loadingComponents: usize = 0x210;
+        pub const f_ChildBecameAlive: usize = 0x218;
+        pub const f_ChildDied: usize = 0x220;
+        pub const f_ChildDepthChanged: usize = 0x228;
+        pub const f_internalChildren: usize = 0x230;
+        pub const f_aliveInternalChildren: usize = 0x238;
+        pub const f_currentChildID: usize = 0x268;
+        pub const f_schedulerAfterChildren: usize = 0x240;
+        pub const f_childMaskingBoundsBacking: usize = 0x248;
+        pub const f_hasCustomDrawNode: usize = 0x28C;
+        pub const f__Shader_k__BackingField: usize = 0x250;
+        pub const f_forceLocalVertexBatch: usize = 0x28D;
+        pub const f_masking: usize = 0x28E;
+        pub const f_maskingSmoothness: usize = 0x270;
+        pub const f_cornerRadius: usize = 0x274;
+        pub const f_cornerExponent: usize = 0x278;
+        pub const f_borderThickness: usize = 0x27C;
+        pub const f_autoSizeAxes: usize = 0x280;
+        pub const f__AutoSizeDuration_k__BackingField: usize = 0x284;
+        pub const f__AutoSizeEasing_k__BackingField: usize = 0x288;
+        pub const f_OnAutoSize: usize = 0x258;
+        pub const f_childrenSizeDependencies: usize = 0x260;
+        pub const f_isComputingChildrenSizeDependencies: usize = 0x28F;
+        pub const f_borderColour: usize = 0x290;
+        pub const f_edgeEffect: usize = 0x2D4;
+        pub const f_padding: usize = 0x2FC;
+        pub const f_relativeChildSize: usize = 0x30C;
+        pub const f_relativeChildOffset: usize = 0x314;
+        pub const f_Point: usize = 0x320;
+        pub const f_scrollSpeed: usize = 0x328;
+        pub const f_kiaiMode: usize = 0x330;
+        pub const f_showScrollSpeed: usize = 0x348;
+        pub const f_star: usize = 0x338;
+        pub const f_label: usize = 0x340;
     }
     pub mod t_osu_Game_Screens_Edit_Compose_Components_Timeline_TimelineHitObjectBlueprint {
         pub const f__TransformDelay_k__BackingField: usize = 0x10;
@@ -156625,7 +157641,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -156695,60 +157711,60 @@ pub mod osu_Game_dll {
         pub const f_playbackDisabledDebounce: usize = 0x518;
         pub const f_screenSwitcher: usize = 0x520;
     }
-    pub mod t_osu_Game_Screens_Edit_Editor___c__DisplayClass109_0 {
+    pub mod t_osu_Game_Screens_Edit_Editor___c__DisplayClass107_0 {
         pub const f___4__this: usize = 0x8;
         pub const f_state: usize = 0x10;
     }
-    pub mod t_osu_Game_Screens_Edit_Editor___c__DisplayClass112_0 {
+    pub mod t_osu_Game_Screens_Edit_Editor___c__DisplayClass110_0 {
         pub const f_operation: usize = 0x8;
     }
-    pub mod t_osu_Game_Screens_Edit_Editor___c__DisplayClass153_0 {
+    pub mod t_osu_Game_Screens_Edit_Editor___c__DisplayClass152_0 {
         pub const f___4__this: usize = 0x8;
         pub const f_e: usize = 0x10;
     }
-    pub mod t_osu_Game_Screens_Edit_Editor___c__DisplayClass158_0 {
+    pub mod t_osu_Game_Screens_Edit_Editor___c__DisplayClass157_0 {
         pub const f___4__this: usize = 0x8;
         pub const f_seekLenience: usize = 0x10;
     }
-    pub mod t_osu_Game_Screens_Edit_Editor___c__DisplayClass160_0 {
+    pub mod t_osu_Game_Screens_Edit_Editor___c__DisplayClass159_0 {
         pub const f_currentTime: usize = 0x8;
     }
-    pub mod t_osu_Game_Screens_Edit_Editor___c__DisplayClass167_0 {
+    pub mod t_osu_Game_Screens_Edit_Editor___c__DisplayClass166_0 {
         pub const f___4__this: usize = 0x8;
         pub const f_exportAction: usize = 0x10;
         pub const f___9__2: usize = 0x18;
     }
-    pub mod t_osu_Game_Screens_Edit_Editor___c__DisplayClass171_0 {
+    pub mod t_osu_Game_Screens_Edit_Editor___c__DisplayClass170_0 {
         pub const f_ruleset: usize = 0x8;
         pub const f___4__this: usize = 0x10;
     }
-    pub mod t_osu_Game_Screens_Edit_Editor___c__DisplayClass172_0 {
+    pub mod t_osu_Game_Screens_Edit_Editor___c__DisplayClass171_0 {
         pub const f___4__this: usize = 0x8;
         pub const f_rulesetInfo: usize = 0x10;
         pub const f___9__2: usize = 0x18;
     }
-    pub mod t_osu_Game_Screens_Edit_Editor___c__DisplayClass174_0 {
+    pub mod t_osu_Game_Screens_Edit_Editor___c__DisplayClass173_0 {
         pub const f___4__this: usize = 0x8;
         pub const f_difficultyItems: usize = 0x10;
     }
-    pub mod t_osu_Game_Screens_Edit_Editor___c__DisplayClass174_1 {
+    pub mod t_osu_Game_Screens_Edit_Editor___c__DisplayClass173_1 {
         pub const f_beatmapInfo: usize = 0x8;
     }
-    pub mod t_osu_Game_Screens_Edit_Editor___c__DisplayClass177_0 {
+    pub mod t_osu_Game_Screens_Edit_Editor___c__DisplayClass176_0 {
         pub const f___4__this: usize = 0x8;
         pub const f_tcs: usize = 0x10;
     }
-    pub mod t_osu_Game_Screens_Edit_Editor___c__DisplayClass178_0 {
+    pub mod t_osu_Game_Screens_Edit_Editor___c__DisplayClass177_0 {
         pub const f___4__this: usize = 0x8;
         pub const f_position: usize = 0x10;
     }
-    pub mod t_osu_Game_Screens_Edit_Editor___c__DisplayClass99_0 {
+    pub mod t_osu_Game_Screens_Edit_Editor___c__DisplayClass97_0 {
         pub const f___4__this: usize = 0x8;
         pub const f_loadableBeatmap: usize = 0x10;
         pub const f_undoMenuItem: usize = 0x18;
         pub const f_redoMenuItem: usize = 0x20;
     }
-    pub mod t_osu_Game_Screens_Edit_Editor__createFileMenuItems_d__163 {
+    pub mod t_osu_Game_Screens_Edit_Editor__createFileMenuItems_d__162 {
         pub const f___1__state: usize = 0x18;
         pub const f___2__current: usize = 0x8;
         pub const f___l__initialThreadId: usize = 0x1C;
@@ -157423,7 +158439,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -158115,7 +159131,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -158248,7 +159264,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -158433,7 +159449,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -162074,7 +163090,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -162112,7 +163128,7 @@ pub mod osu_Game_dll {
         pub const f_completedSample: usize = 0x448;
         pub const f_beatmapSetId: usize = 0x450;
     }
-    pub mod t_osu_Game_Screens_Edit_Submission_BeatmapSubmissionScreen___c__DisplayClass48_0 {
+    pub mod t_osu_Game_Screens_Edit_Submission_BeatmapSubmissionScreen___c__DisplayClass47_0 {
         pub const f___4__this: usize = 0x8;
         pub const f_beatmapHasOnlineId: usize = 0x18;
         pub const f___9__5: usize = 0x10;
@@ -168184,33 +169200,40 @@ pub mod osu_Game_dll {
         pub const f__BackButtonPressed_k__BackingField: usize = 0x358;
         pub const f_overlays: usize = 0x360;
         pub const f_background: usize = 0x368;
-        pub const f_buttonsFlow: usize = 0x370;
-        pub const f_overlayContentContainer: usize = 0x378;
-        pub const f_hiddenButtonsContainer: usize = 0x380;
-        pub const f_logoTrackingContainer: usize = 0x388;
-        pub const f_logoTracking: usize = 0x390;
-        pub const f_colourProvider: usize = 0x398;
-        pub const f_changeLogoDepthDelegate: usize = 0x3A0;
-        pub const f__ActiveOverlay_k__BackingField: usize = 0x3A8;
-        pub const f_activeOverlayContent: usize = 0x3B0;
-        pub const f_temporarilyHiddenButtons: usize = 0x3B8;
+        pub const f_leftButtonsFlow: usize = 0x370;
+        pub const f_rightButtonsFlow: usize = 0x378;
+        pub const f_overlayContentContainer: usize = 0x380;
+        pub const f_hiddenLeftButtonsContainer: usize = 0x388;
+        pub const f_hiddenRightButtonsContainer: usize = 0x390;
+        pub const f_logoTrackingContainer: usize = 0x398;
+        pub const f_logoTracking: usize = 0x3A0;
+        pub const f_colourProvider: usize = 0x3A8;
+        pub const f_changeLogoDepthDelegate: usize = 0x3B0;
+        pub const f__ActiveOverlay_k__BackingField: usize = 0x3B8;
+        pub const f_activeOverlayContent: usize = 0x3C0;
+        pub const f_temporarilyHiddenLeftButtons: usize = 0x3C8;
     }
-    pub mod t_osu_Game_Screens_Footer_ScreenFooter___c__DisplayClass32_0 {
+    pub mod t_osu_Game_Screens_Footer_ScreenFooter___c__DisplayClass36_0 {
         pub const f___4__this: usize = 0x8;
-        pub const f_oldButtons: usize = 0x10;
-        pub const f_buttons: usize = 0x18;
+        pub const f_direction: usize = 0x18;
+        pub const f_leftButtons: usize = 0x10;
     }
-    pub mod t_osu_Game_Screens_Footer_ScreenFooter___c__DisplayClass32_1 {
+    pub mod t_osu_Game_Screens_Footer_ScreenFooter___c__DisplayClass36_1 {
         pub const f_newButton: usize = 0x8;
         pub const f_index: usize = 0x18;
         pub const f_CS___8__locals1: usize = 0x10;
     }
-    pub mod t_osu_Game_Screens_Footer_ScreenFooter___c__DisplayClass39_0 {
+    pub mod t_osu_Game_Screens_Footer_ScreenFooter___c__DisplayClass36_2 {
+        pub const f_newButton: usize = 0x8;
+        pub const f_index: usize = 0x18;
+        pub const f_CS___8__locals2: usize = 0x10;
+    }
+    pub mod t_osu_Game_Screens_Footer_ScreenFooter___c__DisplayClass43_0 {
         pub const f_overlay: usize = 0x8;
         pub const f_targetButton: usize = 0x10;
         pub const f_content: usize = 0x18;
     }
-    pub mod t_osu_Game_Screens_Footer_ScreenFooter___c__DisplayClass46_0 {
+    pub mod t_osu_Game_Screens_Footer_ScreenFooter___c__DisplayClass50_0 {
         pub const f_overlay: usize = 0x8;
         pub const f___9__0: usize = 0x10;
     }
@@ -168414,6 +169437,12 @@ pub mod osu_Game_dll {
         pub const f___4__this: usize = 0x8;
         pub const f_value: usize = 0x10;
     }
+    pub mod t_osu_Game_Screens_Footer_ScreenFooterContent {
+        pub const f__Mode_k__BackingField: usize = 0x18;
+        pub const f__BackButton_k__BackingField: usize = 0x1C;
+        pub const f__LeftButtons_k__BackingField: usize = 0x8;
+        pub const f__RightButtons_k__BackingField: usize = 0x10;
+    }
     pub mod t_osu_Game_Screens_Footer_ScreenStackFooter {
         pub const f__TransformDelay_k__BackingField: usize = 0x10;
         pub const f__RemoveCompletedTransforms_k__BackingField: usize = 0x20;
@@ -168518,11 +169547,12 @@ pub mod osu_Game_dll {
         pub const f__BackButtonPressed_k__BackingField: usize = 0x328;
         pub const f_BackButton: usize = 0x330;
         pub const f_Footer: usize = 0x338;
-        pub const f_backButtonVisibility: usize = 0x340;
+        pub const f_footerContent: usize = 0x340;
         pub const f_screenTracker: usize = 0x348;
     }
     pub mod t_osu_Game_Screens_Footer_ScreenStackFooter___c__DisplayClass16_0 {
         pub const f_osuScreen: usize = 0x8;
+        pub const f_direction: usize = 0x18;
         pub const f___4__this: usize = 0x10;
     }
     pub mod t_osu_Game_Screens_Footer_ScreenStackFooter_ScreenStackTracker {
@@ -168634,7 +169664,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -168766,7 +169796,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -169906,7 +170936,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -170044,7 +171074,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -170408,7 +171438,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -171180,7 +172210,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -171647,7 +172677,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -175367,7 +176397,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -176185,7 +177215,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -176577,7 +177607,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -181963,7 +182993,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -183873,7 +184903,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -185499,7 +186529,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -187339,7 +188369,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -187373,14 +188403,14 @@ pub mod osu_Game_dll {
         pub const f_exitConfirmed: usize = 0x428;
         pub const f_lastDownloadCheckedBeatmapId: usize = 0x42C;
     }
-    pub mod t_osu_Game_Screens_OnlinePlay_Matchmaking_Match_ScreenMatchmaking___c__DisplayClass62_0 {
+    pub mod t_osu_Game_Screens_OnlinePlay_Matchmaking_Match_ScreenMatchmaking___c__DisplayClass60_0 {
         pub const f___4__this: usize = 0x8;
         pub const f_e: usize = 0x10;
     }
-    pub mod t_osu_Game_Screens_OnlinePlay_Matchmaking_Match_ScreenMatchmaking___c__DisplayClass63_0 {
+    pub mod t_osu_Game_Screens_OnlinePlay_Matchmaking_Match_ScreenMatchmaking___c__DisplayClass61_0 {
         pub const f_rulesetInstance: usize = 0x8;
     }
-    pub mod t_osu_Game_Screens_OnlinePlay_Matchmaking_Match_ScreenMatchmaking___c__DisplayClass65_0 {
+    pub mod t_osu_Game_Screens_OnlinePlay_Matchmaking_Match_ScreenMatchmaking___c__DisplayClass63_0 {
         pub const f_resolved: usize = 0x8;
         pub const f___4__this: usize = 0x10;
     }
@@ -188408,220 +189438,6 @@ pub mod osu_Game_dll {
         pub const f_countdown: usize = 0x8;
         pub const f___4__this: usize = 0x10;
     }
-    pub mod t_osu_Game_Screens_OnlinePlay_Matchmaking_Queue_CloudVisualisation {
-        pub const f__TransformDelay_k__BackingField: usize = 0x10;
-        pub const f__RemoveCompletedTransforms_k__BackingField: usize = 0x20;
-        pub const f_lastUpdateTransformsTime: usize = 0x18;
-        pub const f_targetGroupingTrackers: usize = 0x8;
-        pub const f__renderer_k__BackingField: usize = 0x28;
-        pub const f__IsDisposed_k__BackingField: usize = 0x140;
-        pub const f_unbindComplete: usize = 0x141;
-        pub const f_loadState: usize = 0x100;
-        pub const f__LoadThread_k__BackingField: usize = 0x30;
-        pub const f_LoadLock: usize = 0x38;
-        pub const f__ChildID_k__BackingField: usize = 0xE0;
-        pub const f__IsAlive_k__BackingField: usize = 0x142;
-        pub const f_depth: usize = 0x104;
-        pub const f_OnUpdate: usize = 0x40;
-        pub const f_OnLoadComplete: usize = 0x48;
-        pub const f_Invalidated: usize = 0x50;
-        pub const f_OnDispose: usize = 0x58;
-        pub const f_OnUnbindAllBindables: usize = 0x60;
-        pub const f_scheduler: usize = 0x68;
-        pub const f_x: usize = 0x108;
-        pub const f_y: usize = 0x10C;
-        pub const f_relativePositionAxes: usize = 0x110;
-        pub const f_width: usize = 0x114;
-        pub const f_height: usize = 0x118;
-        pub const f_relativeSizeAxes: usize = 0x11C;
-        pub const f_drawSizeBacking: usize = 0x70;
-        pub const f_bypassAutoSizeAxes: usize = 0x120;
-        pub const f_bypassAutoSizeAdditionalAxes: usize = 0x124;
-        pub const f_fillAspectRatio: usize = 0x128;
-        pub const f_fillMode: usize = 0x12C;
-        pub const f_rotation: usize = 0x130;
-        pub const f_origin: usize = 0x134;
-        pub const f_anchor: usize = 0x138;
-        pub const f_alpha: usize = 0x13C;
-        pub const f_alwaysPresent: usize = 0x143;
-        pub const f_customClock: usize = 0x78;
-        pub const f_clock: usize = 0x80;
-        pub const f_ProcessCustomClock: usize = 0x144;
-        pub const f_lifetimeStart: usize = 0xE8;
-        pub const f_lifetimeEnd: usize = 0xF0;
-        pub const f_LifetimeChanged: usize = 0x88;
-        pub const f_parent: usize = 0x90;
-        pub const f_proxy: usize = 0x98;
-        pub const f__IsMaskedAway_k__BackingField: usize = 0x145;
-        pub const f_maskingBacking: usize = 0xA0;
-        pub const f_screenSpaceDrawQuadBacking: usize = 0xA8;
-        pub const f_drawInfoBacking: usize = 0xB0;
-        pub const f_drawColourInfoBacking: usize = 0xB8;
-        pub const f_requiredParentSizeToFitBacking: usize = 0xC0;
-        pub const f_layoutList: usize = 0xC8;
-        pub const f__InvalidationID_k__BackingField: usize = 0xF8;
-        pub const f_drawNodes: usize = 0xD0;
-        pub const f__RequestsNonPositionalInput_k__BackingField: usize = 0x146;
-        pub const f__RequestsPositionalInput_k__BackingField: usize = 0x147;
-        pub const f_RequestsNonPositionalInputSubTree: usize = 0x148;
-        pub const f_RequestsPositionalInputSubTree: usize = 0x149;
-        pub const f__HasFocus_k__BackingField: usize = 0x14A;
-        pub const f__IsHovered_k__BackingField: usize = 0x14B;
-        pub const f__IsDragged_k__BackingField: usize = 0x14C;
-        pub const f_Name: usize = 0xD8;
-        pub const f_lastMaskingBounds: usize = 0x150;
-        pub const f_margin: usize = 0x164;
-        pub const f_scale: usize = 0x174;
-        pub const f_shear: usize = 0x17C;
-        pub const f_customOrigin: usize = 0x184;
-        pub const f_customRelativeAnchorPosition: usize = 0x18C;
-        pub const f_colour: usize = 0x194;
-        pub const f_blending: usize = 0x1D8;
-        pub const f_invalidationList: usize = 0x1F0;
-        pub const f__Dependencies_k__BackingField: usize = 0x200;
-        pub const f_disposalCancellationSource: usize = 0x208;
-        pub const f_loadingComponents: usize = 0x210;
-        pub const f_ChildBecameAlive: usize = 0x218;
-        pub const f_ChildDied: usize = 0x220;
-        pub const f_ChildDepthChanged: usize = 0x228;
-        pub const f_internalChildren: usize = 0x230;
-        pub const f_aliveInternalChildren: usize = 0x238;
-        pub const f_currentChildID: usize = 0x268;
-        pub const f_schedulerAfterChildren: usize = 0x240;
-        pub const f_childMaskingBoundsBacking: usize = 0x248;
-        pub const f_hasCustomDrawNode: usize = 0x28C;
-        pub const f__Shader_k__BackingField: usize = 0x250;
-        pub const f_forceLocalVertexBatch: usize = 0x28D;
-        pub const f_masking: usize = 0x28E;
-        pub const f_maskingSmoothness: usize = 0x270;
-        pub const f_cornerRadius: usize = 0x274;
-        pub const f_cornerExponent: usize = 0x278;
-        pub const f_borderThickness: usize = 0x27C;
-        pub const f_autoSizeAxes: usize = 0x280;
-        pub const f__AutoSizeDuration_k__BackingField: usize = 0x284;
-        pub const f__AutoSizeEasing_k__BackingField: usize = 0x288;
-        pub const f_OnAutoSize: usize = 0x258;
-        pub const f_childrenSizeDependencies: usize = 0x260;
-        pub const f_isComputingChildrenSizeDependencies: usize = 0x28F;
-        pub const f_borderColour: usize = 0x290;
-        pub const f_edgeEffect: usize = 0x2D4;
-        pub const f_padding: usize = 0x2FC;
-        pub const f_relativeChildSize: usize = 0x30C;
-        pub const f_relativeChildOffset: usize = 0x314;
-        pub const f_users: usize = 0x320;
-        pub const f_usersContainer: usize = 0x328;
-        pub const f_lastSamplePlayback: usize = 0x330;
-    }
-    pub mod t_osu_Game_Screens_OnlinePlay_Matchmaking_Queue_CloudVisualisation_MovingAvatar {
-        pub const f__TransformDelay_k__BackingField: usize = 0x10;
-        pub const f__RemoveCompletedTransforms_k__BackingField: usize = 0x20;
-        pub const f_lastUpdateTransformsTime: usize = 0x18;
-        pub const f_targetGroupingTrackers: usize = 0x8;
-        pub const f__renderer_k__BackingField: usize = 0x28;
-        pub const f__IsDisposed_k__BackingField: usize = 0x140;
-        pub const f_unbindComplete: usize = 0x141;
-        pub const f_loadState: usize = 0x100;
-        pub const f__LoadThread_k__BackingField: usize = 0x30;
-        pub const f_LoadLock: usize = 0x38;
-        pub const f__ChildID_k__BackingField: usize = 0xE0;
-        pub const f__IsAlive_k__BackingField: usize = 0x142;
-        pub const f_depth: usize = 0x104;
-        pub const f_OnUpdate: usize = 0x40;
-        pub const f_OnLoadComplete: usize = 0x48;
-        pub const f_Invalidated: usize = 0x50;
-        pub const f_OnDispose: usize = 0x58;
-        pub const f_OnUnbindAllBindables: usize = 0x60;
-        pub const f_scheduler: usize = 0x68;
-        pub const f_x: usize = 0x108;
-        pub const f_y: usize = 0x10C;
-        pub const f_relativePositionAxes: usize = 0x110;
-        pub const f_width: usize = 0x114;
-        pub const f_height: usize = 0x118;
-        pub const f_relativeSizeAxes: usize = 0x11C;
-        pub const f_drawSizeBacking: usize = 0x70;
-        pub const f_bypassAutoSizeAxes: usize = 0x120;
-        pub const f_bypassAutoSizeAdditionalAxes: usize = 0x124;
-        pub const f_fillAspectRatio: usize = 0x128;
-        pub const f_fillMode: usize = 0x12C;
-        pub const f_rotation: usize = 0x130;
-        pub const f_origin: usize = 0x134;
-        pub const f_anchor: usize = 0x138;
-        pub const f_alpha: usize = 0x13C;
-        pub const f_alwaysPresent: usize = 0x143;
-        pub const f_customClock: usize = 0x78;
-        pub const f_clock: usize = 0x80;
-        pub const f_ProcessCustomClock: usize = 0x144;
-        pub const f_lifetimeStart: usize = 0xE8;
-        pub const f_lifetimeEnd: usize = 0xF0;
-        pub const f_LifetimeChanged: usize = 0x88;
-        pub const f_parent: usize = 0x90;
-        pub const f_proxy: usize = 0x98;
-        pub const f__IsMaskedAway_k__BackingField: usize = 0x145;
-        pub const f_maskingBacking: usize = 0xA0;
-        pub const f_screenSpaceDrawQuadBacking: usize = 0xA8;
-        pub const f_drawInfoBacking: usize = 0xB0;
-        pub const f_drawColourInfoBacking: usize = 0xB8;
-        pub const f_requiredParentSizeToFitBacking: usize = 0xC0;
-        pub const f_layoutList: usize = 0xC8;
-        pub const f__InvalidationID_k__BackingField: usize = 0xF8;
-        pub const f_drawNodes: usize = 0xD0;
-        pub const f__RequestsNonPositionalInput_k__BackingField: usize = 0x146;
-        pub const f__RequestsPositionalInput_k__BackingField: usize = 0x147;
-        pub const f_RequestsNonPositionalInputSubTree: usize = 0x148;
-        pub const f_RequestsPositionalInputSubTree: usize = 0x149;
-        pub const f__HasFocus_k__BackingField: usize = 0x14A;
-        pub const f__IsHovered_k__BackingField: usize = 0x14B;
-        pub const f__IsDragged_k__BackingField: usize = 0x14C;
-        pub const f_Name: usize = 0xD8;
-        pub const f_lastMaskingBounds: usize = 0x150;
-        pub const f_margin: usize = 0x164;
-        pub const f_scale: usize = 0x174;
-        pub const f_shear: usize = 0x17C;
-        pub const f_customOrigin: usize = 0x184;
-        pub const f_customRelativeAnchorPosition: usize = 0x18C;
-        pub const f_colour: usize = 0x194;
-        pub const f_blending: usize = 0x1D8;
-        pub const f_invalidationList: usize = 0x1F0;
-        pub const f__Dependencies_k__BackingField: usize = 0x200;
-        pub const f_disposalCancellationSource: usize = 0x208;
-        pub const f_loadingComponents: usize = 0x210;
-        pub const f_ChildBecameAlive: usize = 0x218;
-        pub const f_ChildDied: usize = 0x220;
-        pub const f_ChildDepthChanged: usize = 0x228;
-        pub const f_internalChildren: usize = 0x230;
-        pub const f_aliveInternalChildren: usize = 0x238;
-        pub const f_currentChildID: usize = 0x268;
-        pub const f_schedulerAfterChildren: usize = 0x240;
-        pub const f_childMaskingBoundsBacking: usize = 0x248;
-        pub const f_hasCustomDrawNode: usize = 0x28C;
-        pub const f__Shader_k__BackingField: usize = 0x250;
-        pub const f_forceLocalVertexBatch: usize = 0x28D;
-        pub const f_masking: usize = 0x28E;
-        pub const f_maskingSmoothness: usize = 0x270;
-        pub const f_cornerRadius: usize = 0x274;
-        pub const f_cornerExponent: usize = 0x278;
-        pub const f_borderThickness: usize = 0x27C;
-        pub const f_autoSizeAxes: usize = 0x280;
-        pub const f__AutoSizeDuration_k__BackingField: usize = 0x284;
-        pub const f__AutoSizeEasing_k__BackingField: usize = 0x288;
-        pub const f_OnAutoSize: usize = 0x258;
-        pub const f_childrenSizeDependencies: usize = 0x260;
-        pub const f_isComputingChildrenSizeDependencies: usize = 0x28F;
-        pub const f_borderColour: usize = 0x290;
-        pub const f_edgeEffect: usize = 0x2D4;
-        pub const f_padding: usize = 0x2FC;
-        pub const f_relativeChildSize: usize = 0x30C;
-        pub const f_relativeChildOffset: usize = 0x314;
-        pub const f_user: usize = 0x320;
-        pub const f_isOwnUser: usize = 0x328;
-        pub const f_angle: usize = 0x340;
-        pub const f_angularSpeed: usize = 0x344;
-        pub const f_targetSpeed: usize = 0x348;
-        pub const f_targetScale: usize = 0x34C;
-        pub const f_targetAlpha: usize = 0x350;
-        pub const f_lastSamplePlayback: usize = 0x330;
-        pub const f_playerAppearSample: usize = 0x338;
-    }
     pub mod t_osu_Game_Screens_OnlinePlay_Matchmaking_Queue_PoolSelector {
         pub const f__TransformDelay_k__BackingField: usize = 0x10;
         pub const f__RemoveCompletedTransforms_k__BackingField: usize = 0x20;
@@ -188928,24 +189744,37 @@ pub mod osu_Game_dll {
         pub const f__users_k__BackingField: usize = 0x220;
         pub const f__notifications_k__BackingField: usize = 0x228;
         pub const f_backgroundNotification: usize = 0x230;
-        pub const f_isBackgrounded: usize = 0x240;
-        pub const f_lastDuelPool: usize = 0x238;
-        pub const f_lastDuelUser: usize = 0x244;
+        pub const f_isBackgrounded: usize = 0x258;
+        pub const f_isConnected: usize = 0x238;
+        pub const f__availablePools_k__BackingField: usize = 0x240;
+        pub const f_poolFetchTask: usize = 0x248;
+        pub const f_lastDuelPool: usize = 0x250;
+        pub const f_lastDuelUser: usize = 0x25C;
     }
-    pub mod t_osu_Game_Screens_OnlinePlay_Matchmaking_Queue_QueueController___c__DisplayClass30_0 {
+    pub mod t_osu_Game_Screens_OnlinePlay_Matchmaking_Queue_QueueController___c__DisplayClass25_0 {
+        pub const f___4__this: usize = 0x8;
+        pub const f_e: usize = 0x10;
+    }
+    pub mod t_osu_Game_Screens_OnlinePlay_Matchmaking_Queue_QueueController___c__DisplayClass35_0 {
+        pub const f_status: usize = 0x8;
+        pub const f___4__this: usize = 0x10;
+    }
+    pub mod t_osu_Game_Screens_OnlinePlay_Matchmaking_Queue_QueueController___c__DisplayClass39_0 {
         pub const f___4__this: usize = 0x8;
         pub const f_invitation: usize = 0x10;
     }
-    pub mod t_osu_Game_Screens_OnlinePlay_Matchmaking_Queue_QueueController___c__DisplayClass31_0 {
+    pub mod t_osu_Game_Screens_OnlinePlay_Matchmaking_Queue_QueueController___c__DisplayClass40_0 {
         pub const f___4__this: usize = 0x8;
-        pub const f_roomId: usize = 0x18;
+        pub const f_roomId: usize = 0x28;
         pub const f_password: usize = 0x10;
+        pub const f___9__2: usize = 0x18;
+        pub const f___9__1: usize = 0x20;
     }
-    pub mod t_osu_Game_Screens_OnlinePlay_Matchmaking_Queue_QueueController___c__DisplayClass32_0 {
+    pub mod t_osu_Game_Screens_OnlinePlay_Matchmaking_Queue_QueueController___c__DisplayClass41_0 {
         pub const f___4__this: usize = 0x8;
         pub const f_duel: usize = 0x10;
     }
-    pub mod t_osu_Game_Screens_OnlinePlay_Matchmaking_Queue_QueueController___c__DisplayClass32_1 {
+    pub mod t_osu_Game_Screens_OnlinePlay_Matchmaking_Queue_QueueController___c__DisplayClass41_1 {
         pub const f_user: usize = 0x8;
         pub const f_CS___8__locals1: usize = 0x10;
     }
@@ -189352,6 +190181,221 @@ pub mod osu_Game_dll {
     pub mod t_osu_Game_Screens_OnlinePlay_Matchmaking_Queue_QueueController_DuelNotification___c__DisplayClass0_0 {
         pub const f_controller: usize = 0x8;
         pub const f_duel: usize = 0x10;
+    }
+    pub mod t_osu_Game_Screens_OnlinePlay_Matchmaking_Queue_QueueVisualisation {
+        pub const f__TransformDelay_k__BackingField: usize = 0x10;
+        pub const f__RemoveCompletedTransforms_k__BackingField: usize = 0x20;
+        pub const f_lastUpdateTransformsTime: usize = 0x18;
+        pub const f_targetGroupingTrackers: usize = 0x8;
+        pub const f__renderer_k__BackingField: usize = 0x28;
+        pub const f__IsDisposed_k__BackingField: usize = 0x140;
+        pub const f_unbindComplete: usize = 0x141;
+        pub const f_loadState: usize = 0x100;
+        pub const f__LoadThread_k__BackingField: usize = 0x30;
+        pub const f_LoadLock: usize = 0x38;
+        pub const f__ChildID_k__BackingField: usize = 0xE0;
+        pub const f__IsAlive_k__BackingField: usize = 0x142;
+        pub const f_depth: usize = 0x104;
+        pub const f_OnUpdate: usize = 0x40;
+        pub const f_OnLoadComplete: usize = 0x48;
+        pub const f_Invalidated: usize = 0x50;
+        pub const f_OnDispose: usize = 0x58;
+        pub const f_OnUnbindAllBindables: usize = 0x60;
+        pub const f_scheduler: usize = 0x68;
+        pub const f_x: usize = 0x108;
+        pub const f_y: usize = 0x10C;
+        pub const f_relativePositionAxes: usize = 0x110;
+        pub const f_width: usize = 0x114;
+        pub const f_height: usize = 0x118;
+        pub const f_relativeSizeAxes: usize = 0x11C;
+        pub const f_drawSizeBacking: usize = 0x70;
+        pub const f_bypassAutoSizeAxes: usize = 0x120;
+        pub const f_bypassAutoSizeAdditionalAxes: usize = 0x124;
+        pub const f_fillAspectRatio: usize = 0x128;
+        pub const f_fillMode: usize = 0x12C;
+        pub const f_rotation: usize = 0x130;
+        pub const f_origin: usize = 0x134;
+        pub const f_anchor: usize = 0x138;
+        pub const f_alpha: usize = 0x13C;
+        pub const f_alwaysPresent: usize = 0x143;
+        pub const f_customClock: usize = 0x78;
+        pub const f_clock: usize = 0x80;
+        pub const f_ProcessCustomClock: usize = 0x144;
+        pub const f_lifetimeStart: usize = 0xE8;
+        pub const f_lifetimeEnd: usize = 0xF0;
+        pub const f_LifetimeChanged: usize = 0x88;
+        pub const f_parent: usize = 0x90;
+        pub const f_proxy: usize = 0x98;
+        pub const f__IsMaskedAway_k__BackingField: usize = 0x145;
+        pub const f_maskingBacking: usize = 0xA0;
+        pub const f_screenSpaceDrawQuadBacking: usize = 0xA8;
+        pub const f_drawInfoBacking: usize = 0xB0;
+        pub const f_drawColourInfoBacking: usize = 0xB8;
+        pub const f_requiredParentSizeToFitBacking: usize = 0xC0;
+        pub const f_layoutList: usize = 0xC8;
+        pub const f__InvalidationID_k__BackingField: usize = 0xF8;
+        pub const f_drawNodes: usize = 0xD0;
+        pub const f__RequestsNonPositionalInput_k__BackingField: usize = 0x146;
+        pub const f__RequestsPositionalInput_k__BackingField: usize = 0x147;
+        pub const f_RequestsNonPositionalInputSubTree: usize = 0x148;
+        pub const f_RequestsPositionalInputSubTree: usize = 0x149;
+        pub const f__HasFocus_k__BackingField: usize = 0x14A;
+        pub const f__IsHovered_k__BackingField: usize = 0x14B;
+        pub const f__IsDragged_k__BackingField: usize = 0x14C;
+        pub const f_Name: usize = 0xD8;
+        pub const f_lastMaskingBounds: usize = 0x150;
+        pub const f_margin: usize = 0x164;
+        pub const f_scale: usize = 0x174;
+        pub const f_shear: usize = 0x17C;
+        pub const f_customOrigin: usize = 0x184;
+        pub const f_customRelativeAnchorPosition: usize = 0x18C;
+        pub const f_colour: usize = 0x194;
+        pub const f_blending: usize = 0x1D8;
+        pub const f_invalidationList: usize = 0x1F0;
+        pub const f__Dependencies_k__BackingField: usize = 0x200;
+        pub const f_disposalCancellationSource: usize = 0x208;
+        pub const f_loadingComponents: usize = 0x210;
+        pub const f_ChildBecameAlive: usize = 0x218;
+        pub const f_ChildDied: usize = 0x220;
+        pub const f_ChildDepthChanged: usize = 0x228;
+        pub const f_internalChildren: usize = 0x230;
+        pub const f_aliveInternalChildren: usize = 0x238;
+        pub const f_currentChildID: usize = 0x268;
+        pub const f_schedulerAfterChildren: usize = 0x240;
+        pub const f_childMaskingBoundsBacking: usize = 0x248;
+        pub const f_hasCustomDrawNode: usize = 0x28C;
+        pub const f__Shader_k__BackingField: usize = 0x250;
+        pub const f_forceLocalVertexBatch: usize = 0x28D;
+        pub const f_masking: usize = 0x28E;
+        pub const f_maskingSmoothness: usize = 0x270;
+        pub const f_cornerRadius: usize = 0x274;
+        pub const f_cornerExponent: usize = 0x278;
+        pub const f_borderThickness: usize = 0x27C;
+        pub const f_autoSizeAxes: usize = 0x280;
+        pub const f__AutoSizeDuration_k__BackingField: usize = 0x284;
+        pub const f__AutoSizeEasing_k__BackingField: usize = 0x288;
+        pub const f_OnAutoSize: usize = 0x258;
+        pub const f_childrenSizeDependencies: usize = 0x260;
+        pub const f_isComputingChildrenSizeDependencies: usize = 0x28F;
+        pub const f_borderColour: usize = 0x290;
+        pub const f_edgeEffect: usize = 0x2D4;
+        pub const f_padding: usize = 0x2FC;
+        pub const f_relativeChildSize: usize = 0x30C;
+        pub const f_relativeChildOffset: usize = 0x314;
+        pub const f_users: usize = 0x320;
+        pub const f_usersContainer: usize = 0x328;
+        pub const f_lastSamplePlayback: usize = 0x330;
+        pub const f__SafeRadius_k__BackingField: usize = 0x338;
+    }
+    pub mod t_osu_Game_Screens_OnlinePlay_Matchmaking_Queue_QueueVisualisation_MovingAvatar {
+        pub const f__TransformDelay_k__BackingField: usize = 0x10;
+        pub const f__RemoveCompletedTransforms_k__BackingField: usize = 0x20;
+        pub const f_lastUpdateTransformsTime: usize = 0x18;
+        pub const f_targetGroupingTrackers: usize = 0x8;
+        pub const f__renderer_k__BackingField: usize = 0x28;
+        pub const f__IsDisposed_k__BackingField: usize = 0x140;
+        pub const f_unbindComplete: usize = 0x141;
+        pub const f_loadState: usize = 0x100;
+        pub const f__LoadThread_k__BackingField: usize = 0x30;
+        pub const f_LoadLock: usize = 0x38;
+        pub const f__ChildID_k__BackingField: usize = 0xE0;
+        pub const f__IsAlive_k__BackingField: usize = 0x142;
+        pub const f_depth: usize = 0x104;
+        pub const f_OnUpdate: usize = 0x40;
+        pub const f_OnLoadComplete: usize = 0x48;
+        pub const f_Invalidated: usize = 0x50;
+        pub const f_OnDispose: usize = 0x58;
+        pub const f_OnUnbindAllBindables: usize = 0x60;
+        pub const f_scheduler: usize = 0x68;
+        pub const f_x: usize = 0x108;
+        pub const f_y: usize = 0x10C;
+        pub const f_relativePositionAxes: usize = 0x110;
+        pub const f_width: usize = 0x114;
+        pub const f_height: usize = 0x118;
+        pub const f_relativeSizeAxes: usize = 0x11C;
+        pub const f_drawSizeBacking: usize = 0x70;
+        pub const f_bypassAutoSizeAxes: usize = 0x120;
+        pub const f_bypassAutoSizeAdditionalAxes: usize = 0x124;
+        pub const f_fillAspectRatio: usize = 0x128;
+        pub const f_fillMode: usize = 0x12C;
+        pub const f_rotation: usize = 0x130;
+        pub const f_origin: usize = 0x134;
+        pub const f_anchor: usize = 0x138;
+        pub const f_alpha: usize = 0x13C;
+        pub const f_alwaysPresent: usize = 0x143;
+        pub const f_customClock: usize = 0x78;
+        pub const f_clock: usize = 0x80;
+        pub const f_ProcessCustomClock: usize = 0x144;
+        pub const f_lifetimeStart: usize = 0xE8;
+        pub const f_lifetimeEnd: usize = 0xF0;
+        pub const f_LifetimeChanged: usize = 0x88;
+        pub const f_parent: usize = 0x90;
+        pub const f_proxy: usize = 0x98;
+        pub const f__IsMaskedAway_k__BackingField: usize = 0x145;
+        pub const f_maskingBacking: usize = 0xA0;
+        pub const f_screenSpaceDrawQuadBacking: usize = 0xA8;
+        pub const f_drawInfoBacking: usize = 0xB0;
+        pub const f_drawColourInfoBacking: usize = 0xB8;
+        pub const f_requiredParentSizeToFitBacking: usize = 0xC0;
+        pub const f_layoutList: usize = 0xC8;
+        pub const f__InvalidationID_k__BackingField: usize = 0xF8;
+        pub const f_drawNodes: usize = 0xD0;
+        pub const f__RequestsNonPositionalInput_k__BackingField: usize = 0x146;
+        pub const f__RequestsPositionalInput_k__BackingField: usize = 0x147;
+        pub const f_RequestsNonPositionalInputSubTree: usize = 0x148;
+        pub const f_RequestsPositionalInputSubTree: usize = 0x149;
+        pub const f__HasFocus_k__BackingField: usize = 0x14A;
+        pub const f__IsHovered_k__BackingField: usize = 0x14B;
+        pub const f__IsDragged_k__BackingField: usize = 0x14C;
+        pub const f_Name: usize = 0xD8;
+        pub const f_lastMaskingBounds: usize = 0x150;
+        pub const f_margin: usize = 0x164;
+        pub const f_scale: usize = 0x174;
+        pub const f_shear: usize = 0x17C;
+        pub const f_customOrigin: usize = 0x184;
+        pub const f_customRelativeAnchorPosition: usize = 0x18C;
+        pub const f_colour: usize = 0x194;
+        pub const f_blending: usize = 0x1D8;
+        pub const f_invalidationList: usize = 0x1F0;
+        pub const f__Dependencies_k__BackingField: usize = 0x200;
+        pub const f_disposalCancellationSource: usize = 0x208;
+        pub const f_loadingComponents: usize = 0x210;
+        pub const f_ChildBecameAlive: usize = 0x218;
+        pub const f_ChildDied: usize = 0x220;
+        pub const f_ChildDepthChanged: usize = 0x228;
+        pub const f_internalChildren: usize = 0x230;
+        pub const f_aliveInternalChildren: usize = 0x238;
+        pub const f_currentChildID: usize = 0x268;
+        pub const f_schedulerAfterChildren: usize = 0x240;
+        pub const f_childMaskingBoundsBacking: usize = 0x248;
+        pub const f_hasCustomDrawNode: usize = 0x28C;
+        pub const f__Shader_k__BackingField: usize = 0x250;
+        pub const f_forceLocalVertexBatch: usize = 0x28D;
+        pub const f_masking: usize = 0x28E;
+        pub const f_maskingSmoothness: usize = 0x270;
+        pub const f_cornerRadius: usize = 0x274;
+        pub const f_cornerExponent: usize = 0x278;
+        pub const f_borderThickness: usize = 0x27C;
+        pub const f_autoSizeAxes: usize = 0x280;
+        pub const f__AutoSizeDuration_k__BackingField: usize = 0x284;
+        pub const f__AutoSizeEasing_k__BackingField: usize = 0x288;
+        pub const f_OnAutoSize: usize = 0x258;
+        pub const f_childrenSizeDependencies: usize = 0x260;
+        pub const f_isComputingChildrenSizeDependencies: usize = 0x28F;
+        pub const f_borderColour: usize = 0x290;
+        pub const f_edgeEffect: usize = 0x2D4;
+        pub const f_padding: usize = 0x2FC;
+        pub const f_relativeChildSize: usize = 0x30C;
+        pub const f_relativeChildOffset: usize = 0x314;
+        pub const f_user: usize = 0x320;
+        pub const f_isOwnUser: usize = 0x328;
+        pub const f_angle: usize = 0x340;
+        pub const f_radius: usize = 0x344;
+        pub const f_targetScale: usize = 0x348;
+        pub const f_targetAlpha: usize = 0x34C;
+        pub const f_safeRadius: usize = 0x350;
+        pub const f_LastSamplePlayback: usize = 0x330;
+        pub const f_playerAppearSample: usize = 0x338;
     }
     pub mod t_osu_Game_Screens_OnlinePlay_Matchmaking_Queue_RankedPlayMatchPanel {
         pub const f__TransformDelay_k__BackingField: usize = 0x10;
@@ -190234,7 +191278,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -190263,7 +191307,7 @@ pub mod osu_Game_dll {
         pub const f_currentState: usize = 0x400;
         pub const f_availablePools: usize = 0x408;
         pub const f_selectedPool: usize = 0x410;
-        pub const f_poolType: usize = 0x460;
+        pub const f_poolType: usize = 0x468;
         pub const f_userLookupCancellation: usize = 0x418;
         pub const f_enqueueSample: usize = 0x420;
         pub const f_matchFoundSample: usize = 0x428;
@@ -190271,33 +191315,32 @@ pub mod osu_Game_dll {
         pub const f_startLoopPlaybackDelegate: usize = 0x438;
         pub const f_waitingLoop: usize = 0x440;
         pub const f_pushScreenDelegate: usize = 0x448;
-        pub const f_mainGrid: usize = 0x450;
-        pub const f_isConnected: usize = 0x458;
-        pub const f_historyInsertOrder: usize = 0x464;
-        pub const f_userRating: usize = 0x468;
+        pub const f_userStats: usize = 0x450;
+        pub const f_mainGrid: usize = 0x458;
+        pub const f_isConnected: usize = 0x460;
+        pub const f_historyInsertOrder: usize = 0x46C;
     }
-    pub mod t_osu_Game_Screens_OnlinePlay_Matchmaking_Queue_ScreenQueue___c__DisplayClass52_0 {
+    pub mod t_osu_Game_Screens_OnlinePlay_Matchmaking_Queue_ScreenQueue___c__DisplayClass50_0 {
+        pub const f_pools: usize = 0x8;
+        pub const f___4__this: usize = 0x10;
+    }
+    pub mod t_osu_Game_Screens_OnlinePlay_Matchmaking_Queue_ScreenQueue___c__DisplayClass50_1 {
         pub const f___4__this: usize = 0x8;
         pub const f_connected: usize = 0x10;
     }
-    pub mod t_osu_Game_Screens_OnlinePlay_Matchmaking_Queue_ScreenQueue___c__DisplayClass53_0 {
-        pub const f___4__this: usize = 0x8;
-        pub const f_pools: usize = 0x10;
-        pub const f___9__1: usize = 0x18;
-    }
-    pub mod t_osu_Game_Screens_OnlinePlay_Matchmaking_Queue_ScreenQueue___c__DisplayClass54_0 {
+    pub mod t_osu_Game_Screens_OnlinePlay_Matchmaking_Queue_ScreenQueue___c__DisplayClass51_0 {
         pub const f___4__this: usize = 0x8;
         pub const f_status: usize = 0x10;
     }
-    pub mod t_osu_Game_Screens_OnlinePlay_Matchmaking_Queue_ScreenQueue___c__DisplayClass54_1 {
+    pub mod t_osu_Game_Screens_OnlinePlay_Matchmaking_Queue_ScreenQueue___c__DisplayClass51_1 {
         pub const f_cancellation: usize = 0x8;
         pub const f_CS___8__locals1: usize = 0x10;
     }
-    pub mod t_osu_Game_Screens_OnlinePlay_Matchmaking_Queue_ScreenQueue___c__DisplayClass54_2 {
+    pub mod t_osu_Game_Screens_OnlinePlay_Matchmaking_Queue_ScreenQueue___c__DisplayClass51_2 {
         pub const f_result: usize = 0x8;
         pub const f_CS___8__locals2: usize = 0x10;
     }
-    pub mod t_osu_Game_Screens_OnlinePlay_Matchmaking_Queue_ScreenQueue___c__DisplayClass56_0 {
+    pub mod t_osu_Game_Screens_OnlinePlay_Matchmaking_Queue_ScreenQueue___c__DisplayClass53_0 {
         pub const f_matches: usize = 0x8;
         pub const f___4__this: usize = 0x10;
     }
@@ -191069,6 +192112,131 @@ pub mod osu_Game_dll {
         pub const f_darkerColour: usize = 0x398;
         pub const f_lighterColour: usize = 0x3AC;
         pub const f_textColour: usize = 0x3C0;
+    }
+    pub mod t_osu_Game_Screens_OnlinePlay_Matchmaking_Queue_ScreenQueue_StatusBar {
+        pub const f__TransformDelay_k__BackingField: usize = 0x10;
+        pub const f__RemoveCompletedTransforms_k__BackingField: usize = 0x20;
+        pub const f_lastUpdateTransformsTime: usize = 0x18;
+        pub const f_targetGroupingTrackers: usize = 0x8;
+        pub const f__renderer_k__BackingField: usize = 0x28;
+        pub const f__IsDisposed_k__BackingField: usize = 0x140;
+        pub const f_unbindComplete: usize = 0x141;
+        pub const f_loadState: usize = 0x100;
+        pub const f__LoadThread_k__BackingField: usize = 0x30;
+        pub const f_LoadLock: usize = 0x38;
+        pub const f__ChildID_k__BackingField: usize = 0xE0;
+        pub const f__IsAlive_k__BackingField: usize = 0x142;
+        pub const f_depth: usize = 0x104;
+        pub const f_OnUpdate: usize = 0x40;
+        pub const f_OnLoadComplete: usize = 0x48;
+        pub const f_Invalidated: usize = 0x50;
+        pub const f_OnDispose: usize = 0x58;
+        pub const f_OnUnbindAllBindables: usize = 0x60;
+        pub const f_scheduler: usize = 0x68;
+        pub const f_x: usize = 0x108;
+        pub const f_y: usize = 0x10C;
+        pub const f_relativePositionAxes: usize = 0x110;
+        pub const f_width: usize = 0x114;
+        pub const f_height: usize = 0x118;
+        pub const f_relativeSizeAxes: usize = 0x11C;
+        pub const f_drawSizeBacking: usize = 0x70;
+        pub const f_bypassAutoSizeAxes: usize = 0x120;
+        pub const f_bypassAutoSizeAdditionalAxes: usize = 0x124;
+        pub const f_fillAspectRatio: usize = 0x128;
+        pub const f_fillMode: usize = 0x12C;
+        pub const f_rotation: usize = 0x130;
+        pub const f_origin: usize = 0x134;
+        pub const f_anchor: usize = 0x138;
+        pub const f_alpha: usize = 0x13C;
+        pub const f_alwaysPresent: usize = 0x143;
+        pub const f_customClock: usize = 0x78;
+        pub const f_clock: usize = 0x80;
+        pub const f_ProcessCustomClock: usize = 0x144;
+        pub const f_lifetimeStart: usize = 0xE8;
+        pub const f_lifetimeEnd: usize = 0xF0;
+        pub const f_LifetimeChanged: usize = 0x88;
+        pub const f_parent: usize = 0x90;
+        pub const f_proxy: usize = 0x98;
+        pub const f__IsMaskedAway_k__BackingField: usize = 0x145;
+        pub const f_maskingBacking: usize = 0xA0;
+        pub const f_screenSpaceDrawQuadBacking: usize = 0xA8;
+        pub const f_drawInfoBacking: usize = 0xB0;
+        pub const f_drawColourInfoBacking: usize = 0xB8;
+        pub const f_requiredParentSizeToFitBacking: usize = 0xC0;
+        pub const f_layoutList: usize = 0xC8;
+        pub const f__InvalidationID_k__BackingField: usize = 0xF8;
+        pub const f_drawNodes: usize = 0xD0;
+        pub const f__RequestsNonPositionalInput_k__BackingField: usize = 0x146;
+        pub const f__RequestsPositionalInput_k__BackingField: usize = 0x147;
+        pub const f_RequestsNonPositionalInputSubTree: usize = 0x148;
+        pub const f_RequestsPositionalInputSubTree: usize = 0x149;
+        pub const f__HasFocus_k__BackingField: usize = 0x14A;
+        pub const f__IsHovered_k__BackingField: usize = 0x14B;
+        pub const f__IsDragged_k__BackingField: usize = 0x14C;
+        pub const f_Name: usize = 0xD8;
+        pub const f_lastMaskingBounds: usize = 0x150;
+        pub const f_margin: usize = 0x164;
+        pub const f_scale: usize = 0x174;
+        pub const f_shear: usize = 0x17C;
+        pub const f_customOrigin: usize = 0x184;
+        pub const f_customRelativeAnchorPosition: usize = 0x18C;
+        pub const f_colour: usize = 0x194;
+        pub const f_blending: usize = 0x1D8;
+        pub const f_invalidationList: usize = 0x1F0;
+        pub const f__Dependencies_k__BackingField: usize = 0x200;
+        pub const f_disposalCancellationSource: usize = 0x208;
+        pub const f_loadingComponents: usize = 0x210;
+        pub const f_ChildBecameAlive: usize = 0x218;
+        pub const f_ChildDied: usize = 0x220;
+        pub const f_ChildDepthChanged: usize = 0x228;
+        pub const f_internalChildren: usize = 0x230;
+        pub const f_aliveInternalChildren: usize = 0x238;
+        pub const f_currentChildID: usize = 0x268;
+        pub const f_schedulerAfterChildren: usize = 0x240;
+        pub const f_childMaskingBoundsBacking: usize = 0x248;
+        pub const f_hasCustomDrawNode: usize = 0x28C;
+        pub const f__Shader_k__BackingField: usize = 0x250;
+        pub const f_forceLocalVertexBatch: usize = 0x28D;
+        pub const f_masking: usize = 0x28E;
+        pub const f_maskingSmoothness: usize = 0x270;
+        pub const f_cornerRadius: usize = 0x274;
+        pub const f_cornerExponent: usize = 0x278;
+        pub const f_borderThickness: usize = 0x27C;
+        pub const f_autoSizeAxes: usize = 0x280;
+        pub const f__AutoSizeDuration_k__BackingField: usize = 0x284;
+        pub const f__AutoSizeEasing_k__BackingField: usize = 0x288;
+        pub const f_OnAutoSize: usize = 0x258;
+        pub const f_childrenSizeDependencies: usize = 0x260;
+        pub const f_isComputingChildrenSizeDependencies: usize = 0x28F;
+        pub const f_borderColour: usize = 0x290;
+        pub const f_edgeEffect: usize = 0x2D4;
+        pub const f_padding: usize = 0x2FC;
+        pub const f_relativeChildSize: usize = 0x30C;
+        pub const f_relativeChildOffset: usize = 0x314;
+        pub const f_enumeratorVersion: usize = 0x330;
+        pub const f_internalChildrenAsT: usize = 0x320;
+        pub const f_aliveInternalChildrenAsT: usize = 0x328;
+        pub const f_State: usize = 0x338;
+        pub const f_didInitialHide: usize = 0x340;
+        pub const f_currentState: usize = 0x348;
+        pub const f_animationProgress: usize = 0x350;
+        pub const f_lineLeft: usize = 0x358;
+        pub const f_lineRight: usize = 0x360;
+        pub const f_lineMiddleThin: usize = 0x368;
+        pub const f_lineMiddleThick: usize = 0x370;
+        pub const f_background: usize = 0x378;
+        pub const f_topText: usize = 0x380;
+        pub const f_bottomText: usize = 0x388;
+        pub const f_queueTimerDelegate: usize = 0x390;
+        pub const f_layout: usize = 0x398;
+        pub const f__queueController_k__BackingField: usize = 0x3A0;
+        pub const f_lineMiddleThinWidth: usize = 0x3A8;
+        pub const f_lineSideWidth: usize = 0x3AC;
+        pub const f_lineSideProgressStart: usize = 0x3B0;
+    }
+    pub mod t_osu_Game_Screens_OnlinePlay_Matchmaking_Queue_ScreenQueue_StatusBar___c__DisplayClass21_0 {
+        pub const f_sprite: usize = 0x8;
+        pub const f_value: usize = 0x10;
     }
     pub mod t_osu_Game_Screens_OnlinePlay_Matchmaking_RankedPlay_Card_CardDetailsOverlayContainer {
         pub const f__TransformDelay_k__BackingField: usize = 0x10;
@@ -193405,12 +194573,14 @@ pub mod osu_Game_dll {
         pub const f_relativeChildOffset: usize = 0x314;
         pub const f_globalTrackFadeDelegate: usize = 0x320;
         pub const f_bgm: usize = 0x328;
-        pub const f_shouldBePlaying: usize = 0x348;
+        pub const f_shouldBePlaying: usize = 0x358;
         pub const f_isPlayingPreview: usize = 0x330;
-        pub const f__musicController_k__BackingField: usize = 0x338;
-        pub const f__previewTrackManager_k__BackingField: usize = 0x340;
+        pub const f_volumeBindable: usize = 0x338;
+        pub const f_lowPassFilter: usize = 0x340;
+        pub const f__musicController_k__BackingField: usize = 0x348;
+        pub const f__previewTrackManager_k__BackingField: usize = 0x350;
     }
-    pub mod t_osu_Game_Screens_OnlinePlay_Matchmaking_RankedPlay_Components_BackgroundMusicManager___c__DisplayClass18_0 {
+    pub mod t_osu_Game_Screens_OnlinePlay_Matchmaking_RankedPlay_Components_BackgroundMusicManager___c__DisplayClass24_0 {
         pub const f___4__this: usize = 0x8;
         pub const f_globalTrack: usize = 0x10;
     }
@@ -193521,6 +194691,213 @@ pub mod osu_Game_dll {
     }
     pub mod t_osu_Game_Screens_OnlinePlay_Matchmaking_RankedPlay_Components_CardFlow___c__DisplayClass2_0 {
         pub const f_item: usize = 0x8;
+    }
+    pub mod t_osu_Game_Screens_OnlinePlay_Matchmaking_RankedPlay_Components_CompactDivisionBadge {
+        pub const f__TransformDelay_k__BackingField: usize = 0x10;
+        pub const f__RemoveCompletedTransforms_k__BackingField: usize = 0x20;
+        pub const f_lastUpdateTransformsTime: usize = 0x18;
+        pub const f_targetGroupingTrackers: usize = 0x8;
+        pub const f__renderer_k__BackingField: usize = 0x28;
+        pub const f__IsDisposed_k__BackingField: usize = 0x140;
+        pub const f_unbindComplete: usize = 0x141;
+        pub const f_loadState: usize = 0x100;
+        pub const f__LoadThread_k__BackingField: usize = 0x30;
+        pub const f_LoadLock: usize = 0x38;
+        pub const f__ChildID_k__BackingField: usize = 0xE0;
+        pub const f__IsAlive_k__BackingField: usize = 0x142;
+        pub const f_depth: usize = 0x104;
+        pub const f_OnUpdate: usize = 0x40;
+        pub const f_OnLoadComplete: usize = 0x48;
+        pub const f_Invalidated: usize = 0x50;
+        pub const f_OnDispose: usize = 0x58;
+        pub const f_OnUnbindAllBindables: usize = 0x60;
+        pub const f_scheduler: usize = 0x68;
+        pub const f_x: usize = 0x108;
+        pub const f_y: usize = 0x10C;
+        pub const f_relativePositionAxes: usize = 0x110;
+        pub const f_width: usize = 0x114;
+        pub const f_height: usize = 0x118;
+        pub const f_relativeSizeAxes: usize = 0x11C;
+        pub const f_drawSizeBacking: usize = 0x70;
+        pub const f_bypassAutoSizeAxes: usize = 0x120;
+        pub const f_bypassAutoSizeAdditionalAxes: usize = 0x124;
+        pub const f_fillAspectRatio: usize = 0x128;
+        pub const f_fillMode: usize = 0x12C;
+        pub const f_rotation: usize = 0x130;
+        pub const f_origin: usize = 0x134;
+        pub const f_anchor: usize = 0x138;
+        pub const f_alpha: usize = 0x13C;
+        pub const f_alwaysPresent: usize = 0x143;
+        pub const f_customClock: usize = 0x78;
+        pub const f_clock: usize = 0x80;
+        pub const f_ProcessCustomClock: usize = 0x144;
+        pub const f_lifetimeStart: usize = 0xE8;
+        pub const f_lifetimeEnd: usize = 0xF0;
+        pub const f_LifetimeChanged: usize = 0x88;
+        pub const f_parent: usize = 0x90;
+        pub const f_proxy: usize = 0x98;
+        pub const f__IsMaskedAway_k__BackingField: usize = 0x145;
+        pub const f_maskingBacking: usize = 0xA0;
+        pub const f_screenSpaceDrawQuadBacking: usize = 0xA8;
+        pub const f_drawInfoBacking: usize = 0xB0;
+        pub const f_drawColourInfoBacking: usize = 0xB8;
+        pub const f_requiredParentSizeToFitBacking: usize = 0xC0;
+        pub const f_layoutList: usize = 0xC8;
+        pub const f__InvalidationID_k__BackingField: usize = 0xF8;
+        pub const f_drawNodes: usize = 0xD0;
+        pub const f__RequestsNonPositionalInput_k__BackingField: usize = 0x146;
+        pub const f__RequestsPositionalInput_k__BackingField: usize = 0x147;
+        pub const f_RequestsNonPositionalInputSubTree: usize = 0x148;
+        pub const f_RequestsPositionalInputSubTree: usize = 0x149;
+        pub const f__HasFocus_k__BackingField: usize = 0x14A;
+        pub const f__IsHovered_k__BackingField: usize = 0x14B;
+        pub const f__IsDragged_k__BackingField: usize = 0x14C;
+        pub const f_Name: usize = 0xD8;
+        pub const f_lastMaskingBounds: usize = 0x150;
+        pub const f_margin: usize = 0x164;
+        pub const f_scale: usize = 0x174;
+        pub const f_shear: usize = 0x17C;
+        pub const f_customOrigin: usize = 0x184;
+        pub const f_customRelativeAnchorPosition: usize = 0x18C;
+        pub const f_colour: usize = 0x194;
+        pub const f_blending: usize = 0x1D8;
+        pub const f_invalidationList: usize = 0x1F0;
+        pub const f__Dependencies_k__BackingField: usize = 0x200;
+        pub const f_disposalCancellationSource: usize = 0x208;
+        pub const f_loadingComponents: usize = 0x210;
+        pub const f_ChildBecameAlive: usize = 0x218;
+        pub const f_ChildDied: usize = 0x220;
+        pub const f_ChildDepthChanged: usize = 0x228;
+        pub const f_internalChildren: usize = 0x230;
+        pub const f_aliveInternalChildren: usize = 0x238;
+        pub const f_currentChildID: usize = 0x268;
+        pub const f_schedulerAfterChildren: usize = 0x240;
+        pub const f_childMaskingBoundsBacking: usize = 0x248;
+        pub const f_hasCustomDrawNode: usize = 0x28C;
+        pub const f__Shader_k__BackingField: usize = 0x250;
+        pub const f_forceLocalVertexBatch: usize = 0x28D;
+        pub const f_masking: usize = 0x28E;
+        pub const f_maskingSmoothness: usize = 0x270;
+        pub const f_cornerRadius: usize = 0x274;
+        pub const f_cornerExponent: usize = 0x278;
+        pub const f_borderThickness: usize = 0x27C;
+        pub const f_autoSizeAxes: usize = 0x280;
+        pub const f__AutoSizeDuration_k__BackingField: usize = 0x284;
+        pub const f__AutoSizeEasing_k__BackingField: usize = 0x288;
+        pub const f_OnAutoSize: usize = 0x258;
+        pub const f_childrenSizeDependencies: usize = 0x260;
+        pub const f_isComputingChildrenSizeDependencies: usize = 0x28F;
+        pub const f_borderColour: usize = 0x290;
+        pub const f_edgeEffect: usize = 0x2D4;
+        pub const f_padding: usize = 0x2FC;
+        pub const f_relativeChildSize: usize = 0x30C;
+        pub const f_relativeChildOffset: usize = 0x314;
+        pub const f_division: usize = 0x320;
+        pub const f_rank: usize = 0x328;
+    }
+    pub mod t_osu_Game_Screens_OnlinePlay_Matchmaking_RankedPlay_Components_DivisionBadge {
+        pub const f__TransformDelay_k__BackingField: usize = 0x10;
+        pub const f__RemoveCompletedTransforms_k__BackingField: usize = 0x20;
+        pub const f_lastUpdateTransformsTime: usize = 0x18;
+        pub const f_targetGroupingTrackers: usize = 0x8;
+        pub const f__renderer_k__BackingField: usize = 0x28;
+        pub const f__IsDisposed_k__BackingField: usize = 0x140;
+        pub const f_unbindComplete: usize = 0x141;
+        pub const f_loadState: usize = 0x100;
+        pub const f__LoadThread_k__BackingField: usize = 0x30;
+        pub const f_LoadLock: usize = 0x38;
+        pub const f__ChildID_k__BackingField: usize = 0xE0;
+        pub const f__IsAlive_k__BackingField: usize = 0x142;
+        pub const f_depth: usize = 0x104;
+        pub const f_OnUpdate: usize = 0x40;
+        pub const f_OnLoadComplete: usize = 0x48;
+        pub const f_Invalidated: usize = 0x50;
+        pub const f_OnDispose: usize = 0x58;
+        pub const f_OnUnbindAllBindables: usize = 0x60;
+        pub const f_scheduler: usize = 0x68;
+        pub const f_x: usize = 0x108;
+        pub const f_y: usize = 0x10C;
+        pub const f_relativePositionAxes: usize = 0x110;
+        pub const f_width: usize = 0x114;
+        pub const f_height: usize = 0x118;
+        pub const f_relativeSizeAxes: usize = 0x11C;
+        pub const f_drawSizeBacking: usize = 0x70;
+        pub const f_bypassAutoSizeAxes: usize = 0x120;
+        pub const f_bypassAutoSizeAdditionalAxes: usize = 0x124;
+        pub const f_fillAspectRatio: usize = 0x128;
+        pub const f_fillMode: usize = 0x12C;
+        pub const f_rotation: usize = 0x130;
+        pub const f_origin: usize = 0x134;
+        pub const f_anchor: usize = 0x138;
+        pub const f_alpha: usize = 0x13C;
+        pub const f_alwaysPresent: usize = 0x143;
+        pub const f_customClock: usize = 0x78;
+        pub const f_clock: usize = 0x80;
+        pub const f_ProcessCustomClock: usize = 0x144;
+        pub const f_lifetimeStart: usize = 0xE8;
+        pub const f_lifetimeEnd: usize = 0xF0;
+        pub const f_LifetimeChanged: usize = 0x88;
+        pub const f_parent: usize = 0x90;
+        pub const f_proxy: usize = 0x98;
+        pub const f__IsMaskedAway_k__BackingField: usize = 0x145;
+        pub const f_maskingBacking: usize = 0xA0;
+        pub const f_screenSpaceDrawQuadBacking: usize = 0xA8;
+        pub const f_drawInfoBacking: usize = 0xB0;
+        pub const f_drawColourInfoBacking: usize = 0xB8;
+        pub const f_requiredParentSizeToFitBacking: usize = 0xC0;
+        pub const f_layoutList: usize = 0xC8;
+        pub const f__InvalidationID_k__BackingField: usize = 0xF8;
+        pub const f_drawNodes: usize = 0xD0;
+        pub const f__RequestsNonPositionalInput_k__BackingField: usize = 0x146;
+        pub const f__RequestsPositionalInput_k__BackingField: usize = 0x147;
+        pub const f_RequestsNonPositionalInputSubTree: usize = 0x148;
+        pub const f_RequestsPositionalInputSubTree: usize = 0x149;
+        pub const f__HasFocus_k__BackingField: usize = 0x14A;
+        pub const f__IsHovered_k__BackingField: usize = 0x14B;
+        pub const f__IsDragged_k__BackingField: usize = 0x14C;
+        pub const f_Name: usize = 0xD8;
+        pub const f_lastMaskingBounds: usize = 0x150;
+        pub const f_margin: usize = 0x164;
+        pub const f_scale: usize = 0x174;
+        pub const f_shear: usize = 0x17C;
+        pub const f_customOrigin: usize = 0x184;
+        pub const f_customRelativeAnchorPosition: usize = 0x18C;
+        pub const f_colour: usize = 0x194;
+        pub const f_blending: usize = 0x1D8;
+        pub const f_invalidationList: usize = 0x1F0;
+        pub const f__Dependencies_k__BackingField: usize = 0x200;
+        pub const f_disposalCancellationSource: usize = 0x208;
+        pub const f_loadingComponents: usize = 0x210;
+        pub const f_ChildBecameAlive: usize = 0x218;
+        pub const f_ChildDied: usize = 0x220;
+        pub const f_ChildDepthChanged: usize = 0x228;
+        pub const f_internalChildren: usize = 0x230;
+        pub const f_aliveInternalChildren: usize = 0x238;
+        pub const f_currentChildID: usize = 0x268;
+        pub const f_schedulerAfterChildren: usize = 0x240;
+        pub const f_childMaskingBoundsBacking: usize = 0x248;
+        pub const f_hasCustomDrawNode: usize = 0x28C;
+        pub const f__Shader_k__BackingField: usize = 0x250;
+        pub const f_forceLocalVertexBatch: usize = 0x28D;
+        pub const f_masking: usize = 0x28E;
+        pub const f_maskingSmoothness: usize = 0x270;
+        pub const f_cornerRadius: usize = 0x274;
+        pub const f_cornerExponent: usize = 0x278;
+        pub const f_borderThickness: usize = 0x27C;
+        pub const f_autoSizeAxes: usize = 0x280;
+        pub const f__AutoSizeDuration_k__BackingField: usize = 0x284;
+        pub const f__AutoSizeEasing_k__BackingField: usize = 0x288;
+        pub const f_OnAutoSize: usize = 0x258;
+        pub const f_childrenSizeDependencies: usize = 0x260;
+        pub const f_isComputingChildrenSizeDependencies: usize = 0x28F;
+        pub const f_borderColour: usize = 0x290;
+        pub const f_edgeEffect: usize = 0x2D4;
+        pub const f_padding: usize = 0x2FC;
+        pub const f_relativeChildSize: usize = 0x30C;
+        pub const f_relativeChildOffset: usize = 0x314;
+        pub const f_division: usize = 0x320;
+        pub const f_ruleset: usize = 0x328;
+        pub const f_rank: usize = 0x330;
     }
     pub mod t_osu_Game_Screens_OnlinePlay_Matchmaking_RankedPlay_Components_RankedPlayChatDisplay {
         pub const f__TransformDelay_k__BackingField: usize = 0x10;
@@ -195050,19 +196427,27 @@ pub mod osu_Game_dll {
         pub const f_StageDisplay: usize = 0x360;
         pub const f__ExitRequested_k__BackingField: usize = 0x368;
         pub const f__matchInfo_k__BackingField: usize = 0x370;
-        pub const f_titleText: usize = 0x378;
-        pub const f_titleSeparator: usize = 0x380;
-        pub const f_localRatingText: usize = 0x388;
-        pub const f_opponentRatingText: usize = 0x390;
-        pub const f_winSample: usize = 0x398;
-        pub const f_loseSample: usize = 0x3A0;
-        pub const f_drawSample: usize = 0x3A8;
+        pub const f__backgroundMusic_k__BackingField: usize = 0x378;
+        pub const f_titleText: usize = 0x380;
+        pub const f_titleSeparator: usize = 0x388;
+        pub const f_localRatingText: usize = 0x390;
+        pub const f_opponentRatingText: usize = 0x398;
+        pub const f_winSample: usize = 0x3A0;
+        pub const f_loseSample: usize = 0x3A8;
+        pub const f_quitButton: usize = 0x3B0;
+        pub const f_playAgainButton: usize = 0x3B8;
+        pub const f_localRatingContainer: usize = 0x3C0;
+        pub const f_opponentRatingContainer: usize = 0x3C8;
     }
-    pub mod t_osu_Game_Screens_OnlinePlay_Matchmaking_RankedPlay_EndedScreen___c__DisplayClass17_0 {
+    pub mod t_osu_Game_Screens_OnlinePlay_Matchmaking_RankedPlay_EndedScreen___c__DisplayClass24_0 {
         pub const f___4__this: usize = 0x8;
         pub const f_localUser: usize = 0x10;
         pub const f_colours: usize = 0x18;
         pub const f_otherUser: usize = 0x20;
+    }
+    pub mod t_osu_Game_Screens_OnlinePlay_Matchmaking_RankedPlay_EndedScreen___c__DisplayClass25_0 {
+        pub const f___4__this: usize = 0x8;
+        pub const f_pieces: usize = 0x10;
     }
     pub mod t_osu_Game_Screens_OnlinePlay_Matchmaking_RankedPlay_GameplayScreen {
         pub const f__TransformDelay_k__BackingField: usize = 0x10;
@@ -198622,7 +200007,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -198667,11 +200052,11 @@ pub mod osu_Game_dll {
         pub const f_exitConfirmed: usize = 0x480;
         pub const f_retryRequested: usize = 0x481;
     }
-    pub mod t_osu_Game_Screens_OnlinePlay_Matchmaking_RankedPlay_RankedPlayScreen___c__DisplayClass67_0 {
+    pub mod t_osu_Game_Screens_OnlinePlay_Matchmaking_RankedPlay_RankedPlayScreen___c__DisplayClass65_0 {
         pub const f___4__this: usize = 0x8;
         pub const f_localUserId: usize = 0x10;
     }
-    pub mod t_osu_Game_Screens_OnlinePlay_Matchmaking_RankedPlay_RankedPlayScreen___c__DisplayClass68_0 {
+    pub mod t_osu_Game_Screens_OnlinePlay_Matchmaking_RankedPlay_RankedPlayScreen___c__DisplayClass66_0 {
         pub const f_previousScreen: usize = 0x8;
         pub const f_screen: usize = 0x10;
         pub const f___4__this: usize = 0x18;
@@ -199156,40 +200541,45 @@ pub mod osu_Game_dll {
         pub const f_sampleContainer: usize = 0x400;
         pub const f_resultsAppearSample: usize = 0x408;
         pub const f_dmgFlySample: usize = 0x410;
-        pub const f_dmgHitSample: usize = 0x418;
-        pub const f_damageMultiplierSample: usize = 0x420;
-        pub const f_damageMultiplierUpSample: usize = 0x428;
-        pub const f_damageMultiplierDownSample: usize = 0x430;
-        pub const f_hpDownSample: usize = 0x438;
-        pub const f_playerAppearSample: usize = 0x440;
-        pub const f_pseudoScoreCounterSample: usize = 0x448;
-        pub const f_scoreTickSample: usize = 0x450;
-        pub const f_gradePassSample: usize = 0x458;
-        pub const f_gradePassSsSample: usize = 0x460;
-        pub const f_gradeFailSample: usize = 0x468;
-        pub const f_gradeFailDSample: usize = 0x470;
-        pub const f_playerScoreTickChannel: usize = 0x478;
-        pub const f_opponentScoreTickChannel: usize = 0x480;
-        pub const f_playerScoreTickPitch: usize = 0x488;
-        pub const f_opponentScoreTickPitch: usize = 0x490;
+        pub const f_dmgHitLowSample: usize = 0x418;
+        pub const f_dmgHitMediumSample: usize = 0x420;
+        pub const f_dmgHitHighSample: usize = 0x428;
+        pub const f_dmgLastHitSample: usize = 0x430;
+        pub const f_dmg1HpHitSample: usize = 0x438;
+        pub const f_dmgLastStandSample: usize = 0x440;
+        pub const f_damageMultiplierSample: usize = 0x448;
+        pub const f_damageMultiplierUpSample: usize = 0x450;
+        pub const f_damageMultiplierDownSample: usize = 0x458;
+        pub const f_hpDownSample: usize = 0x460;
+        pub const f_playerAppearSample: usize = 0x468;
+        pub const f_pseudoScoreCounterSample: usize = 0x470;
+        pub const f_scoreTickSample: usize = 0x478;
+        pub const f_gradePassSample: usize = 0x480;
+        pub const f_gradePassSsSample: usize = 0x488;
+        pub const f_gradeFailSample: usize = 0x490;
+        pub const f_gradeFailDSample: usize = 0x498;
+        pub const f_playerScoreTickChannel: usize = 0x4A0;
+        pub const f_opponentScoreTickChannel: usize = 0x4A8;
+        pub const f_playerScoreTickPitch: usize = 0x4B0;
+        pub const f_opponentScoreTickPitch: usize = 0x4B8;
     }
-    pub mod t_osu_Game_Screens_OnlinePlay_Matchmaking_RankedPlay_ResultsScreen_MainPanel___c__DisplayClass75_0 {
+    pub mod t_osu_Game_Screens_OnlinePlay_Matchmaking_RankedPlay_ResultsScreen_MainPanel___c__DisplayClass80_0 {
         pub const f___4__this: usize = 0x8;
         pub const f_loserPanDirection: usize = 0x18;
         pub const f___9__11: usize = 0x10;
     }
-    pub mod t_osu_Game_Screens_OnlinePlay_Matchmaking_RankedPlay_ResultsScreen_MainPanel___c__DisplayClass75_1 {
+    pub mod t_osu_Game_Screens_OnlinePlay_Matchmaking_RankedPlay_ResultsScreen_MainPanel___c__DisplayClass80_1 {
         pub const f_playerScorePercent: usize = 0x18;
         pub const f_opponentScorePercent: usize = 0x1C;
         pub const f_CS___8__locals1: usize = 0x8;
         pub const f___9__4: usize = 0x10;
     }
-    pub mod t_osu_Game_Screens_OnlinePlay_Matchmaking_RankedPlay_ResultsScreen_MainPanel___c__DisplayClass75_2 {
+    pub mod t_osu_Game_Screens_OnlinePlay_Matchmaking_RankedPlay_ResultsScreen_MainPanel___c__DisplayClass80_2 {
         pub const f_pitch: usize = 0x10;
         pub const f_CS___8__locals2: usize = 0x8;
         pub const f_breakdown: usize = 0x18;
     }
-    pub mod t_osu_Game_Screens_OnlinePlay_Matchmaking_RankedPlay_ResultsScreen_MainPanel___c__DisplayClass75_3 {
+    pub mod t_osu_Game_Screens_OnlinePlay_Matchmaking_RankedPlay_ResultsScreen_MainPanel___c__DisplayClass80_3 {
         pub const f_userDisplay: usize = 0x8;
         pub const f_CS___8__locals3: usize = 0x10;
         pub const f_screenSpacePosition: usize = 0x18;
@@ -201422,21 +202812,22 @@ pub mod osu_Game_dll {
         pub const f__client_k__BackingField: usize = 0x330;
         pub const f_button: usize = 0x338;
         pub const f_operationInProgress: usize = 0x340;
-        pub const f__beatmapLookupCache_k__BackingField: usize = 0x348;
-        pub const f__beatmapDownloader_k__BackingField: usize = 0x350;
-        pub const f__beatmaps_k__BackingField: usize = 0x358;
-        pub const f_automaticallyDownload: usize = 0x360;
-        pub const f_downloadCheckCancellation: usize = 0x368;
-        pub const f_lastDownloadCheckedBeatmapId: usize = 0x370;
+        pub const f_preferNoVideo: usize = 0x348;
+        pub const f__beatmapLookupCache_k__BackingField: usize = 0x350;
+        pub const f__beatmapDownloader_k__BackingField: usize = 0x358;
+        pub const f__beatmaps_k__BackingField: usize = 0x360;
+        pub const f_automaticallyDownload: usize = 0x368;
+        pub const f_downloadCheckCancellation: usize = 0x370;
+        pub const f_lastDownloadCheckedBeatmapId: usize = 0x378;
     }
     pub mod t_osu_Game_Screens_OnlinePlay_Multiplayer_Match_MultiplayerSpectateButton___c__DisplayClass15_0 {
         pub const f_clickOperation: usize = 0x8;
     }
-    pub mod t_osu_Game_Screens_OnlinePlay_Multiplayer_Match_MultiplayerSpectateButton___c__DisplayClass35_0 {
+    pub mod t_osu_Game_Screens_OnlinePlay_Multiplayer_Match_MultiplayerSpectateButton___c__DisplayClass36_0 {
         pub const f___4__this: usize = 0x8;
         pub const f_item: usize = 0x10;
     }
-    pub mod t_osu_Game_Screens_OnlinePlay_Multiplayer_Match_MultiplayerSpectateButton___c__DisplayClass35_1 {
+    pub mod t_osu_Game_Screens_OnlinePlay_Multiplayer_Match_MultiplayerSpectateButton___c__DisplayClass36_1 {
         pub const f_resolved: usize = 0x8;
         pub const f_CS___8__locals1: usize = 0x10;
     }
@@ -202672,7 +204063,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -202914,7 +204305,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -203069,7 +204460,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -203242,7 +204633,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -203433,7 +204824,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -203714,7 +205105,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -203902,7 +205293,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -204288,7 +205679,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -205017,7 +206408,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -206095,7 +207486,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -206267,7 +207658,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -206429,7 +207820,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -206571,7 +207962,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -207533,7 +208924,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -207709,7 +209100,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -207955,7 +209346,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -208331,6 +209722,8 @@ pub mod osu_Game_dll {
         pub const f_darkerColour: usize = 0x398;
         pub const f_lighterColour: usize = 0x3AC;
         pub const f_textColour: usize = 0x3C0;
+        pub const f_text_1: usize = 0x3D8;
+        pub const f_icon: usize = 0x3E0;
     }
     pub mod t_osu_Game_Screens_OnlinePlay_Playlists_ClosePlaylistDialog {
         pub const f__TransformDelay_k__BackingField: usize = 0x10;
@@ -208675,7 +210068,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -208949,7 +210342,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -209100,7 +210493,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -209251,7 +210644,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -209490,7 +210883,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -209641,7 +211034,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -210748,7 +212141,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -211033,7 +212426,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -211315,7 +212708,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -211485,7 +212878,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -211501,7 +212894,7 @@ pub mod osu_Game_dll {
         pub const f_globalMusicControlStateAtSuspend: usize = 0x3A0;
         pub const f_modTrackAdjustmentStateAtSuspend: usize = 0x3A2;
     }
-    pub mod t_osu_Game_Screens_OsuScreen___c__DisplayClass93_0 {
+    pub mod t_osu_Game_Screens_OsuScreen___c__DisplayClass89_0 {
         pub const f___4__this: usize = 0x8;
         pub const f_isResuming: usize = 0x10;
     }
@@ -214278,9 +215671,10 @@ pub mod osu_Game_dll {
         pub const f_enumeratorVersion: usize = 0x330;
         pub const f_internalChildrenAsT: usize = 0x320;
         pub const f_aliveInternalChildrenAsT: usize = 0x328;
+        pub const f_requireAltPressed: usize = 0x340;
         pub const f__volumeOverlay_k__BackingField: usize = 0x338;
-        pub const f_mouseWheelDisabled: usize = 0x340;
-        pub const f__gameplayClock_k__BackingField: usize = 0x348;
+        pub const f_mouseWheelDisabled: usize = 0x348;
+        pub const f__gameplayClock_k__BackingField: usize = 0x350;
     }
     pub mod t_osu_Game_Screens_Play_GameplayState {
         pub const f_Beatmap: usize = 0x8;
@@ -224873,7 +226267,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -225068,7 +226462,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -225133,6 +226527,10 @@ pub mod osu_Game_dll {
         pub const f___4__this: usize = 0x8;
         pub const f_logo: usize = 0x10;
         pub const f_resuming: usize = 0x18;
+    }
+    pub mod t_osu_Game_Screens_Play_PlayerLoader___c__DisplayClass127_0 {
+        pub const f___4__this: usize = 0x8;
+        pub const f_originalFooterContent: usize = 0x10;
     }
     pub mod t_osu_Game_Screens_Play_PlayerLoader___c__DisplayClass129_0 {
         pub const f_consumedPlayer: usize = 0x8;
@@ -225618,7 +227016,6 @@ pub mod osu_Game_dll {
         pub const f_title: usize = 0x378;
         pub const f_lastMouseInBounds: usize = 0x380;
         pub const f__referenceScore_k__BackingField: usize = 0x388;
-        pub const f_beatmapHitsoundsToggle: usize = 0x390;
     }
     pub mod t_osu_Game_Screens_Play_PlayerSettings_BeatmapOffsetControl {
         pub const f__TransformDelay_k__BackingField: usize = 0x10;
@@ -227456,7 +228853,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -227636,7 +229033,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -227909,7 +229306,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -228279,7 +229676,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -228949,7 +230346,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -229125,7 +230522,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -229297,7 +230694,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -229336,21 +230733,22 @@ pub mod osu_Game_dll {
         pub const f_immediateSpectatorGameplayState: usize = 0x450;
         pub const f_beatmapFetchCallback: usize = 0x458;
         pub const f_beatmap: usize = 0x460;
-        pub const f_scheduledStart: usize = 0x468;
-    }
-    pub mod t_osu_Game_Screens_Play_SoloSpectatorScreen___c__DisplayClass27_0 {
-        pub const f___4__this: usize = 0x8;
-        pub const f_spectatorState: usize = 0x10;
+        pub const f_preferNoVideo: usize = 0x468;
+        pub const f_scheduledStart: usize = 0x470;
     }
     pub mod t_osu_Game_Screens_Play_SoloSpectatorScreen___c__DisplayClass28_0 {
         pub const f___4__this: usize = 0x8;
-        pub const f_spectatorGameplayState: usize = 0x10;
+        pub const f_spectatorState: usize = 0x10;
     }
-    pub mod t_osu_Game_Screens_Play_SoloSpectatorScreen___c__DisplayClass34_0 {
+    pub mod t_osu_Game_Screens_Play_SoloSpectatorScreen___c__DisplayClass29_0 {
         pub const f___4__this: usize = 0x8;
         pub const f_spectatorGameplayState: usize = 0x10;
     }
     pub mod t_osu_Game_Screens_Play_SoloSpectatorScreen___c__DisplayClass35_0 {
+        pub const f___4__this: usize = 0x8;
+        pub const f_spectatorGameplayState: usize = 0x10;
+    }
+    pub mod t_osu_Game_Screens_Play_SoloSpectatorScreen___c__DisplayClass36_0 {
         pub const f_t: usize = 0x8;
         pub const f___4__this: usize = 0x10;
     }
@@ -229458,7 +230856,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -229627,7 +231025,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -229789,7 +231187,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -230154,7 +231552,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -233079,7 +234477,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -234068,7 +235466,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -234428,13 +235826,13 @@ pub mod osu_Game_dll {
         pub const f_relativeChildOffset: usize = 0x314;
         pub const f_values: usize = 0x320;
         pub const f_maxValue: usize = 0x340;
-        pub const f_isCentre: usize = 0x34C;
-        pub const f_totalValue: usize = 0x344;
-        pub const f_offsetAdjustment: usize = 0x348;
+        pub const f_isCentre: usize = 0x348;
+        pub const f_offsetAdjustment: usize = 0x344;
         pub const f_boxOriginals: usize = 0x328;
         pub const f_boxAdjustment: usize = 0x330;
+        pub const f_hasHitOffset: usize = 0x349;
         pub const f__colours_k__BackingField: usize = 0x338;
-        pub const f_lastDrawHeight: usize = 0x350;
+        pub const f_lastDrawHeight: usize = 0x34C;
     }
     pub mod t_osu_Game_Screens_Ranking_Statistics_PerformanceBreakdownChart {
         pub const f__TransformDelay_k__BackingField: usize = 0x10;
@@ -236427,11 +237825,12 @@ pub mod osu_Game_dll {
         pub const f__relevantTagsById_k__BackingField: usize = 0x348;
         pub const f_apiBeatmap: usize = 0x350;
         pub const f_addNewTagUserTag: usize = 0x358;
-        pub const f__Writable_k__BackingField: usize = 0x370;
-        pub const f_inputManager: usize = 0x360;
-        pub const f__api_k__BackingField: usize = 0x368;
+        pub const f__Writable_k__BackingField: usize = 0x378;
+        pub const f__Filter_k__BackingField: usize = 0x360;
+        pub const f_inputManager: usize = 0x368;
+        pub const f__api_k__BackingField: usize = 0x370;
     }
-    pub mod t_osu_Game_Screens_Ranking_UserTagControl___c__DisplayClass29_0 {
+    pub mod t_osu_Game_Screens_Ranking_UserTagControl___c__DisplayClass33_0 {
         pub const f_tag: usize = 0x8;
         pub const f___4__this: usize = 0x10;
     }
@@ -237171,6 +238570,3006 @@ pub mod osu_Game_dll {
         pub const f_text: usize = 0x320;
         pub const f_voteCount: usize = 0x328;
     }
+    pub mod t_osu_Game_Screens_RankingV2_Argon_ArgonBeatmapInfoPanel {
+        pub const f__TransformDelay_k__BackingField: usize = 0x10;
+        pub const f__RemoveCompletedTransforms_k__BackingField: usize = 0x20;
+        pub const f_lastUpdateTransformsTime: usize = 0x18;
+        pub const f_targetGroupingTrackers: usize = 0x8;
+        pub const f__renderer_k__BackingField: usize = 0x28;
+        pub const f__IsDisposed_k__BackingField: usize = 0x140;
+        pub const f_unbindComplete: usize = 0x141;
+        pub const f_loadState: usize = 0x100;
+        pub const f__LoadThread_k__BackingField: usize = 0x30;
+        pub const f_LoadLock: usize = 0x38;
+        pub const f__ChildID_k__BackingField: usize = 0xE0;
+        pub const f__IsAlive_k__BackingField: usize = 0x142;
+        pub const f_depth: usize = 0x104;
+        pub const f_OnUpdate: usize = 0x40;
+        pub const f_OnLoadComplete: usize = 0x48;
+        pub const f_Invalidated: usize = 0x50;
+        pub const f_OnDispose: usize = 0x58;
+        pub const f_OnUnbindAllBindables: usize = 0x60;
+        pub const f_scheduler: usize = 0x68;
+        pub const f_x: usize = 0x108;
+        pub const f_y: usize = 0x10C;
+        pub const f_relativePositionAxes: usize = 0x110;
+        pub const f_width: usize = 0x114;
+        pub const f_height: usize = 0x118;
+        pub const f_relativeSizeAxes: usize = 0x11C;
+        pub const f_drawSizeBacking: usize = 0x70;
+        pub const f_bypassAutoSizeAxes: usize = 0x120;
+        pub const f_bypassAutoSizeAdditionalAxes: usize = 0x124;
+        pub const f_fillAspectRatio: usize = 0x128;
+        pub const f_fillMode: usize = 0x12C;
+        pub const f_rotation: usize = 0x130;
+        pub const f_origin: usize = 0x134;
+        pub const f_anchor: usize = 0x138;
+        pub const f_alpha: usize = 0x13C;
+        pub const f_alwaysPresent: usize = 0x143;
+        pub const f_customClock: usize = 0x78;
+        pub const f_clock: usize = 0x80;
+        pub const f_ProcessCustomClock: usize = 0x144;
+        pub const f_lifetimeStart: usize = 0xE8;
+        pub const f_lifetimeEnd: usize = 0xF0;
+        pub const f_LifetimeChanged: usize = 0x88;
+        pub const f_parent: usize = 0x90;
+        pub const f_proxy: usize = 0x98;
+        pub const f__IsMaskedAway_k__BackingField: usize = 0x145;
+        pub const f_maskingBacking: usize = 0xA0;
+        pub const f_screenSpaceDrawQuadBacking: usize = 0xA8;
+        pub const f_drawInfoBacking: usize = 0xB0;
+        pub const f_drawColourInfoBacking: usize = 0xB8;
+        pub const f_requiredParentSizeToFitBacking: usize = 0xC0;
+        pub const f_layoutList: usize = 0xC8;
+        pub const f__InvalidationID_k__BackingField: usize = 0xF8;
+        pub const f_drawNodes: usize = 0xD0;
+        pub const f__RequestsNonPositionalInput_k__BackingField: usize = 0x146;
+        pub const f__RequestsPositionalInput_k__BackingField: usize = 0x147;
+        pub const f_RequestsNonPositionalInputSubTree: usize = 0x148;
+        pub const f_RequestsPositionalInputSubTree: usize = 0x149;
+        pub const f__HasFocus_k__BackingField: usize = 0x14A;
+        pub const f__IsHovered_k__BackingField: usize = 0x14B;
+        pub const f__IsDragged_k__BackingField: usize = 0x14C;
+        pub const f_Name: usize = 0xD8;
+        pub const f_lastMaskingBounds: usize = 0x150;
+        pub const f_margin: usize = 0x164;
+        pub const f_scale: usize = 0x174;
+        pub const f_shear: usize = 0x17C;
+        pub const f_customOrigin: usize = 0x184;
+        pub const f_customRelativeAnchorPosition: usize = 0x18C;
+        pub const f_colour: usize = 0x194;
+        pub const f_blending: usize = 0x1D8;
+        pub const f_invalidationList: usize = 0x1F0;
+        pub const f__Dependencies_k__BackingField: usize = 0x200;
+        pub const f_disposalCancellationSource: usize = 0x208;
+        pub const f_loadingComponents: usize = 0x210;
+        pub const f_ChildBecameAlive: usize = 0x218;
+        pub const f_ChildDied: usize = 0x220;
+        pub const f_ChildDepthChanged: usize = 0x228;
+        pub const f_internalChildren: usize = 0x230;
+        pub const f_aliveInternalChildren: usize = 0x238;
+        pub const f_currentChildID: usize = 0x268;
+        pub const f_schedulerAfterChildren: usize = 0x240;
+        pub const f_childMaskingBoundsBacking: usize = 0x248;
+        pub const f_hasCustomDrawNode: usize = 0x28C;
+        pub const f__Shader_k__BackingField: usize = 0x250;
+        pub const f_forceLocalVertexBatch: usize = 0x28D;
+        pub const f_masking: usize = 0x28E;
+        pub const f_maskingSmoothness: usize = 0x270;
+        pub const f_cornerRadius: usize = 0x274;
+        pub const f_cornerExponent: usize = 0x278;
+        pub const f_borderThickness: usize = 0x27C;
+        pub const f_autoSizeAxes: usize = 0x280;
+        pub const f__AutoSizeDuration_k__BackingField: usize = 0x284;
+        pub const f__AutoSizeEasing_k__BackingField: usize = 0x288;
+        pub const f_OnAutoSize: usize = 0x258;
+        pub const f_childrenSizeDependencies: usize = 0x260;
+        pub const f_isComputingChildrenSizeDependencies: usize = 0x28F;
+        pub const f_borderColour: usize = 0x290;
+        pub const f_edgeEffect: usize = 0x2D4;
+        pub const f_padding: usize = 0x2FC;
+        pub const f_relativeChildSize: usize = 0x30C;
+        pub const f_relativeChildOffset: usize = 0x314;
+        pub const f__score_k__BackingField: usize = 0x320;
+        pub const f__difficultyCache_k__BackingField: usize = 0x328;
+        pub const f_content: usize = 0x330;
+        pub const f_statusPill: usize = 0x338;
+        pub const f_titleText: usize = 0x340;
+        pub const f_artistText: usize = 0x348;
+        pub const f_rulesetIconContainer: usize = 0x350;
+        pub const f_starRatingDisplay: usize = 0x358;
+        pub const f_difficultyText: usize = 0x360;
+        pub const f_difficultyRetrievalCancellation: usize = 0x368;
+        pub const f__UsesFixedAnchor_k__BackingField: usize = 0x378;
+        pub const f__GroupNumber_k__BackingField: usize = 0x370;
+    }
+    pub mod t_osu_Game_Screens_RankingV2_Argon_ArgonBeatmapInfoPanel___c__DisplayClass24_0 {
+        pub const f___4__this: usize = 0x8;
+        pub const f_ruleset: usize = 0x10;
+    }
+    pub mod t_osu_Game_Screens_RankingV2_Argon_ArgonBeatmapInfoPanel___c__DisplayClass24_1 {
+        pub const f_CS___8__locals1: usize = 0x8;
+        pub const f_difficulty: usize = 0x10;
+    }
+    pub mod t_osu_Game_Screens_RankingV2_Argon_ArgonPlayerInfoPanel {
+        pub const f__TransformDelay_k__BackingField: usize = 0x10;
+        pub const f__RemoveCompletedTransforms_k__BackingField: usize = 0x20;
+        pub const f_lastUpdateTransformsTime: usize = 0x18;
+        pub const f_targetGroupingTrackers: usize = 0x8;
+        pub const f__renderer_k__BackingField: usize = 0x28;
+        pub const f__IsDisposed_k__BackingField: usize = 0x140;
+        pub const f_unbindComplete: usize = 0x141;
+        pub const f_loadState: usize = 0x100;
+        pub const f__LoadThread_k__BackingField: usize = 0x30;
+        pub const f_LoadLock: usize = 0x38;
+        pub const f__ChildID_k__BackingField: usize = 0xE0;
+        pub const f__IsAlive_k__BackingField: usize = 0x142;
+        pub const f_depth: usize = 0x104;
+        pub const f_OnUpdate: usize = 0x40;
+        pub const f_OnLoadComplete: usize = 0x48;
+        pub const f_Invalidated: usize = 0x50;
+        pub const f_OnDispose: usize = 0x58;
+        pub const f_OnUnbindAllBindables: usize = 0x60;
+        pub const f_scheduler: usize = 0x68;
+        pub const f_x: usize = 0x108;
+        pub const f_y: usize = 0x10C;
+        pub const f_relativePositionAxes: usize = 0x110;
+        pub const f_width: usize = 0x114;
+        pub const f_height: usize = 0x118;
+        pub const f_relativeSizeAxes: usize = 0x11C;
+        pub const f_drawSizeBacking: usize = 0x70;
+        pub const f_bypassAutoSizeAxes: usize = 0x120;
+        pub const f_bypassAutoSizeAdditionalAxes: usize = 0x124;
+        pub const f_fillAspectRatio: usize = 0x128;
+        pub const f_fillMode: usize = 0x12C;
+        pub const f_rotation: usize = 0x130;
+        pub const f_origin: usize = 0x134;
+        pub const f_anchor: usize = 0x138;
+        pub const f_alpha: usize = 0x13C;
+        pub const f_alwaysPresent: usize = 0x143;
+        pub const f_customClock: usize = 0x78;
+        pub const f_clock: usize = 0x80;
+        pub const f_ProcessCustomClock: usize = 0x144;
+        pub const f_lifetimeStart: usize = 0xE8;
+        pub const f_lifetimeEnd: usize = 0xF0;
+        pub const f_LifetimeChanged: usize = 0x88;
+        pub const f_parent: usize = 0x90;
+        pub const f_proxy: usize = 0x98;
+        pub const f__IsMaskedAway_k__BackingField: usize = 0x145;
+        pub const f_maskingBacking: usize = 0xA0;
+        pub const f_screenSpaceDrawQuadBacking: usize = 0xA8;
+        pub const f_drawInfoBacking: usize = 0xB0;
+        pub const f_drawColourInfoBacking: usize = 0xB8;
+        pub const f_requiredParentSizeToFitBacking: usize = 0xC0;
+        pub const f_layoutList: usize = 0xC8;
+        pub const f__InvalidationID_k__BackingField: usize = 0xF8;
+        pub const f_drawNodes: usize = 0xD0;
+        pub const f__RequestsNonPositionalInput_k__BackingField: usize = 0x146;
+        pub const f__RequestsPositionalInput_k__BackingField: usize = 0x147;
+        pub const f_RequestsNonPositionalInputSubTree: usize = 0x148;
+        pub const f_RequestsPositionalInputSubTree: usize = 0x149;
+        pub const f__HasFocus_k__BackingField: usize = 0x14A;
+        pub const f__IsHovered_k__BackingField: usize = 0x14B;
+        pub const f__IsDragged_k__BackingField: usize = 0x14C;
+        pub const f_Name: usize = 0xD8;
+        pub const f_lastMaskingBounds: usize = 0x150;
+        pub const f_margin: usize = 0x164;
+        pub const f_scale: usize = 0x174;
+        pub const f_shear: usize = 0x17C;
+        pub const f_customOrigin: usize = 0x184;
+        pub const f_customRelativeAnchorPosition: usize = 0x18C;
+        pub const f_colour: usize = 0x194;
+        pub const f_blending: usize = 0x1D8;
+        pub const f_invalidationList: usize = 0x1F0;
+        pub const f__Dependencies_k__BackingField: usize = 0x200;
+        pub const f_disposalCancellationSource: usize = 0x208;
+        pub const f_loadingComponents: usize = 0x210;
+        pub const f_ChildBecameAlive: usize = 0x218;
+        pub const f_ChildDied: usize = 0x220;
+        pub const f_ChildDepthChanged: usize = 0x228;
+        pub const f_internalChildren: usize = 0x230;
+        pub const f_aliveInternalChildren: usize = 0x238;
+        pub const f_currentChildID: usize = 0x268;
+        pub const f_schedulerAfterChildren: usize = 0x240;
+        pub const f_childMaskingBoundsBacking: usize = 0x248;
+        pub const f_hasCustomDrawNode: usize = 0x28C;
+        pub const f__Shader_k__BackingField: usize = 0x250;
+        pub const f_forceLocalVertexBatch: usize = 0x28D;
+        pub const f_masking: usize = 0x28E;
+        pub const f_maskingSmoothness: usize = 0x270;
+        pub const f_cornerRadius: usize = 0x274;
+        pub const f_cornerExponent: usize = 0x278;
+        pub const f_borderThickness: usize = 0x27C;
+        pub const f_autoSizeAxes: usize = 0x280;
+        pub const f__AutoSizeDuration_k__BackingField: usize = 0x284;
+        pub const f__AutoSizeEasing_k__BackingField: usize = 0x288;
+        pub const f_OnAutoSize: usize = 0x258;
+        pub const f_childrenSizeDependencies: usize = 0x260;
+        pub const f_isComputingChildrenSizeDependencies: usize = 0x28F;
+        pub const f_borderColour: usize = 0x290;
+        pub const f_edgeEffect: usize = 0x2D4;
+        pub const f_padding: usize = 0x2FC;
+        pub const f_relativeChildSize: usize = 0x30C;
+        pub const f_relativeChildOffset: usize = 0x314;
+        pub const f__score_k__BackingField: usize = 0x320;
+        pub const f__userLookupCache_k__BackingField: usize = 0x328;
+        pub const f_userLookupCancellation: usize = 0x330;
+        pub const f_content: usize = 0x338;
+        pub const f_positionText: usize = 0x340;
+        pub const f_userAvatar: usize = 0x348;
+        pub const f_userCover: usize = 0x350;
+        pub const f_usernameText: usize = 0x358;
+        pub const f_achievedOnText: usize = 0x360;
+        pub const f__UsesFixedAnchor_k__BackingField: usize = 0x370;
+        pub const f__GroupNumber_k__BackingField: usize = 0x368;
+    }
+    pub mod t_osu_Game_Screens_RankingV2_Argon_ArgonPlayerInfoPanel___c__DisplayClass19_0 {
+        pub const f_t: usize = 0x8;
+        pub const f___4__this: usize = 0x10;
+    }
+    pub mod t_osu_Game_Screens_RankingV2_Argon_ArgonResultsFooter {
+        pub const f__TransformDelay_k__BackingField: usize = 0x10;
+        pub const f__RemoveCompletedTransforms_k__BackingField: usize = 0x20;
+        pub const f_lastUpdateTransformsTime: usize = 0x18;
+        pub const f_targetGroupingTrackers: usize = 0x8;
+        pub const f__renderer_k__BackingField: usize = 0x28;
+        pub const f__IsDisposed_k__BackingField: usize = 0x140;
+        pub const f_unbindComplete: usize = 0x141;
+        pub const f_loadState: usize = 0x100;
+        pub const f__LoadThread_k__BackingField: usize = 0x30;
+        pub const f_LoadLock: usize = 0x38;
+        pub const f__ChildID_k__BackingField: usize = 0xE0;
+        pub const f__IsAlive_k__BackingField: usize = 0x142;
+        pub const f_depth: usize = 0x104;
+        pub const f_OnUpdate: usize = 0x40;
+        pub const f_OnLoadComplete: usize = 0x48;
+        pub const f_Invalidated: usize = 0x50;
+        pub const f_OnDispose: usize = 0x58;
+        pub const f_OnUnbindAllBindables: usize = 0x60;
+        pub const f_scheduler: usize = 0x68;
+        pub const f_x: usize = 0x108;
+        pub const f_y: usize = 0x10C;
+        pub const f_relativePositionAxes: usize = 0x110;
+        pub const f_width: usize = 0x114;
+        pub const f_height: usize = 0x118;
+        pub const f_relativeSizeAxes: usize = 0x11C;
+        pub const f_drawSizeBacking: usize = 0x70;
+        pub const f_bypassAutoSizeAxes: usize = 0x120;
+        pub const f_bypassAutoSizeAdditionalAxes: usize = 0x124;
+        pub const f_fillAspectRatio: usize = 0x128;
+        pub const f_fillMode: usize = 0x12C;
+        pub const f_rotation: usize = 0x130;
+        pub const f_origin: usize = 0x134;
+        pub const f_anchor: usize = 0x138;
+        pub const f_alpha: usize = 0x13C;
+        pub const f_alwaysPresent: usize = 0x143;
+        pub const f_customClock: usize = 0x78;
+        pub const f_clock: usize = 0x80;
+        pub const f_ProcessCustomClock: usize = 0x144;
+        pub const f_lifetimeStart: usize = 0xE8;
+        pub const f_lifetimeEnd: usize = 0xF0;
+        pub const f_LifetimeChanged: usize = 0x88;
+        pub const f_parent: usize = 0x90;
+        pub const f_proxy: usize = 0x98;
+        pub const f__IsMaskedAway_k__BackingField: usize = 0x145;
+        pub const f_maskingBacking: usize = 0xA0;
+        pub const f_screenSpaceDrawQuadBacking: usize = 0xA8;
+        pub const f_drawInfoBacking: usize = 0xB0;
+        pub const f_drawColourInfoBacking: usize = 0xB8;
+        pub const f_requiredParentSizeToFitBacking: usize = 0xC0;
+        pub const f_layoutList: usize = 0xC8;
+        pub const f__InvalidationID_k__BackingField: usize = 0xF8;
+        pub const f_drawNodes: usize = 0xD0;
+        pub const f__RequestsNonPositionalInput_k__BackingField: usize = 0x146;
+        pub const f__RequestsPositionalInput_k__BackingField: usize = 0x147;
+        pub const f_RequestsNonPositionalInputSubTree: usize = 0x148;
+        pub const f_RequestsPositionalInputSubTree: usize = 0x149;
+        pub const f__HasFocus_k__BackingField: usize = 0x14A;
+        pub const f__IsHovered_k__BackingField: usize = 0x14B;
+        pub const f__IsDragged_k__BackingField: usize = 0x14C;
+        pub const f_Name: usize = 0xD8;
+        pub const f_lastMaskingBounds: usize = 0x150;
+        pub const f_margin: usize = 0x164;
+        pub const f_scale: usize = 0x174;
+        pub const f_shear: usize = 0x17C;
+        pub const f_customOrigin: usize = 0x184;
+        pub const f_customRelativeAnchorPosition: usize = 0x18C;
+        pub const f_colour: usize = 0x194;
+        pub const f_blending: usize = 0x1D8;
+        pub const f_invalidationList: usize = 0x1F0;
+        pub const f__Dependencies_k__BackingField: usize = 0x200;
+        pub const f_disposalCancellationSource: usize = 0x208;
+        pub const f_loadingComponents: usize = 0x210;
+        pub const f_ChildBecameAlive: usize = 0x218;
+        pub const f_ChildDied: usize = 0x220;
+        pub const f_ChildDepthChanged: usize = 0x228;
+        pub const f_internalChildren: usize = 0x230;
+        pub const f_aliveInternalChildren: usize = 0x238;
+        pub const f_currentChildID: usize = 0x268;
+        pub const f_schedulerAfterChildren: usize = 0x240;
+        pub const f_childMaskingBoundsBacking: usize = 0x248;
+        pub const f_hasCustomDrawNode: usize = 0x28C;
+        pub const f__Shader_k__BackingField: usize = 0x250;
+        pub const f_forceLocalVertexBatch: usize = 0x28D;
+        pub const f_masking: usize = 0x28E;
+        pub const f_maskingSmoothness: usize = 0x270;
+        pub const f_cornerRadius: usize = 0x274;
+        pub const f_cornerExponent: usize = 0x278;
+        pub const f_borderThickness: usize = 0x27C;
+        pub const f_autoSizeAxes: usize = 0x280;
+        pub const f__AutoSizeDuration_k__BackingField: usize = 0x284;
+        pub const f__AutoSizeEasing_k__BackingField: usize = 0x288;
+        pub const f_OnAutoSize: usize = 0x258;
+        pub const f_childrenSizeDependencies: usize = 0x260;
+        pub const f_isComputingChildrenSizeDependencies: usize = 0x28F;
+        pub const f_borderColour: usize = 0x290;
+        pub const f_edgeEffect: usize = 0x2D4;
+        pub const f_padding: usize = 0x2FC;
+        pub const f_relativeChildSize: usize = 0x30C;
+        pub const f_relativeChildOffset: usize = 0x314;
+        pub const f_leasedFooterContent: usize = 0x320;
+        pub const f__colours_k__BackingField: usize = 0x328;
+        pub const f__UsesFixedAnchor_k__BackingField: usize = 0x330;
+    }
+    pub mod t_osu_Game_Screens_RankingV2_Argon_ArgonScoreRankDisplay {
+        pub const f__TransformDelay_k__BackingField: usize = 0x10;
+        pub const f__RemoveCompletedTransforms_k__BackingField: usize = 0x20;
+        pub const f_lastUpdateTransformsTime: usize = 0x18;
+        pub const f_targetGroupingTrackers: usize = 0x8;
+        pub const f__renderer_k__BackingField: usize = 0x28;
+        pub const f__IsDisposed_k__BackingField: usize = 0x140;
+        pub const f_unbindComplete: usize = 0x141;
+        pub const f_loadState: usize = 0x100;
+        pub const f__LoadThread_k__BackingField: usize = 0x30;
+        pub const f_LoadLock: usize = 0x38;
+        pub const f__ChildID_k__BackingField: usize = 0xE0;
+        pub const f__IsAlive_k__BackingField: usize = 0x142;
+        pub const f_depth: usize = 0x104;
+        pub const f_OnUpdate: usize = 0x40;
+        pub const f_OnLoadComplete: usize = 0x48;
+        pub const f_Invalidated: usize = 0x50;
+        pub const f_OnDispose: usize = 0x58;
+        pub const f_OnUnbindAllBindables: usize = 0x60;
+        pub const f_scheduler: usize = 0x68;
+        pub const f_x: usize = 0x108;
+        pub const f_y: usize = 0x10C;
+        pub const f_relativePositionAxes: usize = 0x110;
+        pub const f_width: usize = 0x114;
+        pub const f_height: usize = 0x118;
+        pub const f_relativeSizeAxes: usize = 0x11C;
+        pub const f_drawSizeBacking: usize = 0x70;
+        pub const f_bypassAutoSizeAxes: usize = 0x120;
+        pub const f_bypassAutoSizeAdditionalAxes: usize = 0x124;
+        pub const f_fillAspectRatio: usize = 0x128;
+        pub const f_fillMode: usize = 0x12C;
+        pub const f_rotation: usize = 0x130;
+        pub const f_origin: usize = 0x134;
+        pub const f_anchor: usize = 0x138;
+        pub const f_alpha: usize = 0x13C;
+        pub const f_alwaysPresent: usize = 0x143;
+        pub const f_customClock: usize = 0x78;
+        pub const f_clock: usize = 0x80;
+        pub const f_ProcessCustomClock: usize = 0x144;
+        pub const f_lifetimeStart: usize = 0xE8;
+        pub const f_lifetimeEnd: usize = 0xF0;
+        pub const f_LifetimeChanged: usize = 0x88;
+        pub const f_parent: usize = 0x90;
+        pub const f_proxy: usize = 0x98;
+        pub const f__IsMaskedAway_k__BackingField: usize = 0x145;
+        pub const f_maskingBacking: usize = 0xA0;
+        pub const f_screenSpaceDrawQuadBacking: usize = 0xA8;
+        pub const f_drawInfoBacking: usize = 0xB0;
+        pub const f_drawColourInfoBacking: usize = 0xB8;
+        pub const f_requiredParentSizeToFitBacking: usize = 0xC0;
+        pub const f_layoutList: usize = 0xC8;
+        pub const f__InvalidationID_k__BackingField: usize = 0xF8;
+        pub const f_drawNodes: usize = 0xD0;
+        pub const f__RequestsNonPositionalInput_k__BackingField: usize = 0x146;
+        pub const f__RequestsPositionalInput_k__BackingField: usize = 0x147;
+        pub const f_RequestsNonPositionalInputSubTree: usize = 0x148;
+        pub const f_RequestsPositionalInputSubTree: usize = 0x149;
+        pub const f__HasFocus_k__BackingField: usize = 0x14A;
+        pub const f__IsHovered_k__BackingField: usize = 0x14B;
+        pub const f__IsDragged_k__BackingField: usize = 0x14C;
+        pub const f_Name: usize = 0xD8;
+        pub const f_lastMaskingBounds: usize = 0x150;
+        pub const f_margin: usize = 0x164;
+        pub const f_scale: usize = 0x174;
+        pub const f_shear: usize = 0x17C;
+        pub const f_customOrigin: usize = 0x184;
+        pub const f_customRelativeAnchorPosition: usize = 0x18C;
+        pub const f_colour: usize = 0x194;
+        pub const f_blending: usize = 0x1D8;
+        pub const f_invalidationList: usize = 0x1F0;
+        pub const f__Dependencies_k__BackingField: usize = 0x200;
+        pub const f_disposalCancellationSource: usize = 0x208;
+        pub const f_loadingComponents: usize = 0x210;
+        pub const f_ChildBecameAlive: usize = 0x218;
+        pub const f_ChildDied: usize = 0x220;
+        pub const f_ChildDepthChanged: usize = 0x228;
+        pub const f_internalChildren: usize = 0x230;
+        pub const f_aliveInternalChildren: usize = 0x238;
+        pub const f_currentChildID: usize = 0x268;
+        pub const f_schedulerAfterChildren: usize = 0x240;
+        pub const f_childMaskingBoundsBacking: usize = 0x248;
+        pub const f_hasCustomDrawNode: usize = 0x28C;
+        pub const f__Shader_k__BackingField: usize = 0x250;
+        pub const f_forceLocalVertexBatch: usize = 0x28D;
+        pub const f_masking: usize = 0x28E;
+        pub const f_maskingSmoothness: usize = 0x270;
+        pub const f_cornerRadius: usize = 0x274;
+        pub const f_cornerExponent: usize = 0x278;
+        pub const f_borderThickness: usize = 0x27C;
+        pub const f_autoSizeAxes: usize = 0x280;
+        pub const f__AutoSizeDuration_k__BackingField: usize = 0x284;
+        pub const f__AutoSizeEasing_k__BackingField: usize = 0x288;
+        pub const f_OnAutoSize: usize = 0x258;
+        pub const f_childrenSizeDependencies: usize = 0x260;
+        pub const f_isComputingChildrenSizeDependencies: usize = 0x28F;
+        pub const f_borderColour: usize = 0x290;
+        pub const f_edgeEffect: usize = 0x2D4;
+        pub const f_padding: usize = 0x2FC;
+        pub const f_relativeChildSize: usize = 0x30C;
+        pub const f_relativeChildOffset: usize = 0x314;
+        pub const f_gradedCirclesContainer: usize = 0x320;
+        pub const f_gradedCircles: usize = 0x328;
+        pub const f_rankSprite: usize = 0x330;
+        pub const f_rankSpriteAdditive: usize = 0x338;
+        pub const f_glowLayer: usize = 0x340;
+        pub const f_sampleContainer: usize = 0x348;
+        pub const f_rankImpactFailSound: usize = 0x350;
+        pub const f_rankImpactPassSound: usize = 0x358;
+        pub const f_rankImpactPassSSSound: usize = 0x360;
+        pub const f_scoreTickSound: usize = 0x368;
+        pub const f_badgeTickSound: usize = 0x370;
+        pub const f_badgeMaxSound: usize = 0x378;
+        pub const f_swooshUpSound: usize = 0x380;
+        pub const f__score_k__BackingField: usize = 0x388;
+        pub const f__skinManager_k__BackingField: usize = 0x390;
+        pub const f__UsesFixedAnchor_k__BackingField: usize = 0x3B0;
+        pub const f__GroupNumber_k__BackingField: usize = 0x398;
+        pub const f_tickPlaybackRate: usize = 0x3A0;
+        pub const f_isTicking: usize = 0x3B1;
+        pub const f_lastTickPlaybackTime: usize = 0x3A8;
+    }
+    pub mod t_osu_Game_Screens_RankingV2_Argon_ArgonScoreRankDisplay___c__DisplayClass45_0 {
+        pub const f___4__this: usize = 0x8;
+        pub const f_initialAccuracy: usize = 0x18;
+        pub const f___9__2: usize = 0x10;
+    }
+    pub mod t_osu_Game_Screens_RankingV2_Argon_ArgonScoreRankDisplay___c__DisplayClass45_1 {
+        pub const f_index: usize = 0x10;
+        pub const f_CS___8__locals1: usize = 0x8;
+    }
+    pub mod t_osu_Game_Screens_RankingV2_Argon_ArgonScoreRankDisplay___c__DisplayClass45_2 {
+        pub const f_scoreRank: usize = 0x10;
+        pub const f_CS___8__locals2: usize = 0x8;
+    }
+    pub mod t_osu_Game_Screens_RankingV2_Argon_ArgonScoreRankDisplay___c__DisplayClass45_3 {
+        pub const f_rankImpactSound: usize = 0x8;
+        pub const f_CS___8__locals3: usize = 0x10;
+    }
+    pub mod t_osu_Game_Screens_RankingV2_Argon_ArgonScoreStatisticsGrid {
+        pub const f__TransformDelay_k__BackingField: usize = 0x10;
+        pub const f__RemoveCompletedTransforms_k__BackingField: usize = 0x20;
+        pub const f_lastUpdateTransformsTime: usize = 0x18;
+        pub const f_targetGroupingTrackers: usize = 0x8;
+        pub const f__renderer_k__BackingField: usize = 0x28;
+        pub const f__IsDisposed_k__BackingField: usize = 0x140;
+        pub const f_unbindComplete: usize = 0x141;
+        pub const f_loadState: usize = 0x100;
+        pub const f__LoadThread_k__BackingField: usize = 0x30;
+        pub const f_LoadLock: usize = 0x38;
+        pub const f__ChildID_k__BackingField: usize = 0xE0;
+        pub const f__IsAlive_k__BackingField: usize = 0x142;
+        pub const f_depth: usize = 0x104;
+        pub const f_OnUpdate: usize = 0x40;
+        pub const f_OnLoadComplete: usize = 0x48;
+        pub const f_Invalidated: usize = 0x50;
+        pub const f_OnDispose: usize = 0x58;
+        pub const f_OnUnbindAllBindables: usize = 0x60;
+        pub const f_scheduler: usize = 0x68;
+        pub const f_x: usize = 0x108;
+        pub const f_y: usize = 0x10C;
+        pub const f_relativePositionAxes: usize = 0x110;
+        pub const f_width: usize = 0x114;
+        pub const f_height: usize = 0x118;
+        pub const f_relativeSizeAxes: usize = 0x11C;
+        pub const f_drawSizeBacking: usize = 0x70;
+        pub const f_bypassAutoSizeAxes: usize = 0x120;
+        pub const f_bypassAutoSizeAdditionalAxes: usize = 0x124;
+        pub const f_fillAspectRatio: usize = 0x128;
+        pub const f_fillMode: usize = 0x12C;
+        pub const f_rotation: usize = 0x130;
+        pub const f_origin: usize = 0x134;
+        pub const f_anchor: usize = 0x138;
+        pub const f_alpha: usize = 0x13C;
+        pub const f_alwaysPresent: usize = 0x143;
+        pub const f_customClock: usize = 0x78;
+        pub const f_clock: usize = 0x80;
+        pub const f_ProcessCustomClock: usize = 0x144;
+        pub const f_lifetimeStart: usize = 0xE8;
+        pub const f_lifetimeEnd: usize = 0xF0;
+        pub const f_LifetimeChanged: usize = 0x88;
+        pub const f_parent: usize = 0x90;
+        pub const f_proxy: usize = 0x98;
+        pub const f__IsMaskedAway_k__BackingField: usize = 0x145;
+        pub const f_maskingBacking: usize = 0xA0;
+        pub const f_screenSpaceDrawQuadBacking: usize = 0xA8;
+        pub const f_drawInfoBacking: usize = 0xB0;
+        pub const f_drawColourInfoBacking: usize = 0xB8;
+        pub const f_requiredParentSizeToFitBacking: usize = 0xC0;
+        pub const f_layoutList: usize = 0xC8;
+        pub const f__InvalidationID_k__BackingField: usize = 0xF8;
+        pub const f_drawNodes: usize = 0xD0;
+        pub const f__RequestsNonPositionalInput_k__BackingField: usize = 0x146;
+        pub const f__RequestsPositionalInput_k__BackingField: usize = 0x147;
+        pub const f_RequestsNonPositionalInputSubTree: usize = 0x148;
+        pub const f_RequestsPositionalInputSubTree: usize = 0x149;
+        pub const f__HasFocus_k__BackingField: usize = 0x14A;
+        pub const f__IsHovered_k__BackingField: usize = 0x14B;
+        pub const f__IsDragged_k__BackingField: usize = 0x14C;
+        pub const f_Name: usize = 0xD8;
+        pub const f_lastMaskingBounds: usize = 0x150;
+        pub const f_margin: usize = 0x164;
+        pub const f_scale: usize = 0x174;
+        pub const f_shear: usize = 0x17C;
+        pub const f_customOrigin: usize = 0x184;
+        pub const f_customRelativeAnchorPosition: usize = 0x18C;
+        pub const f_colour: usize = 0x194;
+        pub const f_blending: usize = 0x1D8;
+        pub const f_invalidationList: usize = 0x1F0;
+        pub const f__Dependencies_k__BackingField: usize = 0x200;
+        pub const f_disposalCancellationSource: usize = 0x208;
+        pub const f_loadingComponents: usize = 0x210;
+        pub const f_ChildBecameAlive: usize = 0x218;
+        pub const f_ChildDied: usize = 0x220;
+        pub const f_ChildDepthChanged: usize = 0x228;
+        pub const f_internalChildren: usize = 0x230;
+        pub const f_aliveInternalChildren: usize = 0x238;
+        pub const f_currentChildID: usize = 0x268;
+        pub const f_schedulerAfterChildren: usize = 0x240;
+        pub const f_childMaskingBoundsBacking: usize = 0x248;
+        pub const f_hasCustomDrawNode: usize = 0x28C;
+        pub const f__Shader_k__BackingField: usize = 0x250;
+        pub const f_forceLocalVertexBatch: usize = 0x28D;
+        pub const f_masking: usize = 0x28E;
+        pub const f_maskingSmoothness: usize = 0x270;
+        pub const f_cornerRadius: usize = 0x274;
+        pub const f_cornerExponent: usize = 0x278;
+        pub const f_borderThickness: usize = 0x27C;
+        pub const f_autoSizeAxes: usize = 0x280;
+        pub const f__AutoSizeDuration_k__BackingField: usize = 0x284;
+        pub const f__AutoSizeEasing_k__BackingField: usize = 0x288;
+        pub const f_OnAutoSize: usize = 0x258;
+        pub const f_childrenSizeDependencies: usize = 0x260;
+        pub const f_isComputingChildrenSizeDependencies: usize = 0x28F;
+        pub const f_borderColour: usize = 0x290;
+        pub const f_edgeEffect: usize = 0x2D4;
+        pub const f_padding: usize = 0x2FC;
+        pub const f_relativeChildSize: usize = 0x30C;
+        pub const f_relativeChildOffset: usize = 0x314;
+        pub const f_accuracyCell: usize = 0x320;
+        pub const f_comboCell: usize = 0x328;
+        pub const f_ppCell: usize = 0x330;
+        pub const f_basicStatsFirstRow: usize = 0x338;
+        pub const f_basicStatsSecondRow: usize = 0x340;
+        pub const f_extendedStatsRow: usize = 0x348;
+        pub const f_modCell: usize = 0x350;
+        pub const f__score_k__BackingField: usize = 0x358;
+        pub const f__colours_k__BackingField: usize = 0x360;
+        pub const f__UsesFixedAnchor_k__BackingField: usize = 0x370;
+        pub const f__GroupNumber_k__BackingField: usize = 0x368;
+    }
+    pub mod t_osu_Game_Screens_RankingV2_Argon_ArgonScoreStatisticsGrid___c__DisplayClass20_0 {
+        pub const f_ruleset: usize = 0x8;
+        pub const f___4__this: usize = 0x10;
+    }
+    pub mod t_osu_Game_Screens_RankingV2_Argon_ArgonScoreStatisticsGrid_ModCell {
+        pub const f__TransformDelay_k__BackingField: usize = 0x10;
+        pub const f__RemoveCompletedTransforms_k__BackingField: usize = 0x20;
+        pub const f_lastUpdateTransformsTime: usize = 0x18;
+        pub const f_targetGroupingTrackers: usize = 0x8;
+        pub const f__renderer_k__BackingField: usize = 0x28;
+        pub const f__IsDisposed_k__BackingField: usize = 0x140;
+        pub const f_unbindComplete: usize = 0x141;
+        pub const f_loadState: usize = 0x100;
+        pub const f__LoadThread_k__BackingField: usize = 0x30;
+        pub const f_LoadLock: usize = 0x38;
+        pub const f__ChildID_k__BackingField: usize = 0xE0;
+        pub const f__IsAlive_k__BackingField: usize = 0x142;
+        pub const f_depth: usize = 0x104;
+        pub const f_OnUpdate: usize = 0x40;
+        pub const f_OnLoadComplete: usize = 0x48;
+        pub const f_Invalidated: usize = 0x50;
+        pub const f_OnDispose: usize = 0x58;
+        pub const f_OnUnbindAllBindables: usize = 0x60;
+        pub const f_scheduler: usize = 0x68;
+        pub const f_x: usize = 0x108;
+        pub const f_y: usize = 0x10C;
+        pub const f_relativePositionAxes: usize = 0x110;
+        pub const f_width: usize = 0x114;
+        pub const f_height: usize = 0x118;
+        pub const f_relativeSizeAxes: usize = 0x11C;
+        pub const f_drawSizeBacking: usize = 0x70;
+        pub const f_bypassAutoSizeAxes: usize = 0x120;
+        pub const f_bypassAutoSizeAdditionalAxes: usize = 0x124;
+        pub const f_fillAspectRatio: usize = 0x128;
+        pub const f_fillMode: usize = 0x12C;
+        pub const f_rotation: usize = 0x130;
+        pub const f_origin: usize = 0x134;
+        pub const f_anchor: usize = 0x138;
+        pub const f_alpha: usize = 0x13C;
+        pub const f_alwaysPresent: usize = 0x143;
+        pub const f_customClock: usize = 0x78;
+        pub const f_clock: usize = 0x80;
+        pub const f_ProcessCustomClock: usize = 0x144;
+        pub const f_lifetimeStart: usize = 0xE8;
+        pub const f_lifetimeEnd: usize = 0xF0;
+        pub const f_LifetimeChanged: usize = 0x88;
+        pub const f_parent: usize = 0x90;
+        pub const f_proxy: usize = 0x98;
+        pub const f__IsMaskedAway_k__BackingField: usize = 0x145;
+        pub const f_maskingBacking: usize = 0xA0;
+        pub const f_screenSpaceDrawQuadBacking: usize = 0xA8;
+        pub const f_drawInfoBacking: usize = 0xB0;
+        pub const f_drawColourInfoBacking: usize = 0xB8;
+        pub const f_requiredParentSizeToFitBacking: usize = 0xC0;
+        pub const f_layoutList: usize = 0xC8;
+        pub const f__InvalidationID_k__BackingField: usize = 0xF8;
+        pub const f_drawNodes: usize = 0xD0;
+        pub const f__RequestsNonPositionalInput_k__BackingField: usize = 0x146;
+        pub const f__RequestsPositionalInput_k__BackingField: usize = 0x147;
+        pub const f_RequestsNonPositionalInputSubTree: usize = 0x148;
+        pub const f_RequestsPositionalInputSubTree: usize = 0x149;
+        pub const f__HasFocus_k__BackingField: usize = 0x14A;
+        pub const f__IsHovered_k__BackingField: usize = 0x14B;
+        pub const f__IsDragged_k__BackingField: usize = 0x14C;
+        pub const f_Name: usize = 0xD8;
+        pub const f_lastMaskingBounds: usize = 0x150;
+        pub const f_margin: usize = 0x164;
+        pub const f_scale: usize = 0x174;
+        pub const f_shear: usize = 0x17C;
+        pub const f_customOrigin: usize = 0x184;
+        pub const f_customRelativeAnchorPosition: usize = 0x18C;
+        pub const f_colour: usize = 0x194;
+        pub const f_blending: usize = 0x1D8;
+        pub const f_invalidationList: usize = 0x1F0;
+        pub const f__Dependencies_k__BackingField: usize = 0x200;
+        pub const f_disposalCancellationSource: usize = 0x208;
+        pub const f_loadingComponents: usize = 0x210;
+        pub const f_ChildBecameAlive: usize = 0x218;
+        pub const f_ChildDied: usize = 0x220;
+        pub const f_ChildDepthChanged: usize = 0x228;
+        pub const f_internalChildren: usize = 0x230;
+        pub const f_aliveInternalChildren: usize = 0x238;
+        pub const f_currentChildID: usize = 0x268;
+        pub const f_schedulerAfterChildren: usize = 0x240;
+        pub const f_childMaskingBoundsBacking: usize = 0x248;
+        pub const f_hasCustomDrawNode: usize = 0x28C;
+        pub const f__Shader_k__BackingField: usize = 0x250;
+        pub const f_forceLocalVertexBatch: usize = 0x28D;
+        pub const f_masking: usize = 0x28E;
+        pub const f_maskingSmoothness: usize = 0x270;
+        pub const f_cornerRadius: usize = 0x274;
+        pub const f_cornerExponent: usize = 0x278;
+        pub const f_borderThickness: usize = 0x27C;
+        pub const f_autoSizeAxes: usize = 0x280;
+        pub const f__AutoSizeDuration_k__BackingField: usize = 0x284;
+        pub const f__AutoSizeEasing_k__BackingField: usize = 0x288;
+        pub const f_OnAutoSize: usize = 0x258;
+        pub const f_childrenSizeDependencies: usize = 0x260;
+        pub const f_isComputingChildrenSizeDependencies: usize = 0x28F;
+        pub const f_borderColour: usize = 0x290;
+        pub const f_edgeEffect: usize = 0x2D4;
+        pub const f_padding: usize = 0x2FC;
+        pub const f_relativeChildSize: usize = 0x30C;
+        pub const f_relativeChildOffset: usize = 0x314;
+        pub const f__ModDisplay_k__BackingField: usize = 0x320;
+        pub const f_contentContainer: usize = 0x328;
+    }
+    pub mod t_osu_Game_Screens_RankingV2_Argon_ArgonScoreStatisticsGrid_StatisticsCell {
+        pub const f__TransformDelay_k__BackingField: usize = 0x10;
+        pub const f__RemoveCompletedTransforms_k__BackingField: usize = 0x20;
+        pub const f_lastUpdateTransformsTime: usize = 0x18;
+        pub const f_targetGroupingTrackers: usize = 0x8;
+        pub const f__renderer_k__BackingField: usize = 0x28;
+        pub const f__IsDisposed_k__BackingField: usize = 0x140;
+        pub const f_unbindComplete: usize = 0x141;
+        pub const f_loadState: usize = 0x100;
+        pub const f__LoadThread_k__BackingField: usize = 0x30;
+        pub const f_LoadLock: usize = 0x38;
+        pub const f__ChildID_k__BackingField: usize = 0xE0;
+        pub const f__IsAlive_k__BackingField: usize = 0x142;
+        pub const f_depth: usize = 0x104;
+        pub const f_OnUpdate: usize = 0x40;
+        pub const f_OnLoadComplete: usize = 0x48;
+        pub const f_Invalidated: usize = 0x50;
+        pub const f_OnDispose: usize = 0x58;
+        pub const f_OnUnbindAllBindables: usize = 0x60;
+        pub const f_scheduler: usize = 0x68;
+        pub const f_x: usize = 0x108;
+        pub const f_y: usize = 0x10C;
+        pub const f_relativePositionAxes: usize = 0x110;
+        pub const f_width: usize = 0x114;
+        pub const f_height: usize = 0x118;
+        pub const f_relativeSizeAxes: usize = 0x11C;
+        pub const f_drawSizeBacking: usize = 0x70;
+        pub const f_bypassAutoSizeAxes: usize = 0x120;
+        pub const f_bypassAutoSizeAdditionalAxes: usize = 0x124;
+        pub const f_fillAspectRatio: usize = 0x128;
+        pub const f_fillMode: usize = 0x12C;
+        pub const f_rotation: usize = 0x130;
+        pub const f_origin: usize = 0x134;
+        pub const f_anchor: usize = 0x138;
+        pub const f_alpha: usize = 0x13C;
+        pub const f_alwaysPresent: usize = 0x143;
+        pub const f_customClock: usize = 0x78;
+        pub const f_clock: usize = 0x80;
+        pub const f_ProcessCustomClock: usize = 0x144;
+        pub const f_lifetimeStart: usize = 0xE8;
+        pub const f_lifetimeEnd: usize = 0xF0;
+        pub const f_LifetimeChanged: usize = 0x88;
+        pub const f_parent: usize = 0x90;
+        pub const f_proxy: usize = 0x98;
+        pub const f__IsMaskedAway_k__BackingField: usize = 0x145;
+        pub const f_maskingBacking: usize = 0xA0;
+        pub const f_screenSpaceDrawQuadBacking: usize = 0xA8;
+        pub const f_drawInfoBacking: usize = 0xB0;
+        pub const f_drawColourInfoBacking: usize = 0xB8;
+        pub const f_requiredParentSizeToFitBacking: usize = 0xC0;
+        pub const f_layoutList: usize = 0xC8;
+        pub const f__InvalidationID_k__BackingField: usize = 0xF8;
+        pub const f_drawNodes: usize = 0xD0;
+        pub const f__RequestsNonPositionalInput_k__BackingField: usize = 0x146;
+        pub const f__RequestsPositionalInput_k__BackingField: usize = 0x147;
+        pub const f_RequestsNonPositionalInputSubTree: usize = 0x148;
+        pub const f_RequestsPositionalInputSubTree: usize = 0x149;
+        pub const f__HasFocus_k__BackingField: usize = 0x14A;
+        pub const f__IsHovered_k__BackingField: usize = 0x14B;
+        pub const f__IsDragged_k__BackingField: usize = 0x14C;
+        pub const f_Name: usize = 0xD8;
+        pub const f_lastMaskingBounds: usize = 0x150;
+        pub const f_margin: usize = 0x164;
+        pub const f_scale: usize = 0x174;
+        pub const f_shear: usize = 0x17C;
+        pub const f_customOrigin: usize = 0x184;
+        pub const f_customRelativeAnchorPosition: usize = 0x18C;
+        pub const f_colour: usize = 0x194;
+        pub const f_blending: usize = 0x1D8;
+        pub const f_invalidationList: usize = 0x1F0;
+        pub const f__Dependencies_k__BackingField: usize = 0x200;
+        pub const f_disposalCancellationSource: usize = 0x208;
+        pub const f_loadingComponents: usize = 0x210;
+        pub const f_ChildBecameAlive: usize = 0x218;
+        pub const f_ChildDied: usize = 0x220;
+        pub const f_ChildDepthChanged: usize = 0x228;
+        pub const f_internalChildren: usize = 0x230;
+        pub const f_aliveInternalChildren: usize = 0x238;
+        pub const f_currentChildID: usize = 0x268;
+        pub const f_schedulerAfterChildren: usize = 0x240;
+        pub const f_childMaskingBoundsBacking: usize = 0x248;
+        pub const f_hasCustomDrawNode: usize = 0x28C;
+        pub const f__Shader_k__BackingField: usize = 0x250;
+        pub const f_forceLocalVertexBatch: usize = 0x28D;
+        pub const f_masking: usize = 0x28E;
+        pub const f_maskingSmoothness: usize = 0x270;
+        pub const f_cornerRadius: usize = 0x274;
+        pub const f_cornerExponent: usize = 0x278;
+        pub const f_borderThickness: usize = 0x27C;
+        pub const f_autoSizeAxes: usize = 0x280;
+        pub const f__AutoSizeDuration_k__BackingField: usize = 0x284;
+        pub const f__AutoSizeEasing_k__BackingField: usize = 0x288;
+        pub const f_OnAutoSize: usize = 0x258;
+        pub const f_childrenSizeDependencies: usize = 0x260;
+        pub const f_isComputingChildrenSizeDependencies: usize = 0x28F;
+        pub const f_borderColour: usize = 0x290;
+        pub const f_edgeEffect: usize = 0x2D4;
+        pub const f_padding: usize = 0x2FC;
+        pub const f_relativeChildSize: usize = 0x30C;
+        pub const f_relativeChildOffset: usize = 0x314;
+        pub const f__BaseFontSize_k__BackingField: usize = 0x350;
+        pub const f_contentContainer: usize = 0x320;
+        pub const f_backgroundBox: usize = 0x328;
+        pub const f_captionText: usize = 0x330;
+        pub const f_valueText: usize = 0x338;
+        pub const f_maxValueText: usize = 0x340;
+        pub const f__colourProvider_k__BackingField: usize = 0x348;
+        pub const f__Caption_k__BackingField: usize = 0x358;
+        pub const f_value: usize = 0x360;
+        pub const f_maxValue: usize = 0x368;
+        pub const f__accentColour_k__BackingField: usize = 0x378;
+        pub const f__TooltipText_k__BackingField: usize = 0x3C0;
+    }
+    pub mod t_osu_Game_Screens_RankingV2_Argon_ArgonTotalScorePanel {
+        pub const f__TransformDelay_k__BackingField: usize = 0x10;
+        pub const f__RemoveCompletedTransforms_k__BackingField: usize = 0x20;
+        pub const f_lastUpdateTransformsTime: usize = 0x18;
+        pub const f_targetGroupingTrackers: usize = 0x8;
+        pub const f__renderer_k__BackingField: usize = 0x28;
+        pub const f__IsDisposed_k__BackingField: usize = 0x140;
+        pub const f_unbindComplete: usize = 0x141;
+        pub const f_loadState: usize = 0x100;
+        pub const f__LoadThread_k__BackingField: usize = 0x30;
+        pub const f_LoadLock: usize = 0x38;
+        pub const f__ChildID_k__BackingField: usize = 0xE0;
+        pub const f__IsAlive_k__BackingField: usize = 0x142;
+        pub const f_depth: usize = 0x104;
+        pub const f_OnUpdate: usize = 0x40;
+        pub const f_OnLoadComplete: usize = 0x48;
+        pub const f_Invalidated: usize = 0x50;
+        pub const f_OnDispose: usize = 0x58;
+        pub const f_OnUnbindAllBindables: usize = 0x60;
+        pub const f_scheduler: usize = 0x68;
+        pub const f_x: usize = 0x108;
+        pub const f_y: usize = 0x10C;
+        pub const f_relativePositionAxes: usize = 0x110;
+        pub const f_width: usize = 0x114;
+        pub const f_height: usize = 0x118;
+        pub const f_relativeSizeAxes: usize = 0x11C;
+        pub const f_drawSizeBacking: usize = 0x70;
+        pub const f_bypassAutoSizeAxes: usize = 0x120;
+        pub const f_bypassAutoSizeAdditionalAxes: usize = 0x124;
+        pub const f_fillAspectRatio: usize = 0x128;
+        pub const f_fillMode: usize = 0x12C;
+        pub const f_rotation: usize = 0x130;
+        pub const f_origin: usize = 0x134;
+        pub const f_anchor: usize = 0x138;
+        pub const f_alpha: usize = 0x13C;
+        pub const f_alwaysPresent: usize = 0x143;
+        pub const f_customClock: usize = 0x78;
+        pub const f_clock: usize = 0x80;
+        pub const f_ProcessCustomClock: usize = 0x144;
+        pub const f_lifetimeStart: usize = 0xE8;
+        pub const f_lifetimeEnd: usize = 0xF0;
+        pub const f_LifetimeChanged: usize = 0x88;
+        pub const f_parent: usize = 0x90;
+        pub const f_proxy: usize = 0x98;
+        pub const f__IsMaskedAway_k__BackingField: usize = 0x145;
+        pub const f_maskingBacking: usize = 0xA0;
+        pub const f_screenSpaceDrawQuadBacking: usize = 0xA8;
+        pub const f_drawInfoBacking: usize = 0xB0;
+        pub const f_drawColourInfoBacking: usize = 0xB8;
+        pub const f_requiredParentSizeToFitBacking: usize = 0xC0;
+        pub const f_layoutList: usize = 0xC8;
+        pub const f__InvalidationID_k__BackingField: usize = 0xF8;
+        pub const f_drawNodes: usize = 0xD0;
+        pub const f__RequestsNonPositionalInput_k__BackingField: usize = 0x146;
+        pub const f__RequestsPositionalInput_k__BackingField: usize = 0x147;
+        pub const f_RequestsNonPositionalInputSubTree: usize = 0x148;
+        pub const f_RequestsPositionalInputSubTree: usize = 0x149;
+        pub const f__HasFocus_k__BackingField: usize = 0x14A;
+        pub const f__IsHovered_k__BackingField: usize = 0x14B;
+        pub const f__IsDragged_k__BackingField: usize = 0x14C;
+        pub const f_Name: usize = 0xD8;
+        pub const f_lastMaskingBounds: usize = 0x150;
+        pub const f_margin: usize = 0x164;
+        pub const f_scale: usize = 0x174;
+        pub const f_shear: usize = 0x17C;
+        pub const f_customOrigin: usize = 0x184;
+        pub const f_customRelativeAnchorPosition: usize = 0x18C;
+        pub const f_colour: usize = 0x194;
+        pub const f_blending: usize = 0x1D8;
+        pub const f_invalidationList: usize = 0x1F0;
+        pub const f__Dependencies_k__BackingField: usize = 0x200;
+        pub const f_disposalCancellationSource: usize = 0x208;
+        pub const f_loadingComponents: usize = 0x210;
+        pub const f_ChildBecameAlive: usize = 0x218;
+        pub const f_ChildDied: usize = 0x220;
+        pub const f_ChildDepthChanged: usize = 0x228;
+        pub const f_internalChildren: usize = 0x230;
+        pub const f_aliveInternalChildren: usize = 0x238;
+        pub const f_currentChildID: usize = 0x268;
+        pub const f_schedulerAfterChildren: usize = 0x240;
+        pub const f_childMaskingBoundsBacking: usize = 0x248;
+        pub const f_hasCustomDrawNode: usize = 0x28C;
+        pub const f__Shader_k__BackingField: usize = 0x250;
+        pub const f_forceLocalVertexBatch: usize = 0x28D;
+        pub const f_masking: usize = 0x28E;
+        pub const f_maskingSmoothness: usize = 0x270;
+        pub const f_cornerRadius: usize = 0x274;
+        pub const f_cornerExponent: usize = 0x278;
+        pub const f_borderThickness: usize = 0x27C;
+        pub const f_autoSizeAxes: usize = 0x280;
+        pub const f__AutoSizeDuration_k__BackingField: usize = 0x284;
+        pub const f__AutoSizeEasing_k__BackingField: usize = 0x288;
+        pub const f_OnAutoSize: usize = 0x258;
+        pub const f_childrenSizeDependencies: usize = 0x260;
+        pub const f_isComputingChildrenSizeDependencies: usize = 0x28F;
+        pub const f_borderColour: usize = 0x290;
+        pub const f_edgeEffect: usize = 0x2D4;
+        pub const f_padding: usize = 0x2FC;
+        pub const f_relativeChildSize: usize = 0x30C;
+        pub const f_relativeChildOffset: usize = 0x314;
+        pub const f_scoreContainer: usize = 0x320;
+        pub const f_perfectIndicator: usize = 0x328;
+        pub const f_personalBestIndicator: usize = 0x330;
+        pub const f_personalBestFlash: usize = 0x338;
+        pub const f_totalScoreText: usize = 0x340;
+        pub const f__score_k__BackingField: usize = 0x348;
+        pub const f__realm_k__BackingField: usize = 0x350;
+        pub const f__api_k__BackingField: usize = 0x358;
+        pub const f__scoringMode_k__BackingField: usize = 0x360;
+        pub const f__UsesFixedAnchor_k__BackingField: usize = 0x370;
+        pub const f__GroupNumber_k__BackingField: usize = 0x368;
+    }
+    pub mod t_osu_Game_Screens_RankingV2_Argon_ArgonTotalScorePanel___c__DisplayClass25_0 {
+        pub const f___4__this: usize = 0x8;
+        pub const f_newScore: usize = 0x10;
+    }
+    pub mod t_osu_Game_Screens_RankingV2_Argon_ArgonTotalScorePanel_PerfectIndicator {
+        pub const f__TransformDelay_k__BackingField: usize = 0x10;
+        pub const f__RemoveCompletedTransforms_k__BackingField: usize = 0x20;
+        pub const f_lastUpdateTransformsTime: usize = 0x18;
+        pub const f_targetGroupingTrackers: usize = 0x8;
+        pub const f__renderer_k__BackingField: usize = 0x28;
+        pub const f__IsDisposed_k__BackingField: usize = 0x140;
+        pub const f_unbindComplete: usize = 0x141;
+        pub const f_loadState: usize = 0x100;
+        pub const f__LoadThread_k__BackingField: usize = 0x30;
+        pub const f_LoadLock: usize = 0x38;
+        pub const f__ChildID_k__BackingField: usize = 0xE0;
+        pub const f__IsAlive_k__BackingField: usize = 0x142;
+        pub const f_depth: usize = 0x104;
+        pub const f_OnUpdate: usize = 0x40;
+        pub const f_OnLoadComplete: usize = 0x48;
+        pub const f_Invalidated: usize = 0x50;
+        pub const f_OnDispose: usize = 0x58;
+        pub const f_OnUnbindAllBindables: usize = 0x60;
+        pub const f_scheduler: usize = 0x68;
+        pub const f_x: usize = 0x108;
+        pub const f_y: usize = 0x10C;
+        pub const f_relativePositionAxes: usize = 0x110;
+        pub const f_width: usize = 0x114;
+        pub const f_height: usize = 0x118;
+        pub const f_relativeSizeAxes: usize = 0x11C;
+        pub const f_drawSizeBacking: usize = 0x70;
+        pub const f_bypassAutoSizeAxes: usize = 0x120;
+        pub const f_bypassAutoSizeAdditionalAxes: usize = 0x124;
+        pub const f_fillAspectRatio: usize = 0x128;
+        pub const f_fillMode: usize = 0x12C;
+        pub const f_rotation: usize = 0x130;
+        pub const f_origin: usize = 0x134;
+        pub const f_anchor: usize = 0x138;
+        pub const f_alpha: usize = 0x13C;
+        pub const f_alwaysPresent: usize = 0x143;
+        pub const f_customClock: usize = 0x78;
+        pub const f_clock: usize = 0x80;
+        pub const f_ProcessCustomClock: usize = 0x144;
+        pub const f_lifetimeStart: usize = 0xE8;
+        pub const f_lifetimeEnd: usize = 0xF0;
+        pub const f_LifetimeChanged: usize = 0x88;
+        pub const f_parent: usize = 0x90;
+        pub const f_proxy: usize = 0x98;
+        pub const f__IsMaskedAway_k__BackingField: usize = 0x145;
+        pub const f_maskingBacking: usize = 0xA0;
+        pub const f_screenSpaceDrawQuadBacking: usize = 0xA8;
+        pub const f_drawInfoBacking: usize = 0xB0;
+        pub const f_drawColourInfoBacking: usize = 0xB8;
+        pub const f_requiredParentSizeToFitBacking: usize = 0xC0;
+        pub const f_layoutList: usize = 0xC8;
+        pub const f__InvalidationID_k__BackingField: usize = 0xF8;
+        pub const f_drawNodes: usize = 0xD0;
+        pub const f__RequestsNonPositionalInput_k__BackingField: usize = 0x146;
+        pub const f__RequestsPositionalInput_k__BackingField: usize = 0x147;
+        pub const f_RequestsNonPositionalInputSubTree: usize = 0x148;
+        pub const f_RequestsPositionalInputSubTree: usize = 0x149;
+        pub const f__HasFocus_k__BackingField: usize = 0x14A;
+        pub const f__IsHovered_k__BackingField: usize = 0x14B;
+        pub const f__IsDragged_k__BackingField: usize = 0x14C;
+        pub const f_Name: usize = 0xD8;
+        pub const f_lastMaskingBounds: usize = 0x150;
+        pub const f_margin: usize = 0x164;
+        pub const f_scale: usize = 0x174;
+        pub const f_shear: usize = 0x17C;
+        pub const f_customOrigin: usize = 0x184;
+        pub const f_customRelativeAnchorPosition: usize = 0x18C;
+        pub const f_colour: usize = 0x194;
+        pub const f_blending: usize = 0x1D8;
+        pub const f_invalidationList: usize = 0x1F0;
+        pub const f__Dependencies_k__BackingField: usize = 0x200;
+        pub const f_disposalCancellationSource: usize = 0x208;
+        pub const f_loadingComponents: usize = 0x210;
+        pub const f_ChildBecameAlive: usize = 0x218;
+        pub const f_ChildDied: usize = 0x220;
+        pub const f_ChildDepthChanged: usize = 0x228;
+        pub const f_internalChildren: usize = 0x230;
+        pub const f_aliveInternalChildren: usize = 0x238;
+        pub const f_currentChildID: usize = 0x268;
+        pub const f_schedulerAfterChildren: usize = 0x240;
+        pub const f_childMaskingBoundsBacking: usize = 0x248;
+        pub const f_hasCustomDrawNode: usize = 0x28C;
+        pub const f__Shader_k__BackingField: usize = 0x250;
+        pub const f_forceLocalVertexBatch: usize = 0x28D;
+        pub const f_masking: usize = 0x28E;
+        pub const f_maskingSmoothness: usize = 0x270;
+        pub const f_cornerRadius: usize = 0x274;
+        pub const f_cornerExponent: usize = 0x278;
+        pub const f_borderThickness: usize = 0x27C;
+        pub const f_autoSizeAxes: usize = 0x280;
+        pub const f__AutoSizeDuration_k__BackingField: usize = 0x284;
+        pub const f__AutoSizeEasing_k__BackingField: usize = 0x288;
+        pub const f_OnAutoSize: usize = 0x258;
+        pub const f_childrenSizeDependencies: usize = 0x260;
+        pub const f_isComputingChildrenSizeDependencies: usize = 0x28F;
+        pub const f_borderColour: usize = 0x290;
+        pub const f_edgeEffect: usize = 0x2D4;
+        pub const f_padding: usize = 0x2FC;
+        pub const f_relativeChildSize: usize = 0x30C;
+        pub const f_relativeChildOffset: usize = 0x314;
+        pub const f_star: usize = 0x320;
+        pub const f_sparkle: usize = 0x328;
+        pub const f_textAdditive: usize = 0x330;
+    }
+    pub mod t_osu_Game_Screens_RankingV2_Argon_ArgonTotalScorePanel_TotalScoreCounter {
+        pub const f__TransformDelay_k__BackingField: usize = 0x10;
+        pub const f__RemoveCompletedTransforms_k__BackingField: usize = 0x20;
+        pub const f_lastUpdateTransformsTime: usize = 0x18;
+        pub const f_targetGroupingTrackers: usize = 0x8;
+        pub const f__renderer_k__BackingField: usize = 0x28;
+        pub const f__IsDisposed_k__BackingField: usize = 0x140;
+        pub const f_unbindComplete: usize = 0x141;
+        pub const f_loadState: usize = 0x100;
+        pub const f__LoadThread_k__BackingField: usize = 0x30;
+        pub const f_LoadLock: usize = 0x38;
+        pub const f__ChildID_k__BackingField: usize = 0xE0;
+        pub const f__IsAlive_k__BackingField: usize = 0x142;
+        pub const f_depth: usize = 0x104;
+        pub const f_OnUpdate: usize = 0x40;
+        pub const f_OnLoadComplete: usize = 0x48;
+        pub const f_Invalidated: usize = 0x50;
+        pub const f_OnDispose: usize = 0x58;
+        pub const f_OnUnbindAllBindables: usize = 0x60;
+        pub const f_scheduler: usize = 0x68;
+        pub const f_x: usize = 0x108;
+        pub const f_y: usize = 0x10C;
+        pub const f_relativePositionAxes: usize = 0x110;
+        pub const f_width: usize = 0x114;
+        pub const f_height: usize = 0x118;
+        pub const f_relativeSizeAxes: usize = 0x11C;
+        pub const f_drawSizeBacking: usize = 0x70;
+        pub const f_bypassAutoSizeAxes: usize = 0x120;
+        pub const f_bypassAutoSizeAdditionalAxes: usize = 0x124;
+        pub const f_fillAspectRatio: usize = 0x128;
+        pub const f_fillMode: usize = 0x12C;
+        pub const f_rotation: usize = 0x130;
+        pub const f_origin: usize = 0x134;
+        pub const f_anchor: usize = 0x138;
+        pub const f_alpha: usize = 0x13C;
+        pub const f_alwaysPresent: usize = 0x143;
+        pub const f_customClock: usize = 0x78;
+        pub const f_clock: usize = 0x80;
+        pub const f_ProcessCustomClock: usize = 0x144;
+        pub const f_lifetimeStart: usize = 0xE8;
+        pub const f_lifetimeEnd: usize = 0xF0;
+        pub const f_LifetimeChanged: usize = 0x88;
+        pub const f_parent: usize = 0x90;
+        pub const f_proxy: usize = 0x98;
+        pub const f__IsMaskedAway_k__BackingField: usize = 0x145;
+        pub const f_maskingBacking: usize = 0xA0;
+        pub const f_screenSpaceDrawQuadBacking: usize = 0xA8;
+        pub const f_drawInfoBacking: usize = 0xB0;
+        pub const f_drawColourInfoBacking: usize = 0xB8;
+        pub const f_requiredParentSizeToFitBacking: usize = 0xC0;
+        pub const f_layoutList: usize = 0xC8;
+        pub const f__InvalidationID_k__BackingField: usize = 0xF8;
+        pub const f_drawNodes: usize = 0xD0;
+        pub const f__RequestsNonPositionalInput_k__BackingField: usize = 0x146;
+        pub const f__RequestsPositionalInput_k__BackingField: usize = 0x147;
+        pub const f_RequestsNonPositionalInputSubTree: usize = 0x148;
+        pub const f_RequestsPositionalInputSubTree: usize = 0x149;
+        pub const f__HasFocus_k__BackingField: usize = 0x14A;
+        pub const f__IsHovered_k__BackingField: usize = 0x14B;
+        pub const f__IsDragged_k__BackingField: usize = 0x14C;
+        pub const f_Name: usize = 0xD8;
+        pub const f_lastMaskingBounds: usize = 0x150;
+        pub const f_margin: usize = 0x164;
+        pub const f_scale: usize = 0x174;
+        pub const f_shear: usize = 0x17C;
+        pub const f_customOrigin: usize = 0x184;
+        pub const f_customRelativeAnchorPosition: usize = 0x18C;
+        pub const f_colour: usize = 0x194;
+        pub const f_blending: usize = 0x1D8;
+        pub const f_invalidationList: usize = 0x1F0;
+        pub const f__Dependencies_k__BackingField: usize = 0x200;
+        pub const f_disposalCancellationSource: usize = 0x208;
+        pub const f_loadingComponents: usize = 0x210;
+        pub const f_ChildBecameAlive: usize = 0x218;
+        pub const f_ChildDied: usize = 0x220;
+        pub const f_ChildDepthChanged: usize = 0x228;
+        pub const f_internalChildren: usize = 0x230;
+        pub const f_aliveInternalChildren: usize = 0x238;
+        pub const f_currentChildID: usize = 0x268;
+        pub const f_schedulerAfterChildren: usize = 0x240;
+        pub const f_childMaskingBoundsBacking: usize = 0x248;
+        pub const f_hasCustomDrawNode: usize = 0x28C;
+        pub const f__Shader_k__BackingField: usize = 0x250;
+        pub const f_forceLocalVertexBatch: usize = 0x28D;
+        pub const f_masking: usize = 0x28E;
+        pub const f_maskingSmoothness: usize = 0x270;
+        pub const f_cornerRadius: usize = 0x274;
+        pub const f_cornerExponent: usize = 0x278;
+        pub const f_borderThickness: usize = 0x27C;
+        pub const f_autoSizeAxes: usize = 0x280;
+        pub const f__AutoSizeDuration_k__BackingField: usize = 0x284;
+        pub const f__AutoSizeEasing_k__BackingField: usize = 0x288;
+        pub const f_OnAutoSize: usize = 0x258;
+        pub const f_childrenSizeDependencies: usize = 0x260;
+        pub const f_isComputingChildrenSizeDependencies: usize = 0x28F;
+        pub const f_borderColour: usize = 0x290;
+        pub const f_edgeEffect: usize = 0x2D4;
+        pub const f_padding: usize = 0x2FC;
+        pub const f_relativeChildSize: usize = 0x30C;
+        pub const f_relativeChildOffset: usize = 0x314;
+        pub const f_enumeratorVersion: usize = 0x330;
+        pub const f_internalChildrenAsT: usize = 0x320;
+        pub const f_aliveInternalChildrenAsT: usize = 0x328;
+        pub const f_current: usize = 0x338;
+        pub const f_displayedCountText: usize = 0x340;
+        pub const f__DrawableCount_k__BackingField: usize = 0x348;
+        pub const f_displayedCount: usize = 0x350;
+    }
+    pub mod t_osu_Game_Screens_RankingV2_Argon_GradedCirclesV2 {
+        pub const f__TransformDelay_k__BackingField: usize = 0x10;
+        pub const f__RemoveCompletedTransforms_k__BackingField: usize = 0x20;
+        pub const f_lastUpdateTransformsTime: usize = 0x18;
+        pub const f_targetGroupingTrackers: usize = 0x8;
+        pub const f__renderer_k__BackingField: usize = 0x28;
+        pub const f__IsDisposed_k__BackingField: usize = 0x140;
+        pub const f_unbindComplete: usize = 0x141;
+        pub const f_loadState: usize = 0x100;
+        pub const f__LoadThread_k__BackingField: usize = 0x30;
+        pub const f_LoadLock: usize = 0x38;
+        pub const f__ChildID_k__BackingField: usize = 0xE0;
+        pub const f__IsAlive_k__BackingField: usize = 0x142;
+        pub const f_depth: usize = 0x104;
+        pub const f_OnUpdate: usize = 0x40;
+        pub const f_OnLoadComplete: usize = 0x48;
+        pub const f_Invalidated: usize = 0x50;
+        pub const f_OnDispose: usize = 0x58;
+        pub const f_OnUnbindAllBindables: usize = 0x60;
+        pub const f_scheduler: usize = 0x68;
+        pub const f_x: usize = 0x108;
+        pub const f_y: usize = 0x10C;
+        pub const f_relativePositionAxes: usize = 0x110;
+        pub const f_width: usize = 0x114;
+        pub const f_height: usize = 0x118;
+        pub const f_relativeSizeAxes: usize = 0x11C;
+        pub const f_drawSizeBacking: usize = 0x70;
+        pub const f_bypassAutoSizeAxes: usize = 0x120;
+        pub const f_bypassAutoSizeAdditionalAxes: usize = 0x124;
+        pub const f_fillAspectRatio: usize = 0x128;
+        pub const f_fillMode: usize = 0x12C;
+        pub const f_rotation: usize = 0x130;
+        pub const f_origin: usize = 0x134;
+        pub const f_anchor: usize = 0x138;
+        pub const f_alpha: usize = 0x13C;
+        pub const f_alwaysPresent: usize = 0x143;
+        pub const f_customClock: usize = 0x78;
+        pub const f_clock: usize = 0x80;
+        pub const f_ProcessCustomClock: usize = 0x144;
+        pub const f_lifetimeStart: usize = 0xE8;
+        pub const f_lifetimeEnd: usize = 0xF0;
+        pub const f_LifetimeChanged: usize = 0x88;
+        pub const f_parent: usize = 0x90;
+        pub const f_proxy: usize = 0x98;
+        pub const f__IsMaskedAway_k__BackingField: usize = 0x145;
+        pub const f_maskingBacking: usize = 0xA0;
+        pub const f_screenSpaceDrawQuadBacking: usize = 0xA8;
+        pub const f_drawInfoBacking: usize = 0xB0;
+        pub const f_drawColourInfoBacking: usize = 0xB8;
+        pub const f_requiredParentSizeToFitBacking: usize = 0xC0;
+        pub const f_layoutList: usize = 0xC8;
+        pub const f__InvalidationID_k__BackingField: usize = 0xF8;
+        pub const f_drawNodes: usize = 0xD0;
+        pub const f__RequestsNonPositionalInput_k__BackingField: usize = 0x146;
+        pub const f__RequestsPositionalInput_k__BackingField: usize = 0x147;
+        pub const f_RequestsNonPositionalInputSubTree: usize = 0x148;
+        pub const f_RequestsPositionalInputSubTree: usize = 0x149;
+        pub const f__HasFocus_k__BackingField: usize = 0x14A;
+        pub const f__IsHovered_k__BackingField: usize = 0x14B;
+        pub const f__IsDragged_k__BackingField: usize = 0x14C;
+        pub const f_Name: usize = 0xD8;
+        pub const f_lastMaskingBounds: usize = 0x150;
+        pub const f_margin: usize = 0x164;
+        pub const f_scale: usize = 0x174;
+        pub const f_shear: usize = 0x17C;
+        pub const f_customOrigin: usize = 0x184;
+        pub const f_customRelativeAnchorPosition: usize = 0x18C;
+        pub const f_colour: usize = 0x194;
+        pub const f_blending: usize = 0x1D8;
+        pub const f_invalidationList: usize = 0x1F0;
+        pub const f__Dependencies_k__BackingField: usize = 0x200;
+        pub const f_disposalCancellationSource: usize = 0x208;
+        pub const f_loadingComponents: usize = 0x210;
+        pub const f_ChildBecameAlive: usize = 0x218;
+        pub const f_ChildDied: usize = 0x220;
+        pub const f_ChildDepthChanged: usize = 0x228;
+        pub const f_internalChildren: usize = 0x230;
+        pub const f_aliveInternalChildren: usize = 0x238;
+        pub const f_currentChildID: usize = 0x268;
+        pub const f_schedulerAfterChildren: usize = 0x240;
+        pub const f_childMaskingBoundsBacking: usize = 0x248;
+        pub const f_hasCustomDrawNode: usize = 0x28C;
+        pub const f__Shader_k__BackingField: usize = 0x250;
+        pub const f_forceLocalVertexBatch: usize = 0x28D;
+        pub const f_masking: usize = 0x28E;
+        pub const f_maskingSmoothness: usize = 0x270;
+        pub const f_cornerRadius: usize = 0x274;
+        pub const f_cornerExponent: usize = 0x278;
+        pub const f_borderThickness: usize = 0x27C;
+        pub const f_autoSizeAxes: usize = 0x280;
+        pub const f__AutoSizeDuration_k__BackingField: usize = 0x284;
+        pub const f__AutoSizeEasing_k__BackingField: usize = 0x288;
+        pub const f_OnAutoSize: usize = 0x258;
+        pub const f_childrenSizeDependencies: usize = 0x260;
+        pub const f_isComputingChildrenSizeDependencies: usize = 0x28F;
+        pub const f_borderColour: usize = 0x290;
+        pub const f_edgeEffect: usize = 0x2D4;
+        pub const f_padding: usize = 0x2FC;
+        pub const f_relativeChildSize: usize = 0x30C;
+        pub const f_relativeChildOffset: usize = 0x314;
+        pub const f_enumeratorVersion: usize = 0x330;
+        pub const f_internalChildrenAsT: usize = 0x320;
+        pub const f_aliveInternalChildrenAsT: usize = 0x328;
+        pub const f_progress: usize = 0x338;
+    }
+    pub mod t_osu_Game_Screens_RankingV2_Argon_GradedCirclesV2_GradedCircle {
+        pub const f__TransformDelay_k__BackingField: usize = 0x10;
+        pub const f__RemoveCompletedTransforms_k__BackingField: usize = 0x20;
+        pub const f_lastUpdateTransformsTime: usize = 0x18;
+        pub const f_targetGroupingTrackers: usize = 0x8;
+        pub const f__renderer_k__BackingField: usize = 0x28;
+        pub const f__IsDisposed_k__BackingField: usize = 0x140;
+        pub const f_unbindComplete: usize = 0x141;
+        pub const f_loadState: usize = 0x100;
+        pub const f__LoadThread_k__BackingField: usize = 0x30;
+        pub const f_LoadLock: usize = 0x38;
+        pub const f__ChildID_k__BackingField: usize = 0xE0;
+        pub const f__IsAlive_k__BackingField: usize = 0x142;
+        pub const f_depth: usize = 0x104;
+        pub const f_OnUpdate: usize = 0x40;
+        pub const f_OnLoadComplete: usize = 0x48;
+        pub const f_Invalidated: usize = 0x50;
+        pub const f_OnDispose: usize = 0x58;
+        pub const f_OnUnbindAllBindables: usize = 0x60;
+        pub const f_scheduler: usize = 0x68;
+        pub const f_x: usize = 0x108;
+        pub const f_y: usize = 0x10C;
+        pub const f_relativePositionAxes: usize = 0x110;
+        pub const f_width: usize = 0x114;
+        pub const f_height: usize = 0x118;
+        pub const f_relativeSizeAxes: usize = 0x11C;
+        pub const f_drawSizeBacking: usize = 0x70;
+        pub const f_bypassAutoSizeAxes: usize = 0x120;
+        pub const f_bypassAutoSizeAdditionalAxes: usize = 0x124;
+        pub const f_fillAspectRatio: usize = 0x128;
+        pub const f_fillMode: usize = 0x12C;
+        pub const f_rotation: usize = 0x130;
+        pub const f_origin: usize = 0x134;
+        pub const f_anchor: usize = 0x138;
+        pub const f_alpha: usize = 0x13C;
+        pub const f_alwaysPresent: usize = 0x143;
+        pub const f_customClock: usize = 0x78;
+        pub const f_clock: usize = 0x80;
+        pub const f_ProcessCustomClock: usize = 0x144;
+        pub const f_lifetimeStart: usize = 0xE8;
+        pub const f_lifetimeEnd: usize = 0xF0;
+        pub const f_LifetimeChanged: usize = 0x88;
+        pub const f_parent: usize = 0x90;
+        pub const f_proxy: usize = 0x98;
+        pub const f__IsMaskedAway_k__BackingField: usize = 0x145;
+        pub const f_maskingBacking: usize = 0xA0;
+        pub const f_screenSpaceDrawQuadBacking: usize = 0xA8;
+        pub const f_drawInfoBacking: usize = 0xB0;
+        pub const f_drawColourInfoBacking: usize = 0xB8;
+        pub const f_requiredParentSizeToFitBacking: usize = 0xC0;
+        pub const f_layoutList: usize = 0xC8;
+        pub const f__InvalidationID_k__BackingField: usize = 0xF8;
+        pub const f_drawNodes: usize = 0xD0;
+        pub const f__RequestsNonPositionalInput_k__BackingField: usize = 0x146;
+        pub const f__RequestsPositionalInput_k__BackingField: usize = 0x147;
+        pub const f_RequestsNonPositionalInputSubTree: usize = 0x148;
+        pub const f_RequestsPositionalInputSubTree: usize = 0x149;
+        pub const f__HasFocus_k__BackingField: usize = 0x14A;
+        pub const f__IsHovered_k__BackingField: usize = 0x14B;
+        pub const f__IsDragged_k__BackingField: usize = 0x14C;
+        pub const f_Name: usize = 0xD8;
+        pub const f_lastMaskingBounds: usize = 0x150;
+        pub const f_margin: usize = 0x164;
+        pub const f_scale: usize = 0x174;
+        pub const f_shear: usize = 0x17C;
+        pub const f_customOrigin: usize = 0x184;
+        pub const f_customRelativeAnchorPosition: usize = 0x18C;
+        pub const f_colour: usize = 0x194;
+        pub const f_blending: usize = 0x1D8;
+        pub const f_invalidationList: usize = 0x1F0;
+        pub const f__TextureShader_k__BackingField: usize = 0x200;
+        pub const f_textureRelativeSizeAxes: usize = 0x220;
+        pub const f_texture: usize = 0x208;
+        pub const f_inflationAmountBacking: usize = 0x210;
+        pub const f_conservativeScreenSpaceDrawQuadBacking: usize = 0x218;
+        pub const f_textureRectangle: usize = 0x224;
+        pub const f_edgeSmoothness: usize = 0x234;
+        pub const f_progress: usize = 0x240;
+        pub const f_innerRadius: usize = 0x248;
+        pub const f_roundedCaps: usize = 0x24C;
+        pub const f_startProgress: usize = 0x250;
+        pub const f_endProgress: usize = 0x258;
+    }
+    pub mod t_osu_Game_Screens_RankingV2_Extended_BeatmapInfoPanel {
+        pub const f__TransformDelay_k__BackingField: usize = 0x10;
+        pub const f__RemoveCompletedTransforms_k__BackingField: usize = 0x20;
+        pub const f_lastUpdateTransformsTime: usize = 0x18;
+        pub const f_targetGroupingTrackers: usize = 0x8;
+        pub const f__renderer_k__BackingField: usize = 0x28;
+        pub const f__IsDisposed_k__BackingField: usize = 0x140;
+        pub const f_unbindComplete: usize = 0x141;
+        pub const f_loadState: usize = 0x100;
+        pub const f__LoadThread_k__BackingField: usize = 0x30;
+        pub const f_LoadLock: usize = 0x38;
+        pub const f__ChildID_k__BackingField: usize = 0xE0;
+        pub const f__IsAlive_k__BackingField: usize = 0x142;
+        pub const f_depth: usize = 0x104;
+        pub const f_OnUpdate: usize = 0x40;
+        pub const f_OnLoadComplete: usize = 0x48;
+        pub const f_Invalidated: usize = 0x50;
+        pub const f_OnDispose: usize = 0x58;
+        pub const f_OnUnbindAllBindables: usize = 0x60;
+        pub const f_scheduler: usize = 0x68;
+        pub const f_x: usize = 0x108;
+        pub const f_y: usize = 0x10C;
+        pub const f_relativePositionAxes: usize = 0x110;
+        pub const f_width: usize = 0x114;
+        pub const f_height: usize = 0x118;
+        pub const f_relativeSizeAxes: usize = 0x11C;
+        pub const f_drawSizeBacking: usize = 0x70;
+        pub const f_bypassAutoSizeAxes: usize = 0x120;
+        pub const f_bypassAutoSizeAdditionalAxes: usize = 0x124;
+        pub const f_fillAspectRatio: usize = 0x128;
+        pub const f_fillMode: usize = 0x12C;
+        pub const f_rotation: usize = 0x130;
+        pub const f_origin: usize = 0x134;
+        pub const f_anchor: usize = 0x138;
+        pub const f_alpha: usize = 0x13C;
+        pub const f_alwaysPresent: usize = 0x143;
+        pub const f_customClock: usize = 0x78;
+        pub const f_clock: usize = 0x80;
+        pub const f_ProcessCustomClock: usize = 0x144;
+        pub const f_lifetimeStart: usize = 0xE8;
+        pub const f_lifetimeEnd: usize = 0xF0;
+        pub const f_LifetimeChanged: usize = 0x88;
+        pub const f_parent: usize = 0x90;
+        pub const f_proxy: usize = 0x98;
+        pub const f__IsMaskedAway_k__BackingField: usize = 0x145;
+        pub const f_maskingBacking: usize = 0xA0;
+        pub const f_screenSpaceDrawQuadBacking: usize = 0xA8;
+        pub const f_drawInfoBacking: usize = 0xB0;
+        pub const f_drawColourInfoBacking: usize = 0xB8;
+        pub const f_requiredParentSizeToFitBacking: usize = 0xC0;
+        pub const f_layoutList: usize = 0xC8;
+        pub const f__InvalidationID_k__BackingField: usize = 0xF8;
+        pub const f_drawNodes: usize = 0xD0;
+        pub const f__RequestsNonPositionalInput_k__BackingField: usize = 0x146;
+        pub const f__RequestsPositionalInput_k__BackingField: usize = 0x147;
+        pub const f_RequestsNonPositionalInputSubTree: usize = 0x148;
+        pub const f_RequestsPositionalInputSubTree: usize = 0x149;
+        pub const f__HasFocus_k__BackingField: usize = 0x14A;
+        pub const f__IsHovered_k__BackingField: usize = 0x14B;
+        pub const f__IsDragged_k__BackingField: usize = 0x14C;
+        pub const f_Name: usize = 0xD8;
+        pub const f_lastMaskingBounds: usize = 0x150;
+        pub const f_margin: usize = 0x164;
+        pub const f_scale: usize = 0x174;
+        pub const f_shear: usize = 0x17C;
+        pub const f_customOrigin: usize = 0x184;
+        pub const f_customRelativeAnchorPosition: usize = 0x18C;
+        pub const f_colour: usize = 0x194;
+        pub const f_blending: usize = 0x1D8;
+        pub const f_invalidationList: usize = 0x1F0;
+        pub const f__Dependencies_k__BackingField: usize = 0x200;
+        pub const f_disposalCancellationSource: usize = 0x208;
+        pub const f_loadingComponents: usize = 0x210;
+        pub const f_ChildBecameAlive: usize = 0x218;
+        pub const f_ChildDied: usize = 0x220;
+        pub const f_ChildDepthChanged: usize = 0x228;
+        pub const f_internalChildren: usize = 0x230;
+        pub const f_aliveInternalChildren: usize = 0x238;
+        pub const f_currentChildID: usize = 0x268;
+        pub const f_schedulerAfterChildren: usize = 0x240;
+        pub const f_childMaskingBoundsBacking: usize = 0x248;
+        pub const f_hasCustomDrawNode: usize = 0x28C;
+        pub const f__Shader_k__BackingField: usize = 0x250;
+        pub const f_forceLocalVertexBatch: usize = 0x28D;
+        pub const f_masking: usize = 0x28E;
+        pub const f_maskingSmoothness: usize = 0x270;
+        pub const f_cornerRadius: usize = 0x274;
+        pub const f_cornerExponent: usize = 0x278;
+        pub const f_borderThickness: usize = 0x27C;
+        pub const f_autoSizeAxes: usize = 0x280;
+        pub const f__AutoSizeDuration_k__BackingField: usize = 0x284;
+        pub const f__AutoSizeEasing_k__BackingField: usize = 0x288;
+        pub const f_OnAutoSize: usize = 0x258;
+        pub const f_childrenSizeDependencies: usize = 0x260;
+        pub const f_isComputingChildrenSizeDependencies: usize = 0x28F;
+        pub const f_borderColour: usize = 0x290;
+        pub const f_edgeEffect: usize = 0x2D4;
+        pub const f_padding: usize = 0x2FC;
+        pub const f_relativeChildSize: usize = 0x30C;
+        pub const f_relativeChildOffset: usize = 0x314;
+        pub const f_beatmapCover: usize = 0x320;
+        pub const f_statusPill: usize = 0x328;
+        pub const f_titleText: usize = 0x330;
+        pub const f_authorText: usize = 0x338;
+        pub const f_statsContainer: usize = 0x340;
+        pub const f_starRatingDisplay: usize = 0x348;
+        pub const f_difficultyNameFlow: usize = 0x350;
+        pub const f_statisticsFlow: usize = 0x358;
+        pub const f__beatmap_k__BackingField: usize = 0x360;
+        pub const f__score_k__BackingField: usize = 0x368;
+        pub const f__difficultyCache_k__BackingField: usize = 0x370;
+        pub const f_cancellationTokenSource: usize = 0x378;
+    }
+    pub mod t_osu_Game_Screens_RankingV2_Extended_BeatmapInfoPanel___c__DisplayClass23_0 {
+        pub const f_rulesetInstance: usize = 0x8;
+        pub const f___4__this: usize = 0x10;
+        pub const f_mods: usize = 0x18;
+        pub const f___9__9: usize = 0x20;
+    }
+    pub mod t_osu_Game_Screens_RankingV2_Extended_BeatmapInfoPanel___c__DisplayClass23_1 {
+        pub const f_CS___8__locals1: usize = 0x8;
+        pub const f_difficulty: usize = 0x10;
+    }
+    pub mod t_osu_Game_Screens_RankingV2_Extended_BeatmapInfoPanel___c__DisplayClass23_2 {
+        pub const f_hitObjectCounts: usize = 0x8;
+        pub const f_difficultyStats: usize = 0x10;
+        pub const f_CS___8__locals2: usize = 0x18;
+        pub const f_token: usize = 0x20;
+    }
+    pub mod t_osu_Game_Screens_RankingV2_Extended_PlayerInfoPanel {
+        pub const f__TransformDelay_k__BackingField: usize = 0x10;
+        pub const f__RemoveCompletedTransforms_k__BackingField: usize = 0x20;
+        pub const f_lastUpdateTransformsTime: usize = 0x18;
+        pub const f_targetGroupingTrackers: usize = 0x8;
+        pub const f__renderer_k__BackingField: usize = 0x28;
+        pub const f__IsDisposed_k__BackingField: usize = 0x140;
+        pub const f_unbindComplete: usize = 0x141;
+        pub const f_loadState: usize = 0x100;
+        pub const f__LoadThread_k__BackingField: usize = 0x30;
+        pub const f_LoadLock: usize = 0x38;
+        pub const f__ChildID_k__BackingField: usize = 0xE0;
+        pub const f__IsAlive_k__BackingField: usize = 0x142;
+        pub const f_depth: usize = 0x104;
+        pub const f_OnUpdate: usize = 0x40;
+        pub const f_OnLoadComplete: usize = 0x48;
+        pub const f_Invalidated: usize = 0x50;
+        pub const f_OnDispose: usize = 0x58;
+        pub const f_OnUnbindAllBindables: usize = 0x60;
+        pub const f_scheduler: usize = 0x68;
+        pub const f_x: usize = 0x108;
+        pub const f_y: usize = 0x10C;
+        pub const f_relativePositionAxes: usize = 0x110;
+        pub const f_width: usize = 0x114;
+        pub const f_height: usize = 0x118;
+        pub const f_relativeSizeAxes: usize = 0x11C;
+        pub const f_drawSizeBacking: usize = 0x70;
+        pub const f_bypassAutoSizeAxes: usize = 0x120;
+        pub const f_bypassAutoSizeAdditionalAxes: usize = 0x124;
+        pub const f_fillAspectRatio: usize = 0x128;
+        pub const f_fillMode: usize = 0x12C;
+        pub const f_rotation: usize = 0x130;
+        pub const f_origin: usize = 0x134;
+        pub const f_anchor: usize = 0x138;
+        pub const f_alpha: usize = 0x13C;
+        pub const f_alwaysPresent: usize = 0x143;
+        pub const f_customClock: usize = 0x78;
+        pub const f_clock: usize = 0x80;
+        pub const f_ProcessCustomClock: usize = 0x144;
+        pub const f_lifetimeStart: usize = 0xE8;
+        pub const f_lifetimeEnd: usize = 0xF0;
+        pub const f_LifetimeChanged: usize = 0x88;
+        pub const f_parent: usize = 0x90;
+        pub const f_proxy: usize = 0x98;
+        pub const f__IsMaskedAway_k__BackingField: usize = 0x145;
+        pub const f_maskingBacking: usize = 0xA0;
+        pub const f_screenSpaceDrawQuadBacking: usize = 0xA8;
+        pub const f_drawInfoBacking: usize = 0xB0;
+        pub const f_drawColourInfoBacking: usize = 0xB8;
+        pub const f_requiredParentSizeToFitBacking: usize = 0xC0;
+        pub const f_layoutList: usize = 0xC8;
+        pub const f__InvalidationID_k__BackingField: usize = 0xF8;
+        pub const f_drawNodes: usize = 0xD0;
+        pub const f__RequestsNonPositionalInput_k__BackingField: usize = 0x146;
+        pub const f__RequestsPositionalInput_k__BackingField: usize = 0x147;
+        pub const f_RequestsNonPositionalInputSubTree: usize = 0x148;
+        pub const f_RequestsPositionalInputSubTree: usize = 0x149;
+        pub const f__HasFocus_k__BackingField: usize = 0x14A;
+        pub const f__IsHovered_k__BackingField: usize = 0x14B;
+        pub const f__IsDragged_k__BackingField: usize = 0x14C;
+        pub const f_Name: usize = 0xD8;
+        pub const f_lastMaskingBounds: usize = 0x150;
+        pub const f_margin: usize = 0x164;
+        pub const f_scale: usize = 0x174;
+        pub const f_shear: usize = 0x17C;
+        pub const f_customOrigin: usize = 0x184;
+        pub const f_customRelativeAnchorPosition: usize = 0x18C;
+        pub const f_colour: usize = 0x194;
+        pub const f_blending: usize = 0x1D8;
+        pub const f_invalidationList: usize = 0x1F0;
+        pub const f__Dependencies_k__BackingField: usize = 0x200;
+        pub const f_disposalCancellationSource: usize = 0x208;
+        pub const f_loadingComponents: usize = 0x210;
+        pub const f_ChildBecameAlive: usize = 0x218;
+        pub const f_ChildDied: usize = 0x220;
+        pub const f_ChildDepthChanged: usize = 0x228;
+        pub const f_internalChildren: usize = 0x230;
+        pub const f_aliveInternalChildren: usize = 0x238;
+        pub const f_currentChildID: usize = 0x268;
+        pub const f_schedulerAfterChildren: usize = 0x240;
+        pub const f_childMaskingBoundsBacking: usize = 0x248;
+        pub const f_hasCustomDrawNode: usize = 0x28C;
+        pub const f__Shader_k__BackingField: usize = 0x250;
+        pub const f_forceLocalVertexBatch: usize = 0x28D;
+        pub const f_masking: usize = 0x28E;
+        pub const f_maskingSmoothness: usize = 0x270;
+        pub const f_cornerRadius: usize = 0x274;
+        pub const f_cornerExponent: usize = 0x278;
+        pub const f_borderThickness: usize = 0x27C;
+        pub const f_autoSizeAxes: usize = 0x280;
+        pub const f__AutoSizeDuration_k__BackingField: usize = 0x284;
+        pub const f__AutoSizeEasing_k__BackingField: usize = 0x288;
+        pub const f_OnAutoSize: usize = 0x258;
+        pub const f_childrenSizeDependencies: usize = 0x260;
+        pub const f_isComputingChildrenSizeDependencies: usize = 0x28F;
+        pub const f_borderColour: usize = 0x290;
+        pub const f_edgeEffect: usize = 0x2D4;
+        pub const f_padding: usize = 0x2FC;
+        pub const f_relativeChildSize: usize = 0x30C;
+        pub const f_relativeChildOffset: usize = 0x314;
+        pub const f_userCover: usize = 0x320;
+        pub const f_positionText: usize = 0x328;
+        pub const f_avatar: usize = 0x330;
+        pub const f_usernameSpriteText: usize = 0x338;
+        pub const f_userFlag: usize = 0x340;
+        pub const f_dateSpriteText: usize = 0x348;
+        pub const f_userLookupCancellation: usize = 0x350;
+        pub const f__score_k__BackingField: usize = 0x358;
+        pub const f__userLookupCache_k__BackingField: usize = 0x360;
+    }
+    pub mod t_osu_Game_Screens_RankingV2_Extended_PlayerInfoPanel___c__DisplayClass17_0 {
+        pub const f_t: usize = 0x8;
+        pub const f___4__this: usize = 0x10;
+    }
+    pub mod t_osu_Game_Screens_RankingV2_Extended_ScoreInfoPanel {
+        pub const f__TransformDelay_k__BackingField: usize = 0x10;
+        pub const f__RemoveCompletedTransforms_k__BackingField: usize = 0x20;
+        pub const f_lastUpdateTransformsTime: usize = 0x18;
+        pub const f_targetGroupingTrackers: usize = 0x8;
+        pub const f__renderer_k__BackingField: usize = 0x28;
+        pub const f__IsDisposed_k__BackingField: usize = 0x140;
+        pub const f_unbindComplete: usize = 0x141;
+        pub const f_loadState: usize = 0x100;
+        pub const f__LoadThread_k__BackingField: usize = 0x30;
+        pub const f_LoadLock: usize = 0x38;
+        pub const f__ChildID_k__BackingField: usize = 0xE0;
+        pub const f__IsAlive_k__BackingField: usize = 0x142;
+        pub const f_depth: usize = 0x104;
+        pub const f_OnUpdate: usize = 0x40;
+        pub const f_OnLoadComplete: usize = 0x48;
+        pub const f_Invalidated: usize = 0x50;
+        pub const f_OnDispose: usize = 0x58;
+        pub const f_OnUnbindAllBindables: usize = 0x60;
+        pub const f_scheduler: usize = 0x68;
+        pub const f_x: usize = 0x108;
+        pub const f_y: usize = 0x10C;
+        pub const f_relativePositionAxes: usize = 0x110;
+        pub const f_width: usize = 0x114;
+        pub const f_height: usize = 0x118;
+        pub const f_relativeSizeAxes: usize = 0x11C;
+        pub const f_drawSizeBacking: usize = 0x70;
+        pub const f_bypassAutoSizeAxes: usize = 0x120;
+        pub const f_bypassAutoSizeAdditionalAxes: usize = 0x124;
+        pub const f_fillAspectRatio: usize = 0x128;
+        pub const f_fillMode: usize = 0x12C;
+        pub const f_rotation: usize = 0x130;
+        pub const f_origin: usize = 0x134;
+        pub const f_anchor: usize = 0x138;
+        pub const f_alpha: usize = 0x13C;
+        pub const f_alwaysPresent: usize = 0x143;
+        pub const f_customClock: usize = 0x78;
+        pub const f_clock: usize = 0x80;
+        pub const f_ProcessCustomClock: usize = 0x144;
+        pub const f_lifetimeStart: usize = 0xE8;
+        pub const f_lifetimeEnd: usize = 0xF0;
+        pub const f_LifetimeChanged: usize = 0x88;
+        pub const f_parent: usize = 0x90;
+        pub const f_proxy: usize = 0x98;
+        pub const f__IsMaskedAway_k__BackingField: usize = 0x145;
+        pub const f_maskingBacking: usize = 0xA0;
+        pub const f_screenSpaceDrawQuadBacking: usize = 0xA8;
+        pub const f_drawInfoBacking: usize = 0xB0;
+        pub const f_drawColourInfoBacking: usize = 0xB8;
+        pub const f_requiredParentSizeToFitBacking: usize = 0xC0;
+        pub const f_layoutList: usize = 0xC8;
+        pub const f__InvalidationID_k__BackingField: usize = 0xF8;
+        pub const f_drawNodes: usize = 0xD0;
+        pub const f__RequestsNonPositionalInput_k__BackingField: usize = 0x146;
+        pub const f__RequestsPositionalInput_k__BackingField: usize = 0x147;
+        pub const f_RequestsNonPositionalInputSubTree: usize = 0x148;
+        pub const f_RequestsPositionalInputSubTree: usize = 0x149;
+        pub const f__HasFocus_k__BackingField: usize = 0x14A;
+        pub const f__IsHovered_k__BackingField: usize = 0x14B;
+        pub const f__IsDragged_k__BackingField: usize = 0x14C;
+        pub const f_Name: usize = 0xD8;
+        pub const f_lastMaskingBounds: usize = 0x150;
+        pub const f_margin: usize = 0x164;
+        pub const f_scale: usize = 0x174;
+        pub const f_shear: usize = 0x17C;
+        pub const f_customOrigin: usize = 0x184;
+        pub const f_customRelativeAnchorPosition: usize = 0x18C;
+        pub const f_colour: usize = 0x194;
+        pub const f_blending: usize = 0x1D8;
+        pub const f_invalidationList: usize = 0x1F0;
+        pub const f__Dependencies_k__BackingField: usize = 0x200;
+        pub const f_disposalCancellationSource: usize = 0x208;
+        pub const f_loadingComponents: usize = 0x210;
+        pub const f_ChildBecameAlive: usize = 0x218;
+        pub const f_ChildDied: usize = 0x220;
+        pub const f_ChildDepthChanged: usize = 0x228;
+        pub const f_internalChildren: usize = 0x230;
+        pub const f_aliveInternalChildren: usize = 0x238;
+        pub const f_currentChildID: usize = 0x268;
+        pub const f_schedulerAfterChildren: usize = 0x240;
+        pub const f_childMaskingBoundsBacking: usize = 0x248;
+        pub const f_hasCustomDrawNode: usize = 0x28C;
+        pub const f__Shader_k__BackingField: usize = 0x250;
+        pub const f_forceLocalVertexBatch: usize = 0x28D;
+        pub const f_masking: usize = 0x28E;
+        pub const f_maskingSmoothness: usize = 0x270;
+        pub const f_cornerRadius: usize = 0x274;
+        pub const f_cornerExponent: usize = 0x278;
+        pub const f_borderThickness: usize = 0x27C;
+        pub const f_autoSizeAxes: usize = 0x280;
+        pub const f__AutoSizeDuration_k__BackingField: usize = 0x284;
+        pub const f__AutoSizeEasing_k__BackingField: usize = 0x288;
+        pub const f_OnAutoSize: usize = 0x258;
+        pub const f_childrenSizeDependencies: usize = 0x260;
+        pub const f_isComputingChildrenSizeDependencies: usize = 0x28F;
+        pub const f_borderColour: usize = 0x290;
+        pub const f_edgeEffect: usize = 0x2D4;
+        pub const f_padding: usize = 0x2FC;
+        pub const f_relativeChildSize: usize = 0x30C;
+        pub const f_relativeChildOffset: usize = 0x314;
+        pub const f_rankSprite: usize = 0x320;
+        pub const f_totalScoreText: usize = 0x328;
+        pub const f_modsFlow: usize = 0x330;
+        pub const f_modDisplay: usize = 0x338;
+        pub const f_modMultiplierSpriteText: usize = 0x340;
+        pub const f_basicHitStatisticsFlow: usize = 0x348;
+        pub const f_nonBasicHitStatisticsFlow: usize = 0x350;
+        pub const f_modMultiplierFlow: usize = 0x358;
+        pub const f__scoringMode_k__BackingField: usize = 0x360;
+        pub const f__score_k__BackingField: usize = 0x368;
+        pub const f__skins_k__BackingField: usize = 0x370;
+        pub const f__colours_k__BackingField: usize = 0x378;
+    }
+    pub mod t_osu_Game_Screens_RankingV2_Extended_ScoreInfoPanel___c__DisplayClass25_0 {
+        pub const f_rulesetInstance: usize = 0x8;
+        pub const f___4__this: usize = 0x10;
+    }
+    pub mod t_osu_Game_Screens_RankingV2_Extended_StatisticValue {
+        pub const f__TransformDelay_k__BackingField: usize = 0x10;
+        pub const f__RemoveCompletedTransforms_k__BackingField: usize = 0x20;
+        pub const f_lastUpdateTransformsTime: usize = 0x18;
+        pub const f_targetGroupingTrackers: usize = 0x8;
+        pub const f__renderer_k__BackingField: usize = 0x28;
+        pub const f__IsDisposed_k__BackingField: usize = 0x140;
+        pub const f_unbindComplete: usize = 0x141;
+        pub const f_loadState: usize = 0x100;
+        pub const f__LoadThread_k__BackingField: usize = 0x30;
+        pub const f_LoadLock: usize = 0x38;
+        pub const f__ChildID_k__BackingField: usize = 0xE0;
+        pub const f__IsAlive_k__BackingField: usize = 0x142;
+        pub const f_depth: usize = 0x104;
+        pub const f_OnUpdate: usize = 0x40;
+        pub const f_OnLoadComplete: usize = 0x48;
+        pub const f_Invalidated: usize = 0x50;
+        pub const f_OnDispose: usize = 0x58;
+        pub const f_OnUnbindAllBindables: usize = 0x60;
+        pub const f_scheduler: usize = 0x68;
+        pub const f_x: usize = 0x108;
+        pub const f_y: usize = 0x10C;
+        pub const f_relativePositionAxes: usize = 0x110;
+        pub const f_width: usize = 0x114;
+        pub const f_height: usize = 0x118;
+        pub const f_relativeSizeAxes: usize = 0x11C;
+        pub const f_drawSizeBacking: usize = 0x70;
+        pub const f_bypassAutoSizeAxes: usize = 0x120;
+        pub const f_bypassAutoSizeAdditionalAxes: usize = 0x124;
+        pub const f_fillAspectRatio: usize = 0x128;
+        pub const f_fillMode: usize = 0x12C;
+        pub const f_rotation: usize = 0x130;
+        pub const f_origin: usize = 0x134;
+        pub const f_anchor: usize = 0x138;
+        pub const f_alpha: usize = 0x13C;
+        pub const f_alwaysPresent: usize = 0x143;
+        pub const f_customClock: usize = 0x78;
+        pub const f_clock: usize = 0x80;
+        pub const f_ProcessCustomClock: usize = 0x144;
+        pub const f_lifetimeStart: usize = 0xE8;
+        pub const f_lifetimeEnd: usize = 0xF0;
+        pub const f_LifetimeChanged: usize = 0x88;
+        pub const f_parent: usize = 0x90;
+        pub const f_proxy: usize = 0x98;
+        pub const f__IsMaskedAway_k__BackingField: usize = 0x145;
+        pub const f_maskingBacking: usize = 0xA0;
+        pub const f_screenSpaceDrawQuadBacking: usize = 0xA8;
+        pub const f_drawInfoBacking: usize = 0xB0;
+        pub const f_drawColourInfoBacking: usize = 0xB8;
+        pub const f_requiredParentSizeToFitBacking: usize = 0xC0;
+        pub const f_layoutList: usize = 0xC8;
+        pub const f__InvalidationID_k__BackingField: usize = 0xF8;
+        pub const f_drawNodes: usize = 0xD0;
+        pub const f__RequestsNonPositionalInput_k__BackingField: usize = 0x146;
+        pub const f__RequestsPositionalInput_k__BackingField: usize = 0x147;
+        pub const f_RequestsNonPositionalInputSubTree: usize = 0x148;
+        pub const f_RequestsPositionalInputSubTree: usize = 0x149;
+        pub const f__HasFocus_k__BackingField: usize = 0x14A;
+        pub const f__IsHovered_k__BackingField: usize = 0x14B;
+        pub const f__IsDragged_k__BackingField: usize = 0x14C;
+        pub const f_Name: usize = 0xD8;
+        pub const f_lastMaskingBounds: usize = 0x150;
+        pub const f_margin: usize = 0x164;
+        pub const f_scale: usize = 0x174;
+        pub const f_shear: usize = 0x17C;
+        pub const f_customOrigin: usize = 0x184;
+        pub const f_customRelativeAnchorPosition: usize = 0x18C;
+        pub const f_colour: usize = 0x194;
+        pub const f_blending: usize = 0x1D8;
+        pub const f_invalidationList: usize = 0x1F0;
+        pub const f__Dependencies_k__BackingField: usize = 0x200;
+        pub const f_disposalCancellationSource: usize = 0x208;
+        pub const f_loadingComponents: usize = 0x210;
+        pub const f_ChildBecameAlive: usize = 0x218;
+        pub const f_ChildDied: usize = 0x220;
+        pub const f_ChildDepthChanged: usize = 0x228;
+        pub const f_internalChildren: usize = 0x230;
+        pub const f_aliveInternalChildren: usize = 0x238;
+        pub const f_currentChildID: usize = 0x268;
+        pub const f_schedulerAfterChildren: usize = 0x240;
+        pub const f_childMaskingBoundsBacking: usize = 0x248;
+        pub const f_hasCustomDrawNode: usize = 0x28C;
+        pub const f__Shader_k__BackingField: usize = 0x250;
+        pub const f_forceLocalVertexBatch: usize = 0x28D;
+        pub const f_masking: usize = 0x28E;
+        pub const f_maskingSmoothness: usize = 0x270;
+        pub const f_cornerRadius: usize = 0x274;
+        pub const f_cornerExponent: usize = 0x278;
+        pub const f_borderThickness: usize = 0x27C;
+        pub const f_autoSizeAxes: usize = 0x280;
+        pub const f__AutoSizeDuration_k__BackingField: usize = 0x284;
+        pub const f__AutoSizeEasing_k__BackingField: usize = 0x288;
+        pub const f_OnAutoSize: usize = 0x258;
+        pub const f_childrenSizeDependencies: usize = 0x260;
+        pub const f_isComputingChildrenSizeDependencies: usize = 0x28F;
+        pub const f_borderColour: usize = 0x290;
+        pub const f_edgeEffect: usize = 0x2D4;
+        pub const f_padding: usize = 0x2FC;
+        pub const f_relativeChildSize: usize = 0x30C;
+        pub const f_relativeChildOffset: usize = 0x314;
+        pub const f_differenceKind: usize = 0x348;
+        pub const f_valueSpriteText: usize = 0x320;
+        pub const f_maxValueSpriteText: usize = 0x328;
+        pub const f_differenceSpriteText: usize = 0x330;
+        pub const f__colourProvider_k__BackingField: usize = 0x338;
+        pub const f__colours_k__BackingField: usize = 0x340;
+        pub const f__Caption_k__BackingField: usize = 0x350;
+        pub const f_value: usize = 0x358;
+        pub const f_maxValue: usize = 0x360;
+        pub const f_difference: usize = 0x368;
+        pub const f__AccentColour_k__BackingField: usize = 0x370;
+    }
+    pub mod t_osu_Game_Screens_RankingV2_Legacy_LegacyOnlineRankingButton {
+        pub const f__TransformDelay_k__BackingField: usize = 0x10;
+        pub const f__RemoveCompletedTransforms_k__BackingField: usize = 0x20;
+        pub const f_lastUpdateTransformsTime: usize = 0x18;
+        pub const f_targetGroupingTrackers: usize = 0x8;
+        pub const f__renderer_k__BackingField: usize = 0x28;
+        pub const f__IsDisposed_k__BackingField: usize = 0x140;
+        pub const f_unbindComplete: usize = 0x141;
+        pub const f_loadState: usize = 0x100;
+        pub const f__LoadThread_k__BackingField: usize = 0x30;
+        pub const f_LoadLock: usize = 0x38;
+        pub const f__ChildID_k__BackingField: usize = 0xE0;
+        pub const f__IsAlive_k__BackingField: usize = 0x142;
+        pub const f_depth: usize = 0x104;
+        pub const f_OnUpdate: usize = 0x40;
+        pub const f_OnLoadComplete: usize = 0x48;
+        pub const f_Invalidated: usize = 0x50;
+        pub const f_OnDispose: usize = 0x58;
+        pub const f_OnUnbindAllBindables: usize = 0x60;
+        pub const f_scheduler: usize = 0x68;
+        pub const f_x: usize = 0x108;
+        pub const f_y: usize = 0x10C;
+        pub const f_relativePositionAxes: usize = 0x110;
+        pub const f_width: usize = 0x114;
+        pub const f_height: usize = 0x118;
+        pub const f_relativeSizeAxes: usize = 0x11C;
+        pub const f_drawSizeBacking: usize = 0x70;
+        pub const f_bypassAutoSizeAxes: usize = 0x120;
+        pub const f_bypassAutoSizeAdditionalAxes: usize = 0x124;
+        pub const f_fillAspectRatio: usize = 0x128;
+        pub const f_fillMode: usize = 0x12C;
+        pub const f_rotation: usize = 0x130;
+        pub const f_origin: usize = 0x134;
+        pub const f_anchor: usize = 0x138;
+        pub const f_alpha: usize = 0x13C;
+        pub const f_alwaysPresent: usize = 0x143;
+        pub const f_customClock: usize = 0x78;
+        pub const f_clock: usize = 0x80;
+        pub const f_ProcessCustomClock: usize = 0x144;
+        pub const f_lifetimeStart: usize = 0xE8;
+        pub const f_lifetimeEnd: usize = 0xF0;
+        pub const f_LifetimeChanged: usize = 0x88;
+        pub const f_parent: usize = 0x90;
+        pub const f_proxy: usize = 0x98;
+        pub const f__IsMaskedAway_k__BackingField: usize = 0x145;
+        pub const f_maskingBacking: usize = 0xA0;
+        pub const f_screenSpaceDrawQuadBacking: usize = 0xA8;
+        pub const f_drawInfoBacking: usize = 0xB0;
+        pub const f_drawColourInfoBacking: usize = 0xB8;
+        pub const f_requiredParentSizeToFitBacking: usize = 0xC0;
+        pub const f_layoutList: usize = 0xC8;
+        pub const f__InvalidationID_k__BackingField: usize = 0xF8;
+        pub const f_drawNodes: usize = 0xD0;
+        pub const f__RequestsNonPositionalInput_k__BackingField: usize = 0x146;
+        pub const f__RequestsPositionalInput_k__BackingField: usize = 0x147;
+        pub const f_RequestsNonPositionalInputSubTree: usize = 0x148;
+        pub const f_RequestsPositionalInputSubTree: usize = 0x149;
+        pub const f__HasFocus_k__BackingField: usize = 0x14A;
+        pub const f__IsHovered_k__BackingField: usize = 0x14B;
+        pub const f__IsDragged_k__BackingField: usize = 0x14C;
+        pub const f_Name: usize = 0xD8;
+        pub const f_lastMaskingBounds: usize = 0x150;
+        pub const f_margin: usize = 0x164;
+        pub const f_scale: usize = 0x174;
+        pub const f_shear: usize = 0x17C;
+        pub const f_customOrigin: usize = 0x184;
+        pub const f_customRelativeAnchorPosition: usize = 0x18C;
+        pub const f_colour: usize = 0x194;
+        pub const f_blending: usize = 0x1D8;
+        pub const f_invalidationList: usize = 0x1F0;
+        pub const f__Dependencies_k__BackingField: usize = 0x200;
+        pub const f_disposalCancellationSource: usize = 0x208;
+        pub const f_loadingComponents: usize = 0x210;
+        pub const f_ChildBecameAlive: usize = 0x218;
+        pub const f_ChildDied: usize = 0x220;
+        pub const f_ChildDepthChanged: usize = 0x228;
+        pub const f_internalChildren: usize = 0x230;
+        pub const f_aliveInternalChildren: usize = 0x238;
+        pub const f_currentChildID: usize = 0x268;
+        pub const f_schedulerAfterChildren: usize = 0x240;
+        pub const f_childMaskingBoundsBacking: usize = 0x248;
+        pub const f_hasCustomDrawNode: usize = 0x28C;
+        pub const f__Shader_k__BackingField: usize = 0x250;
+        pub const f_forceLocalVertexBatch: usize = 0x28D;
+        pub const f_masking: usize = 0x28E;
+        pub const f_maskingSmoothness: usize = 0x270;
+        pub const f_cornerRadius: usize = 0x274;
+        pub const f_cornerExponent: usize = 0x278;
+        pub const f_borderThickness: usize = 0x27C;
+        pub const f_autoSizeAxes: usize = 0x280;
+        pub const f__AutoSizeDuration_k__BackingField: usize = 0x284;
+        pub const f__AutoSizeEasing_k__BackingField: usize = 0x288;
+        pub const f_OnAutoSize: usize = 0x258;
+        pub const f_childrenSizeDependencies: usize = 0x260;
+        pub const f_isComputingChildrenSizeDependencies: usize = 0x28F;
+        pub const f_borderColour: usize = 0x290;
+        pub const f_edgeEffect: usize = 0x2D4;
+        pub const f_padding: usize = 0x2FC;
+        pub const f_relativeChildSize: usize = 0x30C;
+        pub const f_relativeChildOffset: usize = 0x314;
+        pub const f__UsesFixedAnchor_k__BackingField: usize = 0x320;
+    }
+    pub mod t_osu_Game_Screens_RankingV2_Legacy_LegacyRankingBackgroundOverlay {
+        pub const f__TransformDelay_k__BackingField: usize = 0x10;
+        pub const f__RemoveCompletedTransforms_k__BackingField: usize = 0x20;
+        pub const f_lastUpdateTransformsTime: usize = 0x18;
+        pub const f_targetGroupingTrackers: usize = 0x8;
+        pub const f__renderer_k__BackingField: usize = 0x28;
+        pub const f__IsDisposed_k__BackingField: usize = 0x140;
+        pub const f_unbindComplete: usize = 0x141;
+        pub const f_loadState: usize = 0x100;
+        pub const f__LoadThread_k__BackingField: usize = 0x30;
+        pub const f_LoadLock: usize = 0x38;
+        pub const f__ChildID_k__BackingField: usize = 0xE0;
+        pub const f__IsAlive_k__BackingField: usize = 0x142;
+        pub const f_depth: usize = 0x104;
+        pub const f_OnUpdate: usize = 0x40;
+        pub const f_OnLoadComplete: usize = 0x48;
+        pub const f_Invalidated: usize = 0x50;
+        pub const f_OnDispose: usize = 0x58;
+        pub const f_OnUnbindAllBindables: usize = 0x60;
+        pub const f_scheduler: usize = 0x68;
+        pub const f_x: usize = 0x108;
+        pub const f_y: usize = 0x10C;
+        pub const f_relativePositionAxes: usize = 0x110;
+        pub const f_width: usize = 0x114;
+        pub const f_height: usize = 0x118;
+        pub const f_relativeSizeAxes: usize = 0x11C;
+        pub const f_drawSizeBacking: usize = 0x70;
+        pub const f_bypassAutoSizeAxes: usize = 0x120;
+        pub const f_bypassAutoSizeAdditionalAxes: usize = 0x124;
+        pub const f_fillAspectRatio: usize = 0x128;
+        pub const f_fillMode: usize = 0x12C;
+        pub const f_rotation: usize = 0x130;
+        pub const f_origin: usize = 0x134;
+        pub const f_anchor: usize = 0x138;
+        pub const f_alpha: usize = 0x13C;
+        pub const f_alwaysPresent: usize = 0x143;
+        pub const f_customClock: usize = 0x78;
+        pub const f_clock: usize = 0x80;
+        pub const f_ProcessCustomClock: usize = 0x144;
+        pub const f_lifetimeStart: usize = 0xE8;
+        pub const f_lifetimeEnd: usize = 0xF0;
+        pub const f_LifetimeChanged: usize = 0x88;
+        pub const f_parent: usize = 0x90;
+        pub const f_proxy: usize = 0x98;
+        pub const f__IsMaskedAway_k__BackingField: usize = 0x145;
+        pub const f_maskingBacking: usize = 0xA0;
+        pub const f_screenSpaceDrawQuadBacking: usize = 0xA8;
+        pub const f_drawInfoBacking: usize = 0xB0;
+        pub const f_drawColourInfoBacking: usize = 0xB8;
+        pub const f_requiredParentSizeToFitBacking: usize = 0xC0;
+        pub const f_layoutList: usize = 0xC8;
+        pub const f__InvalidationID_k__BackingField: usize = 0xF8;
+        pub const f_drawNodes: usize = 0xD0;
+        pub const f__RequestsNonPositionalInput_k__BackingField: usize = 0x146;
+        pub const f__RequestsPositionalInput_k__BackingField: usize = 0x147;
+        pub const f_RequestsNonPositionalInputSubTree: usize = 0x148;
+        pub const f_RequestsPositionalInputSubTree: usize = 0x149;
+        pub const f__HasFocus_k__BackingField: usize = 0x14A;
+        pub const f__IsHovered_k__BackingField: usize = 0x14B;
+        pub const f__IsDragged_k__BackingField: usize = 0x14C;
+        pub const f_Name: usize = 0xD8;
+        pub const f_lastMaskingBounds: usize = 0x150;
+        pub const f_margin: usize = 0x164;
+        pub const f_scale: usize = 0x174;
+        pub const f_shear: usize = 0x17C;
+        pub const f_customOrigin: usize = 0x184;
+        pub const f_customRelativeAnchorPosition: usize = 0x18C;
+        pub const f_colour: usize = 0x194;
+        pub const f_blending: usize = 0x1D8;
+        pub const f_invalidationList: usize = 0x1F0;
+        pub const f__Dependencies_k__BackingField: usize = 0x200;
+        pub const f_disposalCancellationSource: usize = 0x208;
+        pub const f_loadingComponents: usize = 0x210;
+        pub const f_ChildBecameAlive: usize = 0x218;
+        pub const f_ChildDied: usize = 0x220;
+        pub const f_ChildDepthChanged: usize = 0x228;
+        pub const f_internalChildren: usize = 0x230;
+        pub const f_aliveInternalChildren: usize = 0x238;
+        pub const f_currentChildID: usize = 0x268;
+        pub const f_schedulerAfterChildren: usize = 0x240;
+        pub const f_childMaskingBoundsBacking: usize = 0x248;
+        pub const f_hasCustomDrawNode: usize = 0x28C;
+        pub const f__Shader_k__BackingField: usize = 0x250;
+        pub const f_forceLocalVertexBatch: usize = 0x28D;
+        pub const f_masking: usize = 0x28E;
+        pub const f_maskingSmoothness: usize = 0x270;
+        pub const f_cornerRadius: usize = 0x274;
+        pub const f_cornerExponent: usize = 0x278;
+        pub const f_borderThickness: usize = 0x27C;
+        pub const f_autoSizeAxes: usize = 0x280;
+        pub const f__AutoSizeDuration_k__BackingField: usize = 0x284;
+        pub const f__AutoSizeEasing_k__BackingField: usize = 0x288;
+        pub const f_OnAutoSize: usize = 0x258;
+        pub const f_childrenSizeDependencies: usize = 0x260;
+        pub const f_isComputingChildrenSizeDependencies: usize = 0x28F;
+        pub const f_borderColour: usize = 0x290;
+        pub const f_edgeEffect: usize = 0x2D4;
+        pub const f_padding: usize = 0x2FC;
+        pub const f_relativeChildSize: usize = 0x30C;
+        pub const f_relativeChildOffset: usize = 0x314;
+        pub const f_sprite: usize = 0x320;
+        pub const f__UsesFixedAnchor_k__BackingField: usize = 0x328;
+    }
+    pub mod t_osu_Game_Screens_RankingV2_Legacy_LegacyRankingButton {
+        pub const f__TransformDelay_k__BackingField: usize = 0x10;
+        pub const f__RemoveCompletedTransforms_k__BackingField: usize = 0x20;
+        pub const f_lastUpdateTransformsTime: usize = 0x18;
+        pub const f_targetGroupingTrackers: usize = 0x8;
+        pub const f__renderer_k__BackingField: usize = 0x28;
+        pub const f__IsDisposed_k__BackingField: usize = 0x140;
+        pub const f_unbindComplete: usize = 0x141;
+        pub const f_loadState: usize = 0x100;
+        pub const f__LoadThread_k__BackingField: usize = 0x30;
+        pub const f_LoadLock: usize = 0x38;
+        pub const f__ChildID_k__BackingField: usize = 0xE0;
+        pub const f__IsAlive_k__BackingField: usize = 0x142;
+        pub const f_depth: usize = 0x104;
+        pub const f_OnUpdate: usize = 0x40;
+        pub const f_OnLoadComplete: usize = 0x48;
+        pub const f_Invalidated: usize = 0x50;
+        pub const f_OnDispose: usize = 0x58;
+        pub const f_OnUnbindAllBindables: usize = 0x60;
+        pub const f_scheduler: usize = 0x68;
+        pub const f_x: usize = 0x108;
+        pub const f_y: usize = 0x10C;
+        pub const f_relativePositionAxes: usize = 0x110;
+        pub const f_width: usize = 0x114;
+        pub const f_height: usize = 0x118;
+        pub const f_relativeSizeAxes: usize = 0x11C;
+        pub const f_drawSizeBacking: usize = 0x70;
+        pub const f_bypassAutoSizeAxes: usize = 0x120;
+        pub const f_bypassAutoSizeAdditionalAxes: usize = 0x124;
+        pub const f_fillAspectRatio: usize = 0x128;
+        pub const f_fillMode: usize = 0x12C;
+        pub const f_rotation: usize = 0x130;
+        pub const f_origin: usize = 0x134;
+        pub const f_anchor: usize = 0x138;
+        pub const f_alpha: usize = 0x13C;
+        pub const f_alwaysPresent: usize = 0x143;
+        pub const f_customClock: usize = 0x78;
+        pub const f_clock: usize = 0x80;
+        pub const f_ProcessCustomClock: usize = 0x144;
+        pub const f_lifetimeStart: usize = 0xE8;
+        pub const f_lifetimeEnd: usize = 0xF0;
+        pub const f_LifetimeChanged: usize = 0x88;
+        pub const f_parent: usize = 0x90;
+        pub const f_proxy: usize = 0x98;
+        pub const f__IsMaskedAway_k__BackingField: usize = 0x145;
+        pub const f_maskingBacking: usize = 0xA0;
+        pub const f_screenSpaceDrawQuadBacking: usize = 0xA8;
+        pub const f_drawInfoBacking: usize = 0xB0;
+        pub const f_drawColourInfoBacking: usize = 0xB8;
+        pub const f_requiredParentSizeToFitBacking: usize = 0xC0;
+        pub const f_layoutList: usize = 0xC8;
+        pub const f__InvalidationID_k__BackingField: usize = 0xF8;
+        pub const f_drawNodes: usize = 0xD0;
+        pub const f__RequestsNonPositionalInput_k__BackingField: usize = 0x146;
+        pub const f__RequestsPositionalInput_k__BackingField: usize = 0x147;
+        pub const f_RequestsNonPositionalInputSubTree: usize = 0x148;
+        pub const f_RequestsPositionalInputSubTree: usize = 0x149;
+        pub const f__HasFocus_k__BackingField: usize = 0x14A;
+        pub const f__IsHovered_k__BackingField: usize = 0x14B;
+        pub const f__IsDragged_k__BackingField: usize = 0x14C;
+        pub const f_Name: usize = 0xD8;
+        pub const f_lastMaskingBounds: usize = 0x150;
+        pub const f_margin: usize = 0x164;
+        pub const f_scale: usize = 0x174;
+        pub const f_shear: usize = 0x17C;
+        pub const f_customOrigin: usize = 0x184;
+        pub const f_customRelativeAnchorPosition: usize = 0x18C;
+        pub const f_colour: usize = 0x194;
+        pub const f_blending: usize = 0x1D8;
+        pub const f_invalidationList: usize = 0x1F0;
+        pub const f__Dependencies_k__BackingField: usize = 0x200;
+        pub const f_disposalCancellationSource: usize = 0x208;
+        pub const f_loadingComponents: usize = 0x210;
+        pub const f_ChildBecameAlive: usize = 0x218;
+        pub const f_ChildDied: usize = 0x220;
+        pub const f_ChildDepthChanged: usize = 0x228;
+        pub const f_internalChildren: usize = 0x230;
+        pub const f_aliveInternalChildren: usize = 0x238;
+        pub const f_currentChildID: usize = 0x268;
+        pub const f_schedulerAfterChildren: usize = 0x240;
+        pub const f_childMaskingBoundsBacking: usize = 0x248;
+        pub const f_hasCustomDrawNode: usize = 0x28C;
+        pub const f__Shader_k__BackingField: usize = 0x250;
+        pub const f_forceLocalVertexBatch: usize = 0x28D;
+        pub const f_masking: usize = 0x28E;
+        pub const f_maskingSmoothness: usize = 0x270;
+        pub const f_cornerRadius: usize = 0x274;
+        pub const f_cornerExponent: usize = 0x278;
+        pub const f_borderThickness: usize = 0x27C;
+        pub const f_autoSizeAxes: usize = 0x280;
+        pub const f__AutoSizeDuration_k__BackingField: usize = 0x284;
+        pub const f__AutoSizeEasing_k__BackingField: usize = 0x288;
+        pub const f_OnAutoSize: usize = 0x258;
+        pub const f_childrenSizeDependencies: usize = 0x260;
+        pub const f_isComputingChildrenSizeDependencies: usize = 0x28F;
+        pub const f_borderColour: usize = 0x290;
+        pub const f_edgeEffect: usize = 0x2D4;
+        pub const f_padding: usize = 0x2FC;
+        pub const f_relativeChildSize: usize = 0x30C;
+        pub const f_relativeChildOffset: usize = 0x314;
+        pub const f__Action_k__BackingField: usize = 0x320;
+        pub const f_spriteNames: usize = 0x328;
+        pub const f_buttonSprite: usize = 0x330;
+        pub const f_sample: usize = 0x338;
+        pub const f__Score_k__BackingField: usize = 0x340;
+        pub const f__UsesFixedAnchor_k__BackingField: usize = 0x348;
+    }
+    pub mod t_osu_Game_Screens_RankingV2_Legacy_LegacyRankingGrade {
+        pub const f__TransformDelay_k__BackingField: usize = 0x10;
+        pub const f__RemoveCompletedTransforms_k__BackingField: usize = 0x20;
+        pub const f_lastUpdateTransformsTime: usize = 0x18;
+        pub const f_targetGroupingTrackers: usize = 0x8;
+        pub const f__renderer_k__BackingField: usize = 0x28;
+        pub const f__IsDisposed_k__BackingField: usize = 0x140;
+        pub const f_unbindComplete: usize = 0x141;
+        pub const f_loadState: usize = 0x100;
+        pub const f__LoadThread_k__BackingField: usize = 0x30;
+        pub const f_LoadLock: usize = 0x38;
+        pub const f__ChildID_k__BackingField: usize = 0xE0;
+        pub const f__IsAlive_k__BackingField: usize = 0x142;
+        pub const f_depth: usize = 0x104;
+        pub const f_OnUpdate: usize = 0x40;
+        pub const f_OnLoadComplete: usize = 0x48;
+        pub const f_Invalidated: usize = 0x50;
+        pub const f_OnDispose: usize = 0x58;
+        pub const f_OnUnbindAllBindables: usize = 0x60;
+        pub const f_scheduler: usize = 0x68;
+        pub const f_x: usize = 0x108;
+        pub const f_y: usize = 0x10C;
+        pub const f_relativePositionAxes: usize = 0x110;
+        pub const f_width: usize = 0x114;
+        pub const f_height: usize = 0x118;
+        pub const f_relativeSizeAxes: usize = 0x11C;
+        pub const f_drawSizeBacking: usize = 0x70;
+        pub const f_bypassAutoSizeAxes: usize = 0x120;
+        pub const f_bypassAutoSizeAdditionalAxes: usize = 0x124;
+        pub const f_fillAspectRatio: usize = 0x128;
+        pub const f_fillMode: usize = 0x12C;
+        pub const f_rotation: usize = 0x130;
+        pub const f_origin: usize = 0x134;
+        pub const f_anchor: usize = 0x138;
+        pub const f_alpha: usize = 0x13C;
+        pub const f_alwaysPresent: usize = 0x143;
+        pub const f_customClock: usize = 0x78;
+        pub const f_clock: usize = 0x80;
+        pub const f_ProcessCustomClock: usize = 0x144;
+        pub const f_lifetimeStart: usize = 0xE8;
+        pub const f_lifetimeEnd: usize = 0xF0;
+        pub const f_LifetimeChanged: usize = 0x88;
+        pub const f_parent: usize = 0x90;
+        pub const f_proxy: usize = 0x98;
+        pub const f__IsMaskedAway_k__BackingField: usize = 0x145;
+        pub const f_maskingBacking: usize = 0xA0;
+        pub const f_screenSpaceDrawQuadBacking: usize = 0xA8;
+        pub const f_drawInfoBacking: usize = 0xB0;
+        pub const f_drawColourInfoBacking: usize = 0xB8;
+        pub const f_requiredParentSizeToFitBacking: usize = 0xC0;
+        pub const f_layoutList: usize = 0xC8;
+        pub const f__InvalidationID_k__BackingField: usize = 0xF8;
+        pub const f_drawNodes: usize = 0xD0;
+        pub const f__RequestsNonPositionalInput_k__BackingField: usize = 0x146;
+        pub const f__RequestsPositionalInput_k__BackingField: usize = 0x147;
+        pub const f_RequestsNonPositionalInputSubTree: usize = 0x148;
+        pub const f_RequestsPositionalInputSubTree: usize = 0x149;
+        pub const f__HasFocus_k__BackingField: usize = 0x14A;
+        pub const f__IsHovered_k__BackingField: usize = 0x14B;
+        pub const f__IsDragged_k__BackingField: usize = 0x14C;
+        pub const f_Name: usize = 0xD8;
+        pub const f_lastMaskingBounds: usize = 0x150;
+        pub const f_margin: usize = 0x164;
+        pub const f_scale: usize = 0x174;
+        pub const f_shear: usize = 0x17C;
+        pub const f_customOrigin: usize = 0x184;
+        pub const f_customRelativeAnchorPosition: usize = 0x18C;
+        pub const f_colour: usize = 0x194;
+        pub const f_blending: usize = 0x1D8;
+        pub const f_invalidationList: usize = 0x1F0;
+        pub const f__Dependencies_k__BackingField: usize = 0x200;
+        pub const f_disposalCancellationSource: usize = 0x208;
+        pub const f_loadingComponents: usize = 0x210;
+        pub const f_ChildBecameAlive: usize = 0x218;
+        pub const f_ChildDied: usize = 0x220;
+        pub const f_ChildDepthChanged: usize = 0x228;
+        pub const f_internalChildren: usize = 0x230;
+        pub const f_aliveInternalChildren: usize = 0x238;
+        pub const f_currentChildID: usize = 0x268;
+        pub const f_schedulerAfterChildren: usize = 0x240;
+        pub const f_childMaskingBoundsBacking: usize = 0x248;
+        pub const f_hasCustomDrawNode: usize = 0x28C;
+        pub const f__Shader_k__BackingField: usize = 0x250;
+        pub const f_forceLocalVertexBatch: usize = 0x28D;
+        pub const f_masking: usize = 0x28E;
+        pub const f_maskingSmoothness: usize = 0x270;
+        pub const f_cornerRadius: usize = 0x274;
+        pub const f_cornerExponent: usize = 0x278;
+        pub const f_borderThickness: usize = 0x27C;
+        pub const f_autoSizeAxes: usize = 0x280;
+        pub const f__AutoSizeDuration_k__BackingField: usize = 0x284;
+        pub const f__AutoSizeEasing_k__BackingField: usize = 0x288;
+        pub const f_OnAutoSize: usize = 0x258;
+        pub const f_childrenSizeDependencies: usize = 0x260;
+        pub const f_isComputingChildrenSizeDependencies: usize = 0x28F;
+        pub const f_borderColour: usize = 0x290;
+        pub const f_edgeEffect: usize = 0x2D4;
+        pub const f_padding: usize = 0x2FC;
+        pub const f_relativeChildSize: usize = 0x30C;
+        pub const f_relativeChildOffset: usize = 0x314;
+        pub const f_gradeSprite: usize = 0x320;
+        pub const f_gradeAdditiveSprite: usize = 0x328;
+        pub const f__score_k__BackingField: usize = 0x330;
+        pub const f__skin_k__BackingField: usize = 0x338;
+        pub const f__UsesFixedAnchor_k__BackingField: usize = 0x348;
+        pub const f__GroupNumber_k__BackingField: usize = 0x340;
+        pub const f_lastShownRank: usize = 0x34C;
+    }
+    pub mod t_osu_Game_Screens_RankingV2_Legacy_LegacyRankingHealthGraph {
+        pub const f__TransformDelay_k__BackingField: usize = 0x10;
+        pub const f__RemoveCompletedTransforms_k__BackingField: usize = 0x20;
+        pub const f_lastUpdateTransformsTime: usize = 0x18;
+        pub const f_targetGroupingTrackers: usize = 0x8;
+        pub const f__renderer_k__BackingField: usize = 0x28;
+        pub const f__IsDisposed_k__BackingField: usize = 0x140;
+        pub const f_unbindComplete: usize = 0x141;
+        pub const f_loadState: usize = 0x100;
+        pub const f__LoadThread_k__BackingField: usize = 0x30;
+        pub const f_LoadLock: usize = 0x38;
+        pub const f__ChildID_k__BackingField: usize = 0xE0;
+        pub const f__IsAlive_k__BackingField: usize = 0x142;
+        pub const f_depth: usize = 0x104;
+        pub const f_OnUpdate: usize = 0x40;
+        pub const f_OnLoadComplete: usize = 0x48;
+        pub const f_Invalidated: usize = 0x50;
+        pub const f_OnDispose: usize = 0x58;
+        pub const f_OnUnbindAllBindables: usize = 0x60;
+        pub const f_scheduler: usize = 0x68;
+        pub const f_x: usize = 0x108;
+        pub const f_y: usize = 0x10C;
+        pub const f_relativePositionAxes: usize = 0x110;
+        pub const f_width: usize = 0x114;
+        pub const f_height: usize = 0x118;
+        pub const f_relativeSizeAxes: usize = 0x11C;
+        pub const f_drawSizeBacking: usize = 0x70;
+        pub const f_bypassAutoSizeAxes: usize = 0x120;
+        pub const f_bypassAutoSizeAdditionalAxes: usize = 0x124;
+        pub const f_fillAspectRatio: usize = 0x128;
+        pub const f_fillMode: usize = 0x12C;
+        pub const f_rotation: usize = 0x130;
+        pub const f_origin: usize = 0x134;
+        pub const f_anchor: usize = 0x138;
+        pub const f_alpha: usize = 0x13C;
+        pub const f_alwaysPresent: usize = 0x143;
+        pub const f_customClock: usize = 0x78;
+        pub const f_clock: usize = 0x80;
+        pub const f_ProcessCustomClock: usize = 0x144;
+        pub const f_lifetimeStart: usize = 0xE8;
+        pub const f_lifetimeEnd: usize = 0xF0;
+        pub const f_LifetimeChanged: usize = 0x88;
+        pub const f_parent: usize = 0x90;
+        pub const f_proxy: usize = 0x98;
+        pub const f__IsMaskedAway_k__BackingField: usize = 0x145;
+        pub const f_maskingBacking: usize = 0xA0;
+        pub const f_screenSpaceDrawQuadBacking: usize = 0xA8;
+        pub const f_drawInfoBacking: usize = 0xB0;
+        pub const f_drawColourInfoBacking: usize = 0xB8;
+        pub const f_requiredParentSizeToFitBacking: usize = 0xC0;
+        pub const f_layoutList: usize = 0xC8;
+        pub const f__InvalidationID_k__BackingField: usize = 0xF8;
+        pub const f_drawNodes: usize = 0xD0;
+        pub const f__RequestsNonPositionalInput_k__BackingField: usize = 0x146;
+        pub const f__RequestsPositionalInput_k__BackingField: usize = 0x147;
+        pub const f_RequestsNonPositionalInputSubTree: usize = 0x148;
+        pub const f_RequestsPositionalInputSubTree: usize = 0x149;
+        pub const f__HasFocus_k__BackingField: usize = 0x14A;
+        pub const f__IsHovered_k__BackingField: usize = 0x14B;
+        pub const f__IsDragged_k__BackingField: usize = 0x14C;
+        pub const f_Name: usize = 0xD8;
+        pub const f_lastMaskingBounds: usize = 0x150;
+        pub const f_margin: usize = 0x164;
+        pub const f_scale: usize = 0x174;
+        pub const f_shear: usize = 0x17C;
+        pub const f_customOrigin: usize = 0x184;
+        pub const f_customRelativeAnchorPosition: usize = 0x18C;
+        pub const f_colour: usize = 0x194;
+        pub const f_blending: usize = 0x1D8;
+        pub const f_invalidationList: usize = 0x1F0;
+        pub const f__Dependencies_k__BackingField: usize = 0x200;
+        pub const f_disposalCancellationSource: usize = 0x208;
+        pub const f_loadingComponents: usize = 0x210;
+        pub const f_ChildBecameAlive: usize = 0x218;
+        pub const f_ChildDied: usize = 0x220;
+        pub const f_ChildDepthChanged: usize = 0x228;
+        pub const f_internalChildren: usize = 0x230;
+        pub const f_aliveInternalChildren: usize = 0x238;
+        pub const f_currentChildID: usize = 0x268;
+        pub const f_schedulerAfterChildren: usize = 0x240;
+        pub const f_childMaskingBoundsBacking: usize = 0x248;
+        pub const f_hasCustomDrawNode: usize = 0x28C;
+        pub const f__Shader_k__BackingField: usize = 0x250;
+        pub const f_forceLocalVertexBatch: usize = 0x28D;
+        pub const f_masking: usize = 0x28E;
+        pub const f_maskingSmoothness: usize = 0x270;
+        pub const f_cornerRadius: usize = 0x274;
+        pub const f_cornerExponent: usize = 0x278;
+        pub const f_borderThickness: usize = 0x27C;
+        pub const f_autoSizeAxes: usize = 0x280;
+        pub const f__AutoSizeDuration_k__BackingField: usize = 0x284;
+        pub const f__AutoSizeEasing_k__BackingField: usize = 0x288;
+        pub const f_OnAutoSize: usize = 0x258;
+        pub const f_childrenSizeDependencies: usize = 0x260;
+        pub const f_isComputingChildrenSizeDependencies: usize = 0x28F;
+        pub const f_borderColour: usize = 0x290;
+        pub const f_edgeEffect: usize = 0x2D4;
+        pub const f_padding: usize = 0x2FC;
+        pub const f_relativeChildSize: usize = 0x30C;
+        pub const f_relativeChildOffset: usize = 0x314;
+        pub const f_graphContainer: usize = 0x320;
+        pub const f_passingContainer: usize = 0x328;
+        pub const f_failingContainer: usize = 0x330;
+        pub const f_passingPath: usize = 0x338;
+        pub const f_failingPath: usize = 0x340;
+        pub const f__score_k__BackingField: usize = 0x348;
+        pub const f__UsesFixedAnchor_k__BackingField: usize = 0x358;
+        pub const f__GroupNumber_k__BackingField: usize = 0x350;
+        pub const f__TooltipText_k__BackingField: usize = 0x360;
+        pub const f_pathSize: usize = 0x368;
+    }
+    pub mod t_osu_Game_Screens_RankingV2_Legacy_LegacyRankingPanel {
+        pub const f__TransformDelay_k__BackingField: usize = 0x10;
+        pub const f__RemoveCompletedTransforms_k__BackingField: usize = 0x20;
+        pub const f_lastUpdateTransformsTime: usize = 0x18;
+        pub const f_targetGroupingTrackers: usize = 0x8;
+        pub const f__renderer_k__BackingField: usize = 0x28;
+        pub const f__IsDisposed_k__BackingField: usize = 0x140;
+        pub const f_unbindComplete: usize = 0x141;
+        pub const f_loadState: usize = 0x100;
+        pub const f__LoadThread_k__BackingField: usize = 0x30;
+        pub const f_LoadLock: usize = 0x38;
+        pub const f__ChildID_k__BackingField: usize = 0xE0;
+        pub const f__IsAlive_k__BackingField: usize = 0x142;
+        pub const f_depth: usize = 0x104;
+        pub const f_OnUpdate: usize = 0x40;
+        pub const f_OnLoadComplete: usize = 0x48;
+        pub const f_Invalidated: usize = 0x50;
+        pub const f_OnDispose: usize = 0x58;
+        pub const f_OnUnbindAllBindables: usize = 0x60;
+        pub const f_scheduler: usize = 0x68;
+        pub const f_x: usize = 0x108;
+        pub const f_y: usize = 0x10C;
+        pub const f_relativePositionAxes: usize = 0x110;
+        pub const f_width: usize = 0x114;
+        pub const f_height: usize = 0x118;
+        pub const f_relativeSizeAxes: usize = 0x11C;
+        pub const f_drawSizeBacking: usize = 0x70;
+        pub const f_bypassAutoSizeAxes: usize = 0x120;
+        pub const f_bypassAutoSizeAdditionalAxes: usize = 0x124;
+        pub const f_fillAspectRatio: usize = 0x128;
+        pub const f_fillMode: usize = 0x12C;
+        pub const f_rotation: usize = 0x130;
+        pub const f_origin: usize = 0x134;
+        pub const f_anchor: usize = 0x138;
+        pub const f_alpha: usize = 0x13C;
+        pub const f_alwaysPresent: usize = 0x143;
+        pub const f_customClock: usize = 0x78;
+        pub const f_clock: usize = 0x80;
+        pub const f_ProcessCustomClock: usize = 0x144;
+        pub const f_lifetimeStart: usize = 0xE8;
+        pub const f_lifetimeEnd: usize = 0xF0;
+        pub const f_LifetimeChanged: usize = 0x88;
+        pub const f_parent: usize = 0x90;
+        pub const f_proxy: usize = 0x98;
+        pub const f__IsMaskedAway_k__BackingField: usize = 0x145;
+        pub const f_maskingBacking: usize = 0xA0;
+        pub const f_screenSpaceDrawQuadBacking: usize = 0xA8;
+        pub const f_drawInfoBacking: usize = 0xB0;
+        pub const f_drawColourInfoBacking: usize = 0xB8;
+        pub const f_requiredParentSizeToFitBacking: usize = 0xC0;
+        pub const f_layoutList: usize = 0xC8;
+        pub const f__InvalidationID_k__BackingField: usize = 0xF8;
+        pub const f_drawNodes: usize = 0xD0;
+        pub const f__RequestsNonPositionalInput_k__BackingField: usize = 0x146;
+        pub const f__RequestsPositionalInput_k__BackingField: usize = 0x147;
+        pub const f_RequestsNonPositionalInputSubTree: usize = 0x148;
+        pub const f_RequestsPositionalInputSubTree: usize = 0x149;
+        pub const f__HasFocus_k__BackingField: usize = 0x14A;
+        pub const f__IsHovered_k__BackingField: usize = 0x14B;
+        pub const f__IsDragged_k__BackingField: usize = 0x14C;
+        pub const f_Name: usize = 0xD8;
+        pub const f_lastMaskingBounds: usize = 0x150;
+        pub const f_margin: usize = 0x164;
+        pub const f_scale: usize = 0x174;
+        pub const f_shear: usize = 0x17C;
+        pub const f_customOrigin: usize = 0x184;
+        pub const f_customRelativeAnchorPosition: usize = 0x18C;
+        pub const f_colour: usize = 0x194;
+        pub const f_blending: usize = 0x1D8;
+        pub const f_invalidationList: usize = 0x1F0;
+        pub const f__Dependencies_k__BackingField: usize = 0x200;
+        pub const f_disposalCancellationSource: usize = 0x208;
+        pub const f_loadingComponents: usize = 0x210;
+        pub const f_ChildBecameAlive: usize = 0x218;
+        pub const f_ChildDied: usize = 0x220;
+        pub const f_ChildDepthChanged: usize = 0x228;
+        pub const f_internalChildren: usize = 0x230;
+        pub const f_aliveInternalChildren: usize = 0x238;
+        pub const f_currentChildID: usize = 0x268;
+        pub const f_schedulerAfterChildren: usize = 0x240;
+        pub const f_childMaskingBoundsBacking: usize = 0x248;
+        pub const f_hasCustomDrawNode: usize = 0x28C;
+        pub const f__Shader_k__BackingField: usize = 0x250;
+        pub const f_forceLocalVertexBatch: usize = 0x28D;
+        pub const f_masking: usize = 0x28E;
+        pub const f_maskingSmoothness: usize = 0x270;
+        pub const f_cornerRadius: usize = 0x274;
+        pub const f_cornerExponent: usize = 0x278;
+        pub const f_borderThickness: usize = 0x27C;
+        pub const f_autoSizeAxes: usize = 0x280;
+        pub const f__AutoSizeDuration_k__BackingField: usize = 0x284;
+        pub const f__AutoSizeEasing_k__BackingField: usize = 0x288;
+        pub const f_OnAutoSize: usize = 0x258;
+        pub const f_childrenSizeDependencies: usize = 0x260;
+        pub const f_isComputingChildrenSizeDependencies: usize = 0x28F;
+        pub const f_borderColour: usize = 0x290;
+        pub const f_edgeEffect: usize = 0x2D4;
+        pub const f_padding: usize = 0x2FC;
+        pub const f_relativeChildSize: usize = 0x30C;
+        pub const f_relativeChildOffset: usize = 0x314;
+        pub const f_scoreText: usize = 0x320;
+        pub const f_rulesetRankingElements: usize = 0x328;
+        pub const f_maxComboElement: usize = 0x330;
+        pub const f_accuracyElement: usize = 0x338;
+        pub const f__score_k__BackingField: usize = 0x340;
+        pub const f__colours_k__BackingField: usize = 0x348;
+        pub const f_scoringMode: usize = 0x350;
+        pub const f__UsesFixedAnchor_k__BackingField: usize = 0x360;
+        pub const f__GroupNumber_k__BackingField: usize = 0x358;
+        pub const f_baselinePosition: usize = 0x364;
+        pub const f_scoreRevealStartTime: usize = 0x370;
+    }
+    pub mod t_osu_Game_Screens_RankingV2_Legacy_LegacyRankingPanel_LegacyRankingElement {
+        pub const f__TransformDelay_k__BackingField: usize = 0x10;
+        pub const f__RemoveCompletedTransforms_k__BackingField: usize = 0x20;
+        pub const f_lastUpdateTransformsTime: usize = 0x18;
+        pub const f_targetGroupingTrackers: usize = 0x8;
+        pub const f__renderer_k__BackingField: usize = 0x28;
+        pub const f__IsDisposed_k__BackingField: usize = 0x140;
+        pub const f_unbindComplete: usize = 0x141;
+        pub const f_loadState: usize = 0x100;
+        pub const f__LoadThread_k__BackingField: usize = 0x30;
+        pub const f_LoadLock: usize = 0x38;
+        pub const f__ChildID_k__BackingField: usize = 0xE0;
+        pub const f__IsAlive_k__BackingField: usize = 0x142;
+        pub const f_depth: usize = 0x104;
+        pub const f_OnUpdate: usize = 0x40;
+        pub const f_OnLoadComplete: usize = 0x48;
+        pub const f_Invalidated: usize = 0x50;
+        pub const f_OnDispose: usize = 0x58;
+        pub const f_OnUnbindAllBindables: usize = 0x60;
+        pub const f_scheduler: usize = 0x68;
+        pub const f_x: usize = 0x108;
+        pub const f_y: usize = 0x10C;
+        pub const f_relativePositionAxes: usize = 0x110;
+        pub const f_width: usize = 0x114;
+        pub const f_height: usize = 0x118;
+        pub const f_relativeSizeAxes: usize = 0x11C;
+        pub const f_drawSizeBacking: usize = 0x70;
+        pub const f_bypassAutoSizeAxes: usize = 0x120;
+        pub const f_bypassAutoSizeAdditionalAxes: usize = 0x124;
+        pub const f_fillAspectRatio: usize = 0x128;
+        pub const f_fillMode: usize = 0x12C;
+        pub const f_rotation: usize = 0x130;
+        pub const f_origin: usize = 0x134;
+        pub const f_anchor: usize = 0x138;
+        pub const f_alpha: usize = 0x13C;
+        pub const f_alwaysPresent: usize = 0x143;
+        pub const f_customClock: usize = 0x78;
+        pub const f_clock: usize = 0x80;
+        pub const f_ProcessCustomClock: usize = 0x144;
+        pub const f_lifetimeStart: usize = 0xE8;
+        pub const f_lifetimeEnd: usize = 0xF0;
+        pub const f_LifetimeChanged: usize = 0x88;
+        pub const f_parent: usize = 0x90;
+        pub const f_proxy: usize = 0x98;
+        pub const f__IsMaskedAway_k__BackingField: usize = 0x145;
+        pub const f_maskingBacking: usize = 0xA0;
+        pub const f_screenSpaceDrawQuadBacking: usize = 0xA8;
+        pub const f_drawInfoBacking: usize = 0xB0;
+        pub const f_drawColourInfoBacking: usize = 0xB8;
+        pub const f_requiredParentSizeToFitBacking: usize = 0xC0;
+        pub const f_layoutList: usize = 0xC8;
+        pub const f__InvalidationID_k__BackingField: usize = 0xF8;
+        pub const f_drawNodes: usize = 0xD0;
+        pub const f__RequestsNonPositionalInput_k__BackingField: usize = 0x146;
+        pub const f__RequestsPositionalInput_k__BackingField: usize = 0x147;
+        pub const f_RequestsNonPositionalInputSubTree: usize = 0x148;
+        pub const f_RequestsPositionalInputSubTree: usize = 0x149;
+        pub const f__HasFocus_k__BackingField: usize = 0x14A;
+        pub const f__IsHovered_k__BackingField: usize = 0x14B;
+        pub const f__IsDragged_k__BackingField: usize = 0x14C;
+        pub const f_Name: usize = 0xD8;
+        pub const f_lastMaskingBounds: usize = 0x150;
+        pub const f_margin: usize = 0x164;
+        pub const f_scale: usize = 0x174;
+        pub const f_shear: usize = 0x17C;
+        pub const f_customOrigin: usize = 0x184;
+        pub const f_customRelativeAnchorPosition: usize = 0x18C;
+        pub const f_colour: usize = 0x194;
+        pub const f_blending: usize = 0x1D8;
+        pub const f_invalidationList: usize = 0x1F0;
+        pub const f__Dependencies_k__BackingField: usize = 0x200;
+        pub const f_disposalCancellationSource: usize = 0x208;
+        pub const f_loadingComponents: usize = 0x210;
+        pub const f_ChildBecameAlive: usize = 0x218;
+        pub const f_ChildDied: usize = 0x220;
+        pub const f_ChildDepthChanged: usize = 0x228;
+        pub const f_internalChildren: usize = 0x230;
+        pub const f_aliveInternalChildren: usize = 0x238;
+        pub const f_currentChildID: usize = 0x268;
+        pub const f_schedulerAfterChildren: usize = 0x240;
+        pub const f_childMaskingBoundsBacking: usize = 0x248;
+        pub const f_hasCustomDrawNode: usize = 0x28C;
+        pub const f__Shader_k__BackingField: usize = 0x250;
+        pub const f_forceLocalVertexBatch: usize = 0x28D;
+        pub const f_masking: usize = 0x28E;
+        pub const f_maskingSmoothness: usize = 0x270;
+        pub const f_cornerRadius: usize = 0x274;
+        pub const f_cornerExponent: usize = 0x278;
+        pub const f_borderThickness: usize = 0x27C;
+        pub const f_autoSizeAxes: usize = 0x280;
+        pub const f__AutoSizeDuration_k__BackingField: usize = 0x284;
+        pub const f__AutoSizeEasing_k__BackingField: usize = 0x288;
+        pub const f_OnAutoSize: usize = 0x258;
+        pub const f_childrenSizeDependencies: usize = 0x260;
+        pub const f_isComputingChildrenSizeDependencies: usize = 0x28F;
+        pub const f_borderColour: usize = 0x290;
+        pub const f_edgeEffect: usize = 0x2D4;
+        pub const f_padding: usize = 0x2FC;
+        pub const f_relativeChildSize: usize = 0x30C;
+        pub const f_relativeChildOffset: usize = 0x314;
+        pub const f__ElementName_k__BackingField: usize = 0x320;
+        pub const f__ElementRotation_k__BackingField: usize = 0x340;
+        pub const f__IsOverlay_k__BackingField: usize = 0x348;
+        pub const f_scoreText: usize = 0x328;
+        pub const f__Origin_k__BackingField: usize = 0x344;
+        pub const f_element: usize = 0x330;
+        pub const f_scoreTextSprite: usize = 0x338;
+        pub const f__FallbackText_k__BackingField: usize = 0x350;
+        pub const f__ElementColour_k__BackingField: usize = 0x360;
+        pub const f__InitialElementScale_k__BackingField: usize = 0x370;
+        pub const f__FinalElementScale_k__BackingField: usize = 0x378;
+        pub const f__ScoreTextPosition_k__BackingField: usize = 0x380;
+    }
+    pub mod t_osu_Game_Screens_RankingV2_Legacy_LegacyRankingPerfectIndicator {
+        pub const f__TransformDelay_k__BackingField: usize = 0x10;
+        pub const f__RemoveCompletedTransforms_k__BackingField: usize = 0x20;
+        pub const f_lastUpdateTransformsTime: usize = 0x18;
+        pub const f_targetGroupingTrackers: usize = 0x8;
+        pub const f__renderer_k__BackingField: usize = 0x28;
+        pub const f__IsDisposed_k__BackingField: usize = 0x140;
+        pub const f_unbindComplete: usize = 0x141;
+        pub const f_loadState: usize = 0x100;
+        pub const f__LoadThread_k__BackingField: usize = 0x30;
+        pub const f_LoadLock: usize = 0x38;
+        pub const f__ChildID_k__BackingField: usize = 0xE0;
+        pub const f__IsAlive_k__BackingField: usize = 0x142;
+        pub const f_depth: usize = 0x104;
+        pub const f_OnUpdate: usize = 0x40;
+        pub const f_OnLoadComplete: usize = 0x48;
+        pub const f_Invalidated: usize = 0x50;
+        pub const f_OnDispose: usize = 0x58;
+        pub const f_OnUnbindAllBindables: usize = 0x60;
+        pub const f_scheduler: usize = 0x68;
+        pub const f_x: usize = 0x108;
+        pub const f_y: usize = 0x10C;
+        pub const f_relativePositionAxes: usize = 0x110;
+        pub const f_width: usize = 0x114;
+        pub const f_height: usize = 0x118;
+        pub const f_relativeSizeAxes: usize = 0x11C;
+        pub const f_drawSizeBacking: usize = 0x70;
+        pub const f_bypassAutoSizeAxes: usize = 0x120;
+        pub const f_bypassAutoSizeAdditionalAxes: usize = 0x124;
+        pub const f_fillAspectRatio: usize = 0x128;
+        pub const f_fillMode: usize = 0x12C;
+        pub const f_rotation: usize = 0x130;
+        pub const f_origin: usize = 0x134;
+        pub const f_anchor: usize = 0x138;
+        pub const f_alpha: usize = 0x13C;
+        pub const f_alwaysPresent: usize = 0x143;
+        pub const f_customClock: usize = 0x78;
+        pub const f_clock: usize = 0x80;
+        pub const f_ProcessCustomClock: usize = 0x144;
+        pub const f_lifetimeStart: usize = 0xE8;
+        pub const f_lifetimeEnd: usize = 0xF0;
+        pub const f_LifetimeChanged: usize = 0x88;
+        pub const f_parent: usize = 0x90;
+        pub const f_proxy: usize = 0x98;
+        pub const f__IsMaskedAway_k__BackingField: usize = 0x145;
+        pub const f_maskingBacking: usize = 0xA0;
+        pub const f_screenSpaceDrawQuadBacking: usize = 0xA8;
+        pub const f_drawInfoBacking: usize = 0xB0;
+        pub const f_drawColourInfoBacking: usize = 0xB8;
+        pub const f_requiredParentSizeToFitBacking: usize = 0xC0;
+        pub const f_layoutList: usize = 0xC8;
+        pub const f__InvalidationID_k__BackingField: usize = 0xF8;
+        pub const f_drawNodes: usize = 0xD0;
+        pub const f__RequestsNonPositionalInput_k__BackingField: usize = 0x146;
+        pub const f__RequestsPositionalInput_k__BackingField: usize = 0x147;
+        pub const f_RequestsNonPositionalInputSubTree: usize = 0x148;
+        pub const f_RequestsPositionalInputSubTree: usize = 0x149;
+        pub const f__HasFocus_k__BackingField: usize = 0x14A;
+        pub const f__IsHovered_k__BackingField: usize = 0x14B;
+        pub const f__IsDragged_k__BackingField: usize = 0x14C;
+        pub const f_Name: usize = 0xD8;
+        pub const f_lastMaskingBounds: usize = 0x150;
+        pub const f_margin: usize = 0x164;
+        pub const f_scale: usize = 0x174;
+        pub const f_shear: usize = 0x17C;
+        pub const f_customOrigin: usize = 0x184;
+        pub const f_customRelativeAnchorPosition: usize = 0x18C;
+        pub const f_colour: usize = 0x194;
+        pub const f_blending: usize = 0x1D8;
+        pub const f_invalidationList: usize = 0x1F0;
+        pub const f__Dependencies_k__BackingField: usize = 0x200;
+        pub const f_disposalCancellationSource: usize = 0x208;
+        pub const f_loadingComponents: usize = 0x210;
+        pub const f_ChildBecameAlive: usize = 0x218;
+        pub const f_ChildDied: usize = 0x220;
+        pub const f_ChildDepthChanged: usize = 0x228;
+        pub const f_internalChildren: usize = 0x230;
+        pub const f_aliveInternalChildren: usize = 0x238;
+        pub const f_currentChildID: usize = 0x268;
+        pub const f_schedulerAfterChildren: usize = 0x240;
+        pub const f_childMaskingBoundsBacking: usize = 0x248;
+        pub const f_hasCustomDrawNode: usize = 0x28C;
+        pub const f__Shader_k__BackingField: usize = 0x250;
+        pub const f_forceLocalVertexBatch: usize = 0x28D;
+        pub const f_masking: usize = 0x28E;
+        pub const f_maskingSmoothness: usize = 0x270;
+        pub const f_cornerRadius: usize = 0x274;
+        pub const f_cornerExponent: usize = 0x278;
+        pub const f_borderThickness: usize = 0x27C;
+        pub const f_autoSizeAxes: usize = 0x280;
+        pub const f__AutoSizeDuration_k__BackingField: usize = 0x284;
+        pub const f__AutoSizeEasing_k__BackingField: usize = 0x288;
+        pub const f_OnAutoSize: usize = 0x258;
+        pub const f_childrenSizeDependencies: usize = 0x260;
+        pub const f_isComputingChildrenSizeDependencies: usize = 0x28F;
+        pub const f_borderColour: usize = 0x290;
+        pub const f_edgeEffect: usize = 0x2D4;
+        pub const f_padding: usize = 0x2FC;
+        pub const f_relativeChildSize: usize = 0x30C;
+        pub const f_relativeChildOffset: usize = 0x314;
+        pub const f_perfectIndicator: usize = 0x320;
+        pub const f__score_k__BackingField: usize = 0x328;
+        pub const f__UsesFixedAnchor_k__BackingField: usize = 0x338;
+        pub const f__GroupNumber_k__BackingField: usize = 0x330;
+    }
+    pub mod t_osu_Game_Screens_RankingV2_Legacy_LegacyRankingRetryButton {
+        pub const f__TransformDelay_k__BackingField: usize = 0x10;
+        pub const f__RemoveCompletedTransforms_k__BackingField: usize = 0x20;
+        pub const f_lastUpdateTransformsTime: usize = 0x18;
+        pub const f_targetGroupingTrackers: usize = 0x8;
+        pub const f__renderer_k__BackingField: usize = 0x28;
+        pub const f__IsDisposed_k__BackingField: usize = 0x140;
+        pub const f_unbindComplete: usize = 0x141;
+        pub const f_loadState: usize = 0x100;
+        pub const f__LoadThread_k__BackingField: usize = 0x30;
+        pub const f_LoadLock: usize = 0x38;
+        pub const f__ChildID_k__BackingField: usize = 0xE0;
+        pub const f__IsAlive_k__BackingField: usize = 0x142;
+        pub const f_depth: usize = 0x104;
+        pub const f_OnUpdate: usize = 0x40;
+        pub const f_OnLoadComplete: usize = 0x48;
+        pub const f_Invalidated: usize = 0x50;
+        pub const f_OnDispose: usize = 0x58;
+        pub const f_OnUnbindAllBindables: usize = 0x60;
+        pub const f_scheduler: usize = 0x68;
+        pub const f_x: usize = 0x108;
+        pub const f_y: usize = 0x10C;
+        pub const f_relativePositionAxes: usize = 0x110;
+        pub const f_width: usize = 0x114;
+        pub const f_height: usize = 0x118;
+        pub const f_relativeSizeAxes: usize = 0x11C;
+        pub const f_drawSizeBacking: usize = 0x70;
+        pub const f_bypassAutoSizeAxes: usize = 0x120;
+        pub const f_bypassAutoSizeAdditionalAxes: usize = 0x124;
+        pub const f_fillAspectRatio: usize = 0x128;
+        pub const f_fillMode: usize = 0x12C;
+        pub const f_rotation: usize = 0x130;
+        pub const f_origin: usize = 0x134;
+        pub const f_anchor: usize = 0x138;
+        pub const f_alpha: usize = 0x13C;
+        pub const f_alwaysPresent: usize = 0x143;
+        pub const f_customClock: usize = 0x78;
+        pub const f_clock: usize = 0x80;
+        pub const f_ProcessCustomClock: usize = 0x144;
+        pub const f_lifetimeStart: usize = 0xE8;
+        pub const f_lifetimeEnd: usize = 0xF0;
+        pub const f_LifetimeChanged: usize = 0x88;
+        pub const f_parent: usize = 0x90;
+        pub const f_proxy: usize = 0x98;
+        pub const f__IsMaskedAway_k__BackingField: usize = 0x145;
+        pub const f_maskingBacking: usize = 0xA0;
+        pub const f_screenSpaceDrawQuadBacking: usize = 0xA8;
+        pub const f_drawInfoBacking: usize = 0xB0;
+        pub const f_drawColourInfoBacking: usize = 0xB8;
+        pub const f_requiredParentSizeToFitBacking: usize = 0xC0;
+        pub const f_layoutList: usize = 0xC8;
+        pub const f__InvalidationID_k__BackingField: usize = 0xF8;
+        pub const f_drawNodes: usize = 0xD0;
+        pub const f__RequestsNonPositionalInput_k__BackingField: usize = 0x146;
+        pub const f__RequestsPositionalInput_k__BackingField: usize = 0x147;
+        pub const f_RequestsNonPositionalInputSubTree: usize = 0x148;
+        pub const f_RequestsPositionalInputSubTree: usize = 0x149;
+        pub const f__HasFocus_k__BackingField: usize = 0x14A;
+        pub const f__IsHovered_k__BackingField: usize = 0x14B;
+        pub const f__IsDragged_k__BackingField: usize = 0x14C;
+        pub const f_Name: usize = 0xD8;
+        pub const f_lastMaskingBounds: usize = 0x150;
+        pub const f_margin: usize = 0x164;
+        pub const f_scale: usize = 0x174;
+        pub const f_shear: usize = 0x17C;
+        pub const f_customOrigin: usize = 0x184;
+        pub const f_customRelativeAnchorPosition: usize = 0x18C;
+        pub const f_colour: usize = 0x194;
+        pub const f_blending: usize = 0x1D8;
+        pub const f_invalidationList: usize = 0x1F0;
+        pub const f__Dependencies_k__BackingField: usize = 0x200;
+        pub const f_disposalCancellationSource: usize = 0x208;
+        pub const f_loadingComponents: usize = 0x210;
+        pub const f_ChildBecameAlive: usize = 0x218;
+        pub const f_ChildDied: usize = 0x220;
+        pub const f_ChildDepthChanged: usize = 0x228;
+        pub const f_internalChildren: usize = 0x230;
+        pub const f_aliveInternalChildren: usize = 0x238;
+        pub const f_currentChildID: usize = 0x268;
+        pub const f_schedulerAfterChildren: usize = 0x240;
+        pub const f_childMaskingBoundsBacking: usize = 0x248;
+        pub const f_hasCustomDrawNode: usize = 0x28C;
+        pub const f__Shader_k__BackingField: usize = 0x250;
+        pub const f_forceLocalVertexBatch: usize = 0x28D;
+        pub const f_masking: usize = 0x28E;
+        pub const f_maskingSmoothness: usize = 0x270;
+        pub const f_cornerRadius: usize = 0x274;
+        pub const f_cornerExponent: usize = 0x278;
+        pub const f_borderThickness: usize = 0x27C;
+        pub const f_autoSizeAxes: usize = 0x280;
+        pub const f__AutoSizeDuration_k__BackingField: usize = 0x284;
+        pub const f__AutoSizeEasing_k__BackingField: usize = 0x288;
+        pub const f_OnAutoSize: usize = 0x258;
+        pub const f_childrenSizeDependencies: usize = 0x260;
+        pub const f_isComputingChildrenSizeDependencies: usize = 0x28F;
+        pub const f_borderColour: usize = 0x290;
+        pub const f_edgeEffect: usize = 0x2D4;
+        pub const f_padding: usize = 0x2FC;
+        pub const f_relativeChildSize: usize = 0x30C;
+        pub const f_relativeChildOffset: usize = 0x314;
+        pub const f__Action_k__BackingField: usize = 0x320;
+        pub const f_spriteNames: usize = 0x328;
+        pub const f_buttonSprite: usize = 0x330;
+        pub const f_sample: usize = 0x338;
+        pub const f__Score_k__BackingField: usize = 0x340;
+        pub const f__UsesFixedAnchor_k__BackingField: usize = 0x348;
+    }
+    pub mod t_osu_Game_Screens_RankingV2_Legacy_LegacyRankingWatchReplayButton {
+        pub const f__TransformDelay_k__BackingField: usize = 0x10;
+        pub const f__RemoveCompletedTransforms_k__BackingField: usize = 0x20;
+        pub const f_lastUpdateTransformsTime: usize = 0x18;
+        pub const f_targetGroupingTrackers: usize = 0x8;
+        pub const f__renderer_k__BackingField: usize = 0x28;
+        pub const f__IsDisposed_k__BackingField: usize = 0x140;
+        pub const f_unbindComplete: usize = 0x141;
+        pub const f_loadState: usize = 0x100;
+        pub const f__LoadThread_k__BackingField: usize = 0x30;
+        pub const f_LoadLock: usize = 0x38;
+        pub const f__ChildID_k__BackingField: usize = 0xE0;
+        pub const f__IsAlive_k__BackingField: usize = 0x142;
+        pub const f_depth: usize = 0x104;
+        pub const f_OnUpdate: usize = 0x40;
+        pub const f_OnLoadComplete: usize = 0x48;
+        pub const f_Invalidated: usize = 0x50;
+        pub const f_OnDispose: usize = 0x58;
+        pub const f_OnUnbindAllBindables: usize = 0x60;
+        pub const f_scheduler: usize = 0x68;
+        pub const f_x: usize = 0x108;
+        pub const f_y: usize = 0x10C;
+        pub const f_relativePositionAxes: usize = 0x110;
+        pub const f_width: usize = 0x114;
+        pub const f_height: usize = 0x118;
+        pub const f_relativeSizeAxes: usize = 0x11C;
+        pub const f_drawSizeBacking: usize = 0x70;
+        pub const f_bypassAutoSizeAxes: usize = 0x120;
+        pub const f_bypassAutoSizeAdditionalAxes: usize = 0x124;
+        pub const f_fillAspectRatio: usize = 0x128;
+        pub const f_fillMode: usize = 0x12C;
+        pub const f_rotation: usize = 0x130;
+        pub const f_origin: usize = 0x134;
+        pub const f_anchor: usize = 0x138;
+        pub const f_alpha: usize = 0x13C;
+        pub const f_alwaysPresent: usize = 0x143;
+        pub const f_customClock: usize = 0x78;
+        pub const f_clock: usize = 0x80;
+        pub const f_ProcessCustomClock: usize = 0x144;
+        pub const f_lifetimeStart: usize = 0xE8;
+        pub const f_lifetimeEnd: usize = 0xF0;
+        pub const f_LifetimeChanged: usize = 0x88;
+        pub const f_parent: usize = 0x90;
+        pub const f_proxy: usize = 0x98;
+        pub const f__IsMaskedAway_k__BackingField: usize = 0x145;
+        pub const f_maskingBacking: usize = 0xA0;
+        pub const f_screenSpaceDrawQuadBacking: usize = 0xA8;
+        pub const f_drawInfoBacking: usize = 0xB0;
+        pub const f_drawColourInfoBacking: usize = 0xB8;
+        pub const f_requiredParentSizeToFitBacking: usize = 0xC0;
+        pub const f_layoutList: usize = 0xC8;
+        pub const f__InvalidationID_k__BackingField: usize = 0xF8;
+        pub const f_drawNodes: usize = 0xD0;
+        pub const f__RequestsNonPositionalInput_k__BackingField: usize = 0x146;
+        pub const f__RequestsPositionalInput_k__BackingField: usize = 0x147;
+        pub const f_RequestsNonPositionalInputSubTree: usize = 0x148;
+        pub const f_RequestsPositionalInputSubTree: usize = 0x149;
+        pub const f__HasFocus_k__BackingField: usize = 0x14A;
+        pub const f__IsHovered_k__BackingField: usize = 0x14B;
+        pub const f__IsDragged_k__BackingField: usize = 0x14C;
+        pub const f_Name: usize = 0xD8;
+        pub const f_lastMaskingBounds: usize = 0x150;
+        pub const f_margin: usize = 0x164;
+        pub const f_scale: usize = 0x174;
+        pub const f_shear: usize = 0x17C;
+        pub const f_customOrigin: usize = 0x184;
+        pub const f_customRelativeAnchorPosition: usize = 0x18C;
+        pub const f_colour: usize = 0x194;
+        pub const f_blending: usize = 0x1D8;
+        pub const f_invalidationList: usize = 0x1F0;
+        pub const f__Dependencies_k__BackingField: usize = 0x200;
+        pub const f_disposalCancellationSource: usize = 0x208;
+        pub const f_loadingComponents: usize = 0x210;
+        pub const f_ChildBecameAlive: usize = 0x218;
+        pub const f_ChildDied: usize = 0x220;
+        pub const f_ChildDepthChanged: usize = 0x228;
+        pub const f_internalChildren: usize = 0x230;
+        pub const f_aliveInternalChildren: usize = 0x238;
+        pub const f_currentChildID: usize = 0x268;
+        pub const f_schedulerAfterChildren: usize = 0x240;
+        pub const f_childMaskingBoundsBacking: usize = 0x248;
+        pub const f_hasCustomDrawNode: usize = 0x28C;
+        pub const f__Shader_k__BackingField: usize = 0x250;
+        pub const f_forceLocalVertexBatch: usize = 0x28D;
+        pub const f_masking: usize = 0x28E;
+        pub const f_maskingSmoothness: usize = 0x270;
+        pub const f_cornerRadius: usize = 0x274;
+        pub const f_cornerExponent: usize = 0x278;
+        pub const f_borderThickness: usize = 0x27C;
+        pub const f_autoSizeAxes: usize = 0x280;
+        pub const f__AutoSizeDuration_k__BackingField: usize = 0x284;
+        pub const f__AutoSizeEasing_k__BackingField: usize = 0x288;
+        pub const f_OnAutoSize: usize = 0x258;
+        pub const f_childrenSizeDependencies: usize = 0x260;
+        pub const f_isComputingChildrenSizeDependencies: usize = 0x28F;
+        pub const f_borderColour: usize = 0x290;
+        pub const f_edgeEffect: usize = 0x2D4;
+        pub const f_padding: usize = 0x2FC;
+        pub const f_relativeChildSize: usize = 0x30C;
+        pub const f_relativeChildOffset: usize = 0x314;
+        pub const f__Action_k__BackingField: usize = 0x320;
+        pub const f_spriteNames: usize = 0x328;
+        pub const f_buttonSprite: usize = 0x330;
+        pub const f_sample: usize = 0x338;
+        pub const f__Score_k__BackingField: usize = 0x340;
+        pub const f__UsesFixedAnchor_k__BackingField: usize = 0x348;
+    }
+    pub mod t_osu_Game_Screens_RankingV2_SoloResultsScreenV2 {
+        pub const f__TransformDelay_k__BackingField: usize = 0x10;
+        pub const f__RemoveCompletedTransforms_k__BackingField: usize = 0x20;
+        pub const f_lastUpdateTransformsTime: usize = 0x18;
+        pub const f_targetGroupingTrackers: usize = 0x8;
+        pub const f__renderer_k__BackingField: usize = 0x28;
+        pub const f__IsDisposed_k__BackingField: usize = 0x140;
+        pub const f_unbindComplete: usize = 0x141;
+        pub const f_loadState: usize = 0x100;
+        pub const f__LoadThread_k__BackingField: usize = 0x30;
+        pub const f_LoadLock: usize = 0x38;
+        pub const f__ChildID_k__BackingField: usize = 0xE0;
+        pub const f__IsAlive_k__BackingField: usize = 0x142;
+        pub const f_depth: usize = 0x104;
+        pub const f_OnUpdate: usize = 0x40;
+        pub const f_OnLoadComplete: usize = 0x48;
+        pub const f_Invalidated: usize = 0x50;
+        pub const f_OnDispose: usize = 0x58;
+        pub const f_OnUnbindAllBindables: usize = 0x60;
+        pub const f_scheduler: usize = 0x68;
+        pub const f_x: usize = 0x108;
+        pub const f_y: usize = 0x10C;
+        pub const f_relativePositionAxes: usize = 0x110;
+        pub const f_width: usize = 0x114;
+        pub const f_height: usize = 0x118;
+        pub const f_relativeSizeAxes: usize = 0x11C;
+        pub const f_drawSizeBacking: usize = 0x70;
+        pub const f_bypassAutoSizeAxes: usize = 0x120;
+        pub const f_bypassAutoSizeAdditionalAxes: usize = 0x124;
+        pub const f_fillAspectRatio: usize = 0x128;
+        pub const f_fillMode: usize = 0x12C;
+        pub const f_rotation: usize = 0x130;
+        pub const f_origin: usize = 0x134;
+        pub const f_anchor: usize = 0x138;
+        pub const f_alpha: usize = 0x13C;
+        pub const f_alwaysPresent: usize = 0x143;
+        pub const f_customClock: usize = 0x78;
+        pub const f_clock: usize = 0x80;
+        pub const f_ProcessCustomClock: usize = 0x144;
+        pub const f_lifetimeStart: usize = 0xE8;
+        pub const f_lifetimeEnd: usize = 0xF0;
+        pub const f_LifetimeChanged: usize = 0x88;
+        pub const f_parent: usize = 0x90;
+        pub const f_proxy: usize = 0x98;
+        pub const f__IsMaskedAway_k__BackingField: usize = 0x145;
+        pub const f_maskingBacking: usize = 0xA0;
+        pub const f_screenSpaceDrawQuadBacking: usize = 0xA8;
+        pub const f_drawInfoBacking: usize = 0xB0;
+        pub const f_drawColourInfoBacking: usize = 0xB8;
+        pub const f_requiredParentSizeToFitBacking: usize = 0xC0;
+        pub const f_layoutList: usize = 0xC8;
+        pub const f__InvalidationID_k__BackingField: usize = 0xF8;
+        pub const f_drawNodes: usize = 0xD0;
+        pub const f__RequestsNonPositionalInput_k__BackingField: usize = 0x146;
+        pub const f__RequestsPositionalInput_k__BackingField: usize = 0x147;
+        pub const f_RequestsNonPositionalInputSubTree: usize = 0x148;
+        pub const f_RequestsPositionalInputSubTree: usize = 0x149;
+        pub const f__HasFocus_k__BackingField: usize = 0x14A;
+        pub const f__IsHovered_k__BackingField: usize = 0x14B;
+        pub const f__IsDragged_k__BackingField: usize = 0x14C;
+        pub const f_Name: usize = 0xD8;
+        pub const f_lastMaskingBounds: usize = 0x150;
+        pub const f_margin: usize = 0x164;
+        pub const f_scale: usize = 0x174;
+        pub const f_shear: usize = 0x17C;
+        pub const f_customOrigin: usize = 0x184;
+        pub const f_customRelativeAnchorPosition: usize = 0x18C;
+        pub const f_colour: usize = 0x194;
+        pub const f_blending: usize = 0x1D8;
+        pub const f_invalidationList: usize = 0x1F0;
+        pub const f__Dependencies_k__BackingField: usize = 0x200;
+        pub const f_disposalCancellationSource: usize = 0x208;
+        pub const f_loadingComponents: usize = 0x210;
+        pub const f_ChildBecameAlive: usize = 0x218;
+        pub const f_ChildDied: usize = 0x220;
+        pub const f_ChildDepthChanged: usize = 0x228;
+        pub const f_internalChildren: usize = 0x230;
+        pub const f_aliveInternalChildren: usize = 0x238;
+        pub const f_currentChildID: usize = 0x268;
+        pub const f_schedulerAfterChildren: usize = 0x240;
+        pub const f_childMaskingBoundsBacking: usize = 0x248;
+        pub const f_hasCustomDrawNode: usize = 0x28C;
+        pub const f__Shader_k__BackingField: usize = 0x250;
+        pub const f_forceLocalVertexBatch: usize = 0x28D;
+        pub const f_masking: usize = 0x28E;
+        pub const f_maskingSmoothness: usize = 0x270;
+        pub const f_cornerRadius: usize = 0x274;
+        pub const f_cornerExponent: usize = 0x278;
+        pub const f_borderThickness: usize = 0x27C;
+        pub const f_autoSizeAxes: usize = 0x280;
+        pub const f__AutoSizeDuration_k__BackingField: usize = 0x284;
+        pub const f__AutoSizeEasing_k__BackingField: usize = 0x288;
+        pub const f_OnAutoSize: usize = 0x258;
+        pub const f_childrenSizeDependencies: usize = 0x260;
+        pub const f_isComputingChildrenSizeDependencies: usize = 0x28F;
+        pub const f_borderColour: usize = 0x290;
+        pub const f_edgeEffect: usize = 0x2D4;
+        pub const f_padding: usize = 0x2FC;
+        pub const f_relativeChildSize: usize = 0x30C;
+        pub const f_relativeChildOffset: usize = 0x314;
+        pub const f__ValidForResume_k__BackingField: usize = 0x328;
+        pub const f__ValidForPush_k__BackingField: usize = 0x329;
+        pub const f__Game_k__BackingField: usize = 0x320;
+        pub const f_OverlayActivationMode: usize = 0x330;
+        pub const f_FooterContent: usize = 0x338;
+        pub const f_Activity: usize = 0x340;
+        pub const f_sampleExit: usize = 0x348;
+        pub const f__musicController_k__BackingField: usize = 0x350;
+        pub const f__Beatmap_k__BackingField: usize = 0x358;
+        pub const f__Ruleset_k__BackingField: usize = 0x360;
+        pub const f__Mods_k__BackingField: usize = 0x368;
+        pub const f_screenDependencies: usize = 0x370;
+        pub const f_ownedBackground: usize = 0x378;
+        pub const f_background: usize = 0x380;
+        pub const f__backgroundStack_k__BackingField: usize = 0x388;
+        pub const f__logo_k__BackingField: usize = 0x390;
+        pub const f__Footer_k__BackingField: usize = 0x398;
+        pub const f_globalMusicControlStateAtSuspend: usize = 0x3A0;
+        pub const f_modTrackAdjustmentStateAtSuspend: usize = 0x3A2;
+        pub const f_score: usize = 0x3A8;
+        pub const f_colourProvider: usize = 0x3B0;
+        pub const f_mainScreen: usize = 0x3B8;
+    }
+    pub mod t_osu_Game_Screens_RankingV2_SoloResultsScreenV2___c__DisplayClass8_0 {
+        pub const f_ruleset: usize = 0x8;
+    }
     pub mod t_osu_Game_Screens_ScreenWhiteBox {
         pub const f__TransformDelay_k__BackingField: usize = 0x10;
         pub const f__RemoveCompletedTransforms_k__BackingField: usize = 0x20;
@@ -237275,7 +241674,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -239814,18 +244213,18 @@ pub mod osu_Game_dll {
         pub const f_displayedState: usize = 0x408;
         pub const f_loadingShowDelegate: usize = 0x400;
     }
-    pub mod t_osu_Game_Screens_Select_BeatmapLeaderboardWedge___c__DisplayClass60_0 {
+    pub mod t_osu_Game_Screens_Select_BeatmapLeaderboardWedge___c__DisplayClass61_0 {
         pub const f___4__this: usize = 0x8;
         pub const f_fetchScope: usize = 0x18;
         pub const f___9__1: usize = 0x10;
     }
-    pub mod t_osu_Game_Screens_Select_BeatmapLeaderboardWedge___c__DisplayClass62_0 {
+    pub mod t_osu_Game_Screens_Select_BeatmapLeaderboardWedge___c__DisplayClass63_0 {
         pub const f_userScore: usize = 0x8;
         pub const f___4__this: usize = 0x10;
         pub const f___9__4: usize = 0x18;
         pub const f___9__5: usize = 0x20;
     }
-    pub mod t_osu_Game_Screens_Select_BeatmapLeaderboardWedge___c__DisplayClass62_1 {
+    pub mod t_osu_Game_Screens_Select_BeatmapLeaderboardWedge___c__DisplayClass63_1 {
         pub const f_s: usize = 0x8;
         pub const f_CS___8__locals1: usize = 0x10;
     }
@@ -245048,7 +249447,7 @@ pub mod osu_Game_dll {
         pub const f__TimingPoint_k__BackingField: usize = 0x340;
         pub const f__EffectPoint_k__BackingField: usize = 0x348;
         pub const f__BeatSyncSource_k__BackingField: usize = 0x350;
-        pub const f_FlashOffset: usize = 0x390;
+        pub const f_DepthLayer: usize = 0x390;
         pub const f_box: usize = 0x388;
     }
     pub mod t_osu_Game_Screens_Select_PanelBeatmap {
@@ -246894,7 +251293,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -247088,7 +251487,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -247249,7 +251648,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -247336,7 +251735,7 @@ pub mod osu_Game_dll {
         pub const f___4__this: usize = 0x8;
         pub const f_beatmap: usize = 0x10;
     }
-    pub mod t_osu_Game_Screens_Select_SongSelect___c__DisplayClass85_0 {
+    pub mod t_osu_Game_Screens_Select_SongSelect___c__DisplayClass84_0 {
         pub const f_recommendedBeatmap: usize = 0x8;
     }
     pub mod t_osu_Game_Screens_Select_SongSelect__CreateCollectionMenuActions_d__165 {
@@ -247780,7 +252179,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -247923,7 +252322,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -248500,7 +252899,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -249318,7 +253717,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -250332,28 +254731,32 @@ pub mod osu_Game_dll {
     pub mod t_osu_Game_Skinning_ArgonProSkin {
         pub const f_resources: usize = 0x8;
         pub const f__Textures_k__BackingField: usize = 0x10;
-        pub const f__Samples_k__BackingField: usize = 0x18;
-        pub const f_SkinInfo: usize = 0x20;
-        pub const f__Configuration_k__BackingField: usize = 0x28;
-        pub const f_layoutInfos: usize = 0x30;
-        pub const f_store: usize = 0x38;
-        pub const f__Name_k__BackingField: usize = 0x40;
-        pub const f__FallbackStore_k__BackingField: usize = 0x48;
-        pub const f_isDisposed: usize = 0x50;
-        pub const f_Resources: usize = 0x58;
+        pub const f_samples: usize = 0x18;
+        pub const f_hitSamples: usize = 0x20;
+        pub const f_resourceHitSamples: usize = 0x28;
+        pub const f_SkinInfo: usize = 0x30;
+        pub const f__Configuration_k__BackingField: usize = 0x38;
+        pub const f_layoutInfos: usize = 0x40;
+        pub const f_store: usize = 0x48;
+        pub const f__Name_k__BackingField: usize = 0x50;
+        pub const f__FallbackStore_k__BackingField: usize = 0x58;
+        pub const f_isDisposed: usize = 0x60;
+        pub const f_Resources: usize = 0x68;
     }
     pub mod t_osu_Game_Skinning_ArgonSkin {
         pub const f_resources: usize = 0x8;
         pub const f__Textures_k__BackingField: usize = 0x10;
-        pub const f__Samples_k__BackingField: usize = 0x18;
-        pub const f_SkinInfo: usize = 0x20;
-        pub const f__Configuration_k__BackingField: usize = 0x28;
-        pub const f_layoutInfos: usize = 0x30;
-        pub const f_store: usize = 0x38;
-        pub const f__Name_k__BackingField: usize = 0x40;
-        pub const f__FallbackStore_k__BackingField: usize = 0x48;
-        pub const f_isDisposed: usize = 0x50;
-        pub const f_Resources: usize = 0x58;
+        pub const f_samples: usize = 0x18;
+        pub const f_hitSamples: usize = 0x20;
+        pub const f_resourceHitSamples: usize = 0x28;
+        pub const f_SkinInfo: usize = 0x30;
+        pub const f__Configuration_k__BackingField: usize = 0x38;
+        pub const f_layoutInfos: usize = 0x40;
+        pub const f_store: usize = 0x48;
+        pub const f__Name_k__BackingField: usize = 0x50;
+        pub const f__FallbackStore_k__BackingField: usize = 0x58;
+        pub const f_isDisposed: usize = 0x60;
+        pub const f_Resources: usize = 0x68;
     }
     pub mod t_osu_Game_Skinning_BeatmapSkinProvidingContainer {
         pub const f__TransformDelay_k__BackingField: usize = 0x10;
@@ -250919,7 +255322,7 @@ pub mod osu_Game_dll {
         pub const f_relativeChildOffset: usize = 0x314;
         pub const f__UsesFixedAnchor_k__BackingField: usize = 0x348;
         pub const f__TextSpin_k__BackingField: usize = 0x320;
-        pub const f__BoxAlpha_k__BackingField: usize = 0x328;
+        pub const f__Opacity_k__BackingField: usize = 0x328;
         pub const f_box: usize = 0x330;
         pub const f_text: usize = 0x338;
         pub const f_disclaimer: usize = 0x340;
@@ -251027,6 +255430,113 @@ pub mod osu_Game_dll {
         pub const f__UsesFixedAnchor_k__BackingField: usize = 0x330;
         pub const f__CornerRadius_k__BackingField: usize = 0x320;
         pub const f__AccentColour_k__BackingField: usize = 0x328;
+    }
+    pub mod t_osu_Game_Skinning_Components_LegacyButton {
+        pub const f__TransformDelay_k__BackingField: usize = 0x10;
+        pub const f__RemoveCompletedTransforms_k__BackingField: usize = 0x20;
+        pub const f_lastUpdateTransformsTime: usize = 0x18;
+        pub const f_targetGroupingTrackers: usize = 0x8;
+        pub const f__renderer_k__BackingField: usize = 0x28;
+        pub const f__IsDisposed_k__BackingField: usize = 0x140;
+        pub const f_unbindComplete: usize = 0x141;
+        pub const f_loadState: usize = 0x100;
+        pub const f__LoadThread_k__BackingField: usize = 0x30;
+        pub const f_LoadLock: usize = 0x38;
+        pub const f__ChildID_k__BackingField: usize = 0xE0;
+        pub const f__IsAlive_k__BackingField: usize = 0x142;
+        pub const f_depth: usize = 0x104;
+        pub const f_OnUpdate: usize = 0x40;
+        pub const f_OnLoadComplete: usize = 0x48;
+        pub const f_Invalidated: usize = 0x50;
+        pub const f_OnDispose: usize = 0x58;
+        pub const f_OnUnbindAllBindables: usize = 0x60;
+        pub const f_scheduler: usize = 0x68;
+        pub const f_x: usize = 0x108;
+        pub const f_y: usize = 0x10C;
+        pub const f_relativePositionAxes: usize = 0x110;
+        pub const f_width: usize = 0x114;
+        pub const f_height: usize = 0x118;
+        pub const f_relativeSizeAxes: usize = 0x11C;
+        pub const f_drawSizeBacking: usize = 0x70;
+        pub const f_bypassAutoSizeAxes: usize = 0x120;
+        pub const f_bypassAutoSizeAdditionalAxes: usize = 0x124;
+        pub const f_fillAspectRatio: usize = 0x128;
+        pub const f_fillMode: usize = 0x12C;
+        pub const f_rotation: usize = 0x130;
+        pub const f_origin: usize = 0x134;
+        pub const f_anchor: usize = 0x138;
+        pub const f_alpha: usize = 0x13C;
+        pub const f_alwaysPresent: usize = 0x143;
+        pub const f_customClock: usize = 0x78;
+        pub const f_clock: usize = 0x80;
+        pub const f_ProcessCustomClock: usize = 0x144;
+        pub const f_lifetimeStart: usize = 0xE8;
+        pub const f_lifetimeEnd: usize = 0xF0;
+        pub const f_LifetimeChanged: usize = 0x88;
+        pub const f_parent: usize = 0x90;
+        pub const f_proxy: usize = 0x98;
+        pub const f__IsMaskedAway_k__BackingField: usize = 0x145;
+        pub const f_maskingBacking: usize = 0xA0;
+        pub const f_screenSpaceDrawQuadBacking: usize = 0xA8;
+        pub const f_drawInfoBacking: usize = 0xB0;
+        pub const f_drawColourInfoBacking: usize = 0xB8;
+        pub const f_requiredParentSizeToFitBacking: usize = 0xC0;
+        pub const f_layoutList: usize = 0xC8;
+        pub const f__InvalidationID_k__BackingField: usize = 0xF8;
+        pub const f_drawNodes: usize = 0xD0;
+        pub const f__RequestsNonPositionalInput_k__BackingField: usize = 0x146;
+        pub const f__RequestsPositionalInput_k__BackingField: usize = 0x147;
+        pub const f_RequestsNonPositionalInputSubTree: usize = 0x148;
+        pub const f_RequestsPositionalInputSubTree: usize = 0x149;
+        pub const f__HasFocus_k__BackingField: usize = 0x14A;
+        pub const f__IsHovered_k__BackingField: usize = 0x14B;
+        pub const f__IsDragged_k__BackingField: usize = 0x14C;
+        pub const f_Name: usize = 0xD8;
+        pub const f_lastMaskingBounds: usize = 0x150;
+        pub const f_margin: usize = 0x164;
+        pub const f_scale: usize = 0x174;
+        pub const f_shear: usize = 0x17C;
+        pub const f_customOrigin: usize = 0x184;
+        pub const f_customRelativeAnchorPosition: usize = 0x18C;
+        pub const f_colour: usize = 0x194;
+        pub const f_blending: usize = 0x1D8;
+        pub const f_invalidationList: usize = 0x1F0;
+        pub const f__Dependencies_k__BackingField: usize = 0x200;
+        pub const f_disposalCancellationSource: usize = 0x208;
+        pub const f_loadingComponents: usize = 0x210;
+        pub const f_ChildBecameAlive: usize = 0x218;
+        pub const f_ChildDied: usize = 0x220;
+        pub const f_ChildDepthChanged: usize = 0x228;
+        pub const f_internalChildren: usize = 0x230;
+        pub const f_aliveInternalChildren: usize = 0x238;
+        pub const f_currentChildID: usize = 0x268;
+        pub const f_schedulerAfterChildren: usize = 0x240;
+        pub const f_childMaskingBoundsBacking: usize = 0x248;
+        pub const f_hasCustomDrawNode: usize = 0x28C;
+        pub const f__Shader_k__BackingField: usize = 0x250;
+        pub const f_forceLocalVertexBatch: usize = 0x28D;
+        pub const f_masking: usize = 0x28E;
+        pub const f_maskingSmoothness: usize = 0x270;
+        pub const f_cornerRadius: usize = 0x274;
+        pub const f_cornerExponent: usize = 0x278;
+        pub const f_borderThickness: usize = 0x27C;
+        pub const f_autoSizeAxes: usize = 0x280;
+        pub const f__AutoSizeDuration_k__BackingField: usize = 0x284;
+        pub const f__AutoSizeEasing_k__BackingField: usize = 0x288;
+        pub const f_OnAutoSize: usize = 0x258;
+        pub const f_childrenSizeDependencies: usize = 0x260;
+        pub const f_isComputingChildrenSizeDependencies: usize = 0x28F;
+        pub const f_borderColour: usize = 0x290;
+        pub const f_edgeEffect: usize = 0x2D4;
+        pub const f_padding: usize = 0x2FC;
+        pub const f_relativeChildSize: usize = 0x30C;
+        pub const f_relativeChildOffset: usize = 0x314;
+        pub const f_backgroundSprite: usize = 0x320;
+        pub const f_hoverSound: usize = 0x328;
+        pub const f_clickSound: usize = 0x330;
+        pub const f__Action_k__BackingField: usize = 0x338;
+        pub const f__AccentColour_k__BackingField: usize = 0x340;
+        pub const f__Text_k__BackingField: usize = 0x350;
     }
     pub mod t_osu_Game_Skinning_Components_PlayerName {
         pub const f__TransformDelay_k__BackingField: usize = 0x10;
@@ -251139,6 +255649,119 @@ pub mod osu_Game_dll {
         pub const f__gameplayState_k__BackingField: usize = 0x360;
         pub const f__api_k__BackingField: usize = 0x368;
         pub const f_apiUser: usize = 0x370;
+    }
+    pub mod t_osu_Game_Skinning_Components_ScoreAttributeText {
+        pub const f__TransformDelay_k__BackingField: usize = 0x10;
+        pub const f__RemoveCompletedTransforms_k__BackingField: usize = 0x20;
+        pub const f_lastUpdateTransformsTime: usize = 0x18;
+        pub const f_targetGroupingTrackers: usize = 0x8;
+        pub const f__renderer_k__BackingField: usize = 0x28;
+        pub const f__IsDisposed_k__BackingField: usize = 0x140;
+        pub const f_unbindComplete: usize = 0x141;
+        pub const f_loadState: usize = 0x100;
+        pub const f__LoadThread_k__BackingField: usize = 0x30;
+        pub const f_LoadLock: usize = 0x38;
+        pub const f__ChildID_k__BackingField: usize = 0xE0;
+        pub const f__IsAlive_k__BackingField: usize = 0x142;
+        pub const f_depth: usize = 0x104;
+        pub const f_OnUpdate: usize = 0x40;
+        pub const f_OnLoadComplete: usize = 0x48;
+        pub const f_Invalidated: usize = 0x50;
+        pub const f_OnDispose: usize = 0x58;
+        pub const f_OnUnbindAllBindables: usize = 0x60;
+        pub const f_scheduler: usize = 0x68;
+        pub const f_x: usize = 0x108;
+        pub const f_y: usize = 0x10C;
+        pub const f_relativePositionAxes: usize = 0x110;
+        pub const f_width: usize = 0x114;
+        pub const f_height: usize = 0x118;
+        pub const f_relativeSizeAxes: usize = 0x11C;
+        pub const f_drawSizeBacking: usize = 0x70;
+        pub const f_bypassAutoSizeAxes: usize = 0x120;
+        pub const f_bypassAutoSizeAdditionalAxes: usize = 0x124;
+        pub const f_fillAspectRatio: usize = 0x128;
+        pub const f_fillMode: usize = 0x12C;
+        pub const f_rotation: usize = 0x130;
+        pub const f_origin: usize = 0x134;
+        pub const f_anchor: usize = 0x138;
+        pub const f_alpha: usize = 0x13C;
+        pub const f_alwaysPresent: usize = 0x143;
+        pub const f_customClock: usize = 0x78;
+        pub const f_clock: usize = 0x80;
+        pub const f_ProcessCustomClock: usize = 0x144;
+        pub const f_lifetimeStart: usize = 0xE8;
+        pub const f_lifetimeEnd: usize = 0xF0;
+        pub const f_LifetimeChanged: usize = 0x88;
+        pub const f_parent: usize = 0x90;
+        pub const f_proxy: usize = 0x98;
+        pub const f__IsMaskedAway_k__BackingField: usize = 0x145;
+        pub const f_maskingBacking: usize = 0xA0;
+        pub const f_screenSpaceDrawQuadBacking: usize = 0xA8;
+        pub const f_drawInfoBacking: usize = 0xB0;
+        pub const f_drawColourInfoBacking: usize = 0xB8;
+        pub const f_requiredParentSizeToFitBacking: usize = 0xC0;
+        pub const f_layoutList: usize = 0xC8;
+        pub const f__InvalidationID_k__BackingField: usize = 0xF8;
+        pub const f_drawNodes: usize = 0xD0;
+        pub const f__RequestsNonPositionalInput_k__BackingField: usize = 0x146;
+        pub const f__RequestsPositionalInput_k__BackingField: usize = 0x147;
+        pub const f_RequestsNonPositionalInputSubTree: usize = 0x148;
+        pub const f_RequestsPositionalInputSubTree: usize = 0x149;
+        pub const f__HasFocus_k__BackingField: usize = 0x14A;
+        pub const f__IsHovered_k__BackingField: usize = 0x14B;
+        pub const f__IsDragged_k__BackingField: usize = 0x14C;
+        pub const f_Name: usize = 0xD8;
+        pub const f_lastMaskingBounds: usize = 0x150;
+        pub const f_margin: usize = 0x164;
+        pub const f_scale: usize = 0x174;
+        pub const f_shear: usize = 0x17C;
+        pub const f_customOrigin: usize = 0x184;
+        pub const f_customRelativeAnchorPosition: usize = 0x18C;
+        pub const f_colour: usize = 0x194;
+        pub const f_blending: usize = 0x1D8;
+        pub const f_invalidationList: usize = 0x1F0;
+        pub const f__Dependencies_k__BackingField: usize = 0x200;
+        pub const f_disposalCancellationSource: usize = 0x208;
+        pub const f_loadingComponents: usize = 0x210;
+        pub const f_ChildBecameAlive: usize = 0x218;
+        pub const f_ChildDied: usize = 0x220;
+        pub const f_ChildDepthChanged: usize = 0x228;
+        pub const f_internalChildren: usize = 0x230;
+        pub const f_aliveInternalChildren: usize = 0x238;
+        pub const f_currentChildID: usize = 0x268;
+        pub const f_schedulerAfterChildren: usize = 0x240;
+        pub const f_childMaskingBoundsBacking: usize = 0x248;
+        pub const f_hasCustomDrawNode: usize = 0x28C;
+        pub const f__Shader_k__BackingField: usize = 0x250;
+        pub const f_forceLocalVertexBatch: usize = 0x28D;
+        pub const f_masking: usize = 0x28E;
+        pub const f_maskingSmoothness: usize = 0x270;
+        pub const f_cornerRadius: usize = 0x274;
+        pub const f_cornerExponent: usize = 0x278;
+        pub const f_borderThickness: usize = 0x27C;
+        pub const f_autoSizeAxes: usize = 0x280;
+        pub const f__AutoSizeDuration_k__BackingField: usize = 0x284;
+        pub const f__AutoSizeEasing_k__BackingField: usize = 0x288;
+        pub const f_OnAutoSize: usize = 0x258;
+        pub const f_childrenSizeDependencies: usize = 0x260;
+        pub const f_isComputingChildrenSizeDependencies: usize = 0x28F;
+        pub const f_borderColour: usize = 0x290;
+        pub const f_edgeEffect: usize = 0x2D4;
+        pub const f_padding: usize = 0x2FC;
+        pub const f_relativeChildSize: usize = 0x30C;
+        pub const f_relativeChildOffset: usize = 0x314;
+        pub const f_enumeratorVersion: usize = 0x330;
+        pub const f_internalChildrenAsT: usize = 0x320;
+        pub const f_aliveInternalChildrenAsT: usize = 0x328;
+        pub const f__UsesFixedAnchor_k__BackingField: usize = 0x350;
+        pub const f__Font_k__BackingField: usize = 0x338;
+        pub const f__TextWeight_k__BackingField: usize = 0x340;
+        pub const f__TextColour_k__BackingField: usize = 0x348;
+        pub const f__Attribute_k__BackingField: usize = 0x358;
+        pub const f__Template_k__BackingField: usize = 0x360;
+        pub const f__score_k__BackingField: usize = 0x368;
+        pub const f_scoringMode: usize = 0x370;
+        pub const f_text: usize = 0x378;
     }
     pub mod t_osu_Game_Skinning_Components_TextElement {
         pub const f__TransformDelay_k__BackingField: usize = 0x10;
@@ -251253,15 +255876,17 @@ pub mod osu_Game_dll {
     pub mod t_osu_Game_Skinning_DefaultLegacySkin {
         pub const f_resources: usize = 0x8;
         pub const f__Textures_k__BackingField: usize = 0x10;
-        pub const f__Samples_k__BackingField: usize = 0x18;
-        pub const f_SkinInfo: usize = 0x20;
-        pub const f__Configuration_k__BackingField: usize = 0x28;
-        pub const f_layoutInfos: usize = 0x30;
-        pub const f_store: usize = 0x38;
-        pub const f__Name_k__BackingField: usize = 0x40;
-        pub const f__FallbackStore_k__BackingField: usize = 0x48;
-        pub const f_isDisposed: usize = 0x50;
-        pub const f_ManiaConfigurations: usize = 0x58;
+        pub const f_samples: usize = 0x18;
+        pub const f_hitSamples: usize = 0x20;
+        pub const f_resourceHitSamples: usize = 0x28;
+        pub const f_SkinInfo: usize = 0x30;
+        pub const f__Configuration_k__BackingField: usize = 0x38;
+        pub const f_layoutInfos: usize = 0x40;
+        pub const f_store: usize = 0x48;
+        pub const f__Name_k__BackingField: usize = 0x50;
+        pub const f__FallbackStore_k__BackingField: usize = 0x58;
+        pub const f_isDisposed: usize = 0x60;
+        pub const f_ManiaConfigurations: usize = 0x68;
     }
     pub mod t_osu_Game_Skinning_DefaultSkinComponentsContainer {
         pub const f__TransformDelay_k__BackingField: usize = 0x10;
@@ -251825,15 +256450,17 @@ pub mod osu_Game_dll {
     pub mod t_osu_Game_Skinning_LegacyBeatmapSkin {
         pub const f_resources: usize = 0x8;
         pub const f__Textures_k__BackingField: usize = 0x10;
-        pub const f__Samples_k__BackingField: usize = 0x18;
-        pub const f_SkinInfo: usize = 0x20;
-        pub const f__Configuration_k__BackingField: usize = 0x28;
-        pub const f_layoutInfos: usize = 0x30;
-        pub const f_store: usize = 0x38;
-        pub const f__Name_k__BackingField: usize = 0x40;
-        pub const f__FallbackStore_k__BackingField: usize = 0x48;
-        pub const f_isDisposed: usize = 0x50;
-        pub const f_ManiaConfigurations: usize = 0x58;
+        pub const f_samples: usize = 0x18;
+        pub const f_hitSamples: usize = 0x20;
+        pub const f_resourceHitSamples: usize = 0x28;
+        pub const f_SkinInfo: usize = 0x30;
+        pub const f__Configuration_k__BackingField: usize = 0x38;
+        pub const f_layoutInfos: usize = 0x40;
+        pub const f_store: usize = 0x48;
+        pub const f__Name_k__BackingField: usize = 0x50;
+        pub const f__FallbackStore_k__BackingField: usize = 0x58;
+        pub const f_isDisposed: usize = 0x60;
+        pub const f_ManiaConfigurations: usize = 0x68;
     }
     pub mod t_osu_Game_Skinning_LegacyDefaultComboCounter {
         pub const f__TransformDelay_k__BackingField: usize = 0x10;
@@ -253836,19 +258463,21 @@ pub mod osu_Game_dll {
     pub mod t_osu_Game_Skinning_LegacySkin {
         pub const f_resources: usize = 0x8;
         pub const f__Textures_k__BackingField: usize = 0x10;
-        pub const f__Samples_k__BackingField: usize = 0x18;
-        pub const f_SkinInfo: usize = 0x20;
-        pub const f__Configuration_k__BackingField: usize = 0x28;
-        pub const f_layoutInfos: usize = 0x30;
-        pub const f_store: usize = 0x38;
-        pub const f__Name_k__BackingField: usize = 0x40;
-        pub const f__FallbackStore_k__BackingField: usize = 0x48;
-        pub const f_isDisposed: usize = 0x50;
-        pub const f_ManiaConfigurations: usize = 0x58;
+        pub const f_samples: usize = 0x18;
+        pub const f_hitSamples: usize = 0x20;
+        pub const f_resourceHitSamples: usize = 0x28;
+        pub const f_SkinInfo: usize = 0x30;
+        pub const f__Configuration_k__BackingField: usize = 0x38;
+        pub const f_layoutInfos: usize = 0x40;
+        pub const f_store: usize = 0x48;
+        pub const f__Name_k__BackingField: usize = 0x50;
+        pub const f__FallbackStore_k__BackingField: usize = 0x58;
+        pub const f_isDisposed: usize = 0x60;
+        pub const f_ManiaConfigurations: usize = 0x68;
     }
     pub mod t_osu_Game_Skinning_LegacySkin___c__DisplayClass17_0 {
-        pub const f___4__this: usize = 0x8;
-        pub const f__resultComponent_5__2: usize = 0x10;
+        pub const f__resultComponent_5__2: usize = 0x8;
+        pub const f___4__this: usize = 0x10;
     }
     pub mod t_osu_Game_Skinning_LegacySkin___c__DisplayClass24_0 {
         pub const f_hitSample: usize = 0x8;
@@ -254242,7 +258871,23 @@ pub mod osu_Game_dll {
     }
     pub mod t_osu_Game_Skinning_LegacyTextureLoaderStore___c__DisplayClass3_0 {
         pub const f___4__this: usize = 0x8;
-        pub const f_textureUpload: usize = 0x10;
+        pub const f_name: usize = 0x10;
+        pub const f_textureUpload: usize = 0x18;
+    }
+    pub mod t_osu_Game_Skinning_LegacyTextureLoaderStore___c__DisplayClass6_0 {
+        pub const f_left: usize = 0x8;
+        pub const f_middle: usize = 0x10;
+    }
+    pub mod t_osu_Game_Skinning_LegacyTextureLoaderStore___c__DisplayClass6_1 {
+        pub const f_leftPixels: usize = 0x8;
+    }
+    pub mod t_osu_Game_Skinning_LegacyTextureLoaderStore___c__DisplayClass6_2 {
+        pub const f_middlePixels: usize = 0x8;
+        pub const f_CS___8__locals1: usize = 0x10;
+    }
+    pub mod t_osu_Game_Skinning_LegacyTextureLoaderStore___c__DisplayClass6_3 {
+        pub const f_rightPixels: usize = 0x8;
+        pub const f_CS___8__locals2: usize = 0x10;
     }
     pub mod t_osu_Game_Skinning_MaxDimensionLimitedTextureLoaderStore {
         pub const f_textureStore: usize = 0x8;
@@ -254512,15 +259157,17 @@ pub mod osu_Game_dll {
     pub mod t_osu_Game_Skinning_RetroSkin {
         pub const f_resources: usize = 0x8;
         pub const f__Textures_k__BackingField: usize = 0x10;
-        pub const f__Samples_k__BackingField: usize = 0x18;
-        pub const f_SkinInfo: usize = 0x20;
-        pub const f__Configuration_k__BackingField: usize = 0x28;
-        pub const f_layoutInfos: usize = 0x30;
-        pub const f_store: usize = 0x38;
-        pub const f__Name_k__BackingField: usize = 0x40;
-        pub const f__FallbackStore_k__BackingField: usize = 0x48;
-        pub const f_isDisposed: usize = 0x50;
-        pub const f_ManiaConfigurations: usize = 0x58;
+        pub const f_samples: usize = 0x18;
+        pub const f_hitSamples: usize = 0x20;
+        pub const f_resourceHitSamples: usize = 0x28;
+        pub const f_SkinInfo: usize = 0x30;
+        pub const f__Configuration_k__BackingField: usize = 0x38;
+        pub const f_layoutInfos: usize = 0x40;
+        pub const f_store: usize = 0x48;
+        pub const f__Name_k__BackingField: usize = 0x50;
+        pub const f__FallbackStore_k__BackingField: usize = 0x58;
+        pub const f_isDisposed: usize = 0x60;
+        pub const f_ManiaConfigurations: usize = 0x68;
     }
     pub mod t_osu_Game_Skinning_RulesetSkinProvidingContainer {
         pub const f__TransformDelay_k__BackingField: usize = 0x10;
@@ -254654,19 +259301,21 @@ pub mod osu_Game_dll {
     pub mod t_osu_Game_Skinning_Skin {
         pub const f_resources: usize = 0x8;
         pub const f__Textures_k__BackingField: usize = 0x10;
-        pub const f__Samples_k__BackingField: usize = 0x18;
-        pub const f_SkinInfo: usize = 0x20;
-        pub const f__Configuration_k__BackingField: usize = 0x28;
-        pub const f_layoutInfos: usize = 0x30;
-        pub const f_store: usize = 0x38;
-        pub const f__Name_k__BackingField: usize = 0x40;
-        pub const f__FallbackStore_k__BackingField: usize = 0x48;
-        pub const f_isDisposed: usize = 0x50;
+        pub const f_samples: usize = 0x18;
+        pub const f_hitSamples: usize = 0x20;
+        pub const f_resourceHitSamples: usize = 0x28;
+        pub const f_SkinInfo: usize = 0x30;
+        pub const f__Configuration_k__BackingField: usize = 0x38;
+        pub const f_layoutInfos: usize = 0x40;
+        pub const f_store: usize = 0x48;
+        pub const f__Name_k__BackingField: usize = 0x50;
+        pub const f__FallbackStore_k__BackingField: usize = 0x58;
+        pub const f_isDisposed: usize = 0x60;
     }
-    pub mod t_osu_Game_Skinning_Skin___c__DisplayClass34_0 {
+    pub mod t_osu_Game_Skinning_Skin___c__DisplayClass38_0 {
         pub const f_di: usize = 0x8;
     }
-    pub mod t_osu_Game_Skinning_Skin___c__DisplayClass36_0 {
+    pub mod t_osu_Game_Skinning_Skin___c__DisplayClass40_0 {
         pub const f_layout: usize = 0x8;
         pub const f_comboCounters: usize = 0x10;
     }
@@ -254687,12 +259336,13 @@ pub mod osu_Game_dll {
     }
     pub mod t_osu_Game_Skinning_SkinConfiguration {
         pub const f_SkinInfo: usize = 0x8;
-        pub const f_AllowDefaultComboColoursFallback: usize = 0x28;
-        pub const f_IsLatestVersion: usize = 0x29;
-        pub const f__CustomComboColours_k__BackingField: usize = 0x10;
-        pub const f__CustomColours_k__BackingField: usize = 0x18;
-        pub const f_ConfigDictionary: usize = 0x20;
-        pub const f__LegacyVersion_k__BackingField: usize = 0x30;
+        pub const f_AllowDefaultComboColoursFallback: usize = 0x30;
+        pub const f_IsLatestVersion: usize = 0x31;
+        pub const f__DefaultComboColours_k__BackingField: usize = 0x10;
+        pub const f__CustomComboColours_k__BackingField: usize = 0x18;
+        pub const f__CustomColours_k__BackingField: usize = 0x20;
+        pub const f_ConfigDictionary: usize = 0x28;
+        pub const f__LegacyVersion_k__BackingField: usize = 0x38;
     }
     pub mod t_osu_Game_Skinning_SkinCustomColourLookup {
         pub const f_Lookup: usize = 0x8;
@@ -254739,18 +259389,18 @@ pub mod osu_Game_dll {
         pub const f_realmFileStore: usize = 0x10;
         pub const f__PostNotification_k__BackingField: usize = 0x18;
         pub const f__DefaultClassicSkin_k__BackingField: usize = 0x28;
-        pub const f_audio: usize = 0x30;
-        pub const f_scheduler: usize = 0x38;
-        pub const f_host: usize = 0x40;
-        pub const f_resources: usize = 0x48;
-        pub const f_CurrentSkin: usize = 0x50;
-        pub const f_CurrentSkinInfo: usize = 0x58;
-        pub const f_skinImporter: usize = 0x60;
-        pub const f_skinExporter: usize = 0x68;
-        pub const f_userFiles: usize = 0x70;
-        pub const f__argonSkin_k__BackingField: usize = 0x78;
-        pub const f__trianglesSkin_k__BackingField: usize = 0x80;
-        pub const f__retroSkin_k__BackingField: usize = 0x88;
+        pub const f__RetroSkin_k__BackingField: usize = 0x30;
+        pub const f_audio: usize = 0x38;
+        pub const f_scheduler: usize = 0x40;
+        pub const f_host: usize = 0x48;
+        pub const f_resources: usize = 0x50;
+        pub const f_CurrentSkin: usize = 0x58;
+        pub const f_CurrentSkinInfo: usize = 0x60;
+        pub const f_skinImporter: usize = 0x68;
+        pub const f_skinExporter: usize = 0x70;
+        pub const f_userFiles: usize = 0x78;
+        pub const f__argonSkin_k__BackingField: usize = 0x80;
+        pub const f__trianglesSkin_k__BackingField: usize = 0x88;
         pub const f_SourceChanged: usize = 0x90;
     }
     pub mod t_osu_Game_Skinning_SkinManager___c__DisplayClass25_0 {
@@ -255489,8 +260139,9 @@ pub mod osu_Game_dll {
         pub const f_isDefault: usize = 0x36D;
         pub const f__textures_k__BackingField: usize = 0x370;
         pub const f__SpriteName_k__BackingField: usize = 0x378;
-        pub const f__source_k__BackingField: usize = 0x380;
-        pub const f__UsesFixedAnchor_k__BackingField: usize = 0x388;
+        pub const f__Opacity_k__BackingField: usize = 0x380;
+        pub const f__source_k__BackingField: usize = 0x388;
+        pub const f__UsesFixedAnchor_k__BackingField: usize = 0x390;
     }
     pub mod t_osu_Game_Skinning_SkinnableSprite_SpriteComponentLookup {
         pub const f__LookupName_k__BackingField: usize = 0x8;
@@ -256269,15 +260920,16 @@ pub mod osu_Game_dll {
     pub mod t_osu_Game_Skinning_TrianglesSkin {
         pub const f_resources: usize = 0x8;
         pub const f__Textures_k__BackingField: usize = 0x10;
-        pub const f__Samples_k__BackingField: usize = 0x18;
-        pub const f_SkinInfo: usize = 0x20;
-        pub const f__Configuration_k__BackingField: usize = 0x28;
-        pub const f_layoutInfos: usize = 0x30;
-        pub const f_store: usize = 0x38;
-        pub const f__Name_k__BackingField: usize = 0x40;
-        pub const f__FallbackStore_k__BackingField: usize = 0x48;
-        pub const f_isDisposed: usize = 0x50;
-        pub const f_resources_1: usize = 0x58;
+        pub const f_samples: usize = 0x18;
+        pub const f_hitSamples: usize = 0x20;
+        pub const f_resourceHitSamples: usize = 0x28;
+        pub const f_SkinInfo: usize = 0x30;
+        pub const f__Configuration_k__BackingField: usize = 0x38;
+        pub const f_layoutInfos: usize = 0x40;
+        pub const f_store: usize = 0x48;
+        pub const f__Name_k__BackingField: usize = 0x50;
+        pub const f__FallbackStore_k__BackingField: usize = 0x58;
+        pub const f_isDisposed: usize = 0x60;
     }
     pub mod t_osu_Game_Skinning_UnsupportedSkinComponentException {
         pub const f__exceptionMethod: usize = 0x8;
@@ -256371,7 +261023,7 @@ pub mod osu_Game_dll {
         pub const f__EndTime_k__BackingField: usize = 0x68;
         pub const f__HasCommands_k__BackingField: usize = 0x70;
         pub const f_lists: usize = 0x58;
-        pub const f_loopStartTime: usize = 0x78;
+        pub const f_LoopStartTime: usize = 0x78;
         pub const f_TotalIterations: usize = 0x80;
     }
     pub mod t_osu_Game_Storyboards_Commands_StoryboardLoopingGroup_StoryboardLoopingCommand_1 {
@@ -257751,20 +262403,21 @@ pub mod osu_Game_dll {
         pub const f_overlayContent: usize = 0x430;
         pub const f__DialogOverlay_k__BackingField: usize = 0x438;
         pub const f__ScreenFooter_k__BackingField: usize = 0x440;
-        pub const f__config_k__BackingField: usize = 0x448;
-        pub const f__osu_Game_Overlays_IOverlayManager_OverlayActivationMode_k__BackingField: usize = 0x450;
-        pub const f_Player: usize = 0x458;
-        pub const f_LocalConfig: usize = 0x460;
-        pub const f_lastReportedTime: usize = 0x468;
-        pub const f__Skin_k__BackingField: usize = 0x470;
-        pub const f__rulesetStore_k__BackingField: usize = 0x478;
-        pub const f__host_k__BackingField: usize = 0x480;
-        pub const f_userSkinInfo: usize = 0x488;
-        pub const f_beatmapInfo: usize = 0x490;
-        pub const f_userSkinResourceStore: usize = 0x498;
-        pub const f_beatmapSkinResourceStore: usize = 0x4A0;
-        pub const f_dependencies: usize = 0x4A8;
-        pub const f_currentTestBeatmap: usize = 0x4B0;
+        pub const f__ScalingContainer_k__BackingField: usize = 0x448;
+        pub const f__config_k__BackingField: usize = 0x450;
+        pub const f__osu_Game_Overlays_IOverlayManager_OverlayActivationMode_k__BackingField: usize = 0x458;
+        pub const f_Player: usize = 0x460;
+        pub const f_LocalConfig: usize = 0x468;
+        pub const f_lastReportedTime: usize = 0x470;
+        pub const f__Skin_k__BackingField: usize = 0x478;
+        pub const f__rulesetStore_k__BackingField: usize = 0x480;
+        pub const f__host_k__BackingField: usize = 0x488;
+        pub const f_userSkinInfo: usize = 0x490;
+        pub const f_beatmapInfo: usize = 0x498;
+        pub const f_userSkinResourceStore: usize = 0x4A0;
+        pub const f_beatmapSkinResourceStore: usize = 0x4A8;
+        pub const f_dependencies: usize = 0x4B0;
+        pub const f_currentTestBeatmap: usize = 0x4B8;
     }
     pub mod t_osu_Game_Tests_Beatmaps_HitObjectSampleTest___c__DisplayClass28_0 {
         pub const f___4__this: usize = 0x8;
@@ -257952,12 +262605,13 @@ pub mod osu_Game_dll {
         pub const f_overlayContent: usize = 0x430;
         pub const f__DialogOverlay_k__BackingField: usize = 0x438;
         pub const f__ScreenFooter_k__BackingField: usize = 0x440;
-        pub const f__config_k__BackingField: usize = 0x448;
-        pub const f__osu_Game_Overlays_IOverlayManager_OverlayActivationMode_k__BackingField: usize = 0x450;
-        pub const f_BeatmapSkins: usize = 0x458;
-        pub const f_BeatmapColours: usize = 0x460;
-        pub const f_TestPlayer: usize = 0x468;
-        pub const f_testBeatmap: usize = 0x470;
+        pub const f__ScalingContainer_k__BackingField: usize = 0x448;
+        pub const f__config_k__BackingField: usize = 0x450;
+        pub const f__osu_Game_Overlays_IOverlayManager_OverlayActivationMode_k__BackingField: usize = 0x458;
+        pub const f_BeatmapSkins: usize = 0x460;
+        pub const f_BeatmapColours: usize = 0x468;
+        pub const f_TestPlayer: usize = 0x470;
+        pub const f_testBeatmap: usize = 0x478;
     }
     pub mod t_osu_Game_Tests_Beatmaps_LegacyBeatmapSkinColourTest___c__DisplayClass4_0 {
         pub const f___4__this: usize = 0x8;
@@ -258092,7 +262746,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -258173,28 +262827,32 @@ pub mod osu_Game_dll {
     pub mod t_osu_Game_Tests_Beatmaps_LegacyBeatmapSkinColourTest_TestBeatmapSkin {
         pub const f_resources: usize = 0x8;
         pub const f__Textures_k__BackingField: usize = 0x10;
-        pub const f__Samples_k__BackingField: usize = 0x18;
-        pub const f_SkinInfo: usize = 0x20;
-        pub const f__Configuration_k__BackingField: usize = 0x28;
-        pub const f_layoutInfos: usize = 0x30;
-        pub const f_store: usize = 0x38;
-        pub const f__Name_k__BackingField: usize = 0x40;
-        pub const f__FallbackStore_k__BackingField: usize = 0x48;
-        pub const f_isDisposed: usize = 0x50;
-        pub const f_ManiaConfigurations: usize = 0x58;
+        pub const f_samples: usize = 0x18;
+        pub const f_hitSamples: usize = 0x20;
+        pub const f_resourceHitSamples: usize = 0x28;
+        pub const f_SkinInfo: usize = 0x30;
+        pub const f__Configuration_k__BackingField: usize = 0x38;
+        pub const f_layoutInfos: usize = 0x40;
+        pub const f_store: usize = 0x48;
+        pub const f__Name_k__BackingField: usize = 0x50;
+        pub const f__FallbackStore_k__BackingField: usize = 0x58;
+        pub const f_isDisposed: usize = 0x60;
+        pub const f_ManiaConfigurations: usize = 0x68;
     }
     pub mod t_osu_Game_Tests_Beatmaps_LegacyBeatmapSkinColourTest_TestSkin {
         pub const f_resources: usize = 0x8;
         pub const f__Textures_k__BackingField: usize = 0x10;
-        pub const f__Samples_k__BackingField: usize = 0x18;
-        pub const f_SkinInfo: usize = 0x20;
-        pub const f__Configuration_k__BackingField: usize = 0x28;
-        pub const f_layoutInfos: usize = 0x30;
-        pub const f_store: usize = 0x38;
-        pub const f__Name_k__BackingField: usize = 0x40;
-        pub const f__FallbackStore_k__BackingField: usize = 0x48;
-        pub const f_isDisposed: usize = 0x50;
-        pub const f_ManiaConfigurations: usize = 0x58;
+        pub const f_samples: usize = 0x18;
+        pub const f_hitSamples: usize = 0x20;
+        pub const f_resourceHitSamples: usize = 0x28;
+        pub const f_SkinInfo: usize = 0x30;
+        pub const f__Configuration_k__BackingField: usize = 0x38;
+        pub const f_layoutInfos: usize = 0x40;
+        pub const f_store: usize = 0x48;
+        pub const f__Name_k__BackingField: usize = 0x50;
+        pub const f__FallbackStore_k__BackingField: usize = 0x58;
+        pub const f_isDisposed: usize = 0x60;
+        pub const f_ManiaConfigurations: usize = 0x68;
     }
     pub mod t_osu_Game_Tests_Beatmaps_LegacyModConversionTest___c__DisplayClass1_0 {
         pub const f_modType: usize = 0x8;
@@ -258523,21 +263181,22 @@ pub mod osu_Game_dll {
         pub const f_beatmapCache: usize = 0x4A8;
         pub const f__LeaderboardManager_k__BackingField: usize = 0x4B0;
         pub const f_rulesetConfigCache: usize = 0x4B8;
-        pub const f_hitErrorTracker: usize = 0x4C0;
-        pub const f__SpectatorClient_k__BackingField: usize = 0x4C8;
-        pub const f__MultiplayerClient_k__BackingField: usize = 0x4D0;
-        pub const f_metadataClient: usize = 0x4D8;
-        pub const f_realm: usize = 0x4E0;
-        pub const f__SafeAreaContainer_k__BackingField: usize = 0x4E8;
-        pub const f_beatmapClock: usize = 0x4F0;
-        pub const f_content_1: usize = 0x4F8;
-        pub const f_dependencies_1: usize = 0x500;
-        pub const f_globalTrackVolumeAdjust: usize = 0x508;
-        pub const f_frameworkLocale: usize = 0x510;
-        pub const f_localisationParameters: usize = 0x518;
-        pub const f__RestartOnExitAction_k__BackingField: usize = 0x520;
-        pub const f_allowableExceptions: usize = 0x530;
-        pub const f_fileImporters: usize = 0x528;
+        pub const f_rankedPlayDivisionStore: usize = 0x4C0;
+        pub const f_hitErrorTracker: usize = 0x4C8;
+        pub const f__SpectatorClient_k__BackingField: usize = 0x4D0;
+        pub const f__MultiplayerClient_k__BackingField: usize = 0x4D8;
+        pub const f_metadataClient: usize = 0x4E0;
+        pub const f_realm: usize = 0x4E8;
+        pub const f__SafeAreaContainer_k__BackingField: usize = 0x4F0;
+        pub const f_beatmapClock: usize = 0x4F8;
+        pub const f_content_1: usize = 0x500;
+        pub const f_dependencies_1: usize = 0x508;
+        pub const f_globalTrackVolumeAdjust: usize = 0x510;
+        pub const f_frameworkLocale: usize = 0x518;
+        pub const f_localisationParameters: usize = 0x520;
+        pub const f__RestartOnExitAction_k__BackingField: usize = 0x528;
+        pub const f_allowableExceptions: usize = 0x538;
+        pub const f_fileImporters: usize = 0x530;
     }
     pub mod t_osu_Game_Tests_PollingChatClient {
         pub const f_Closed: usize = 0x8;
@@ -259100,11 +263759,12 @@ pub mod osu_Game_dll {
         pub const f_overlayContent: usize = 0x430;
         pub const f__DialogOverlay_k__BackingField: usize = 0x438;
         pub const f__ScreenFooter_k__BackingField: usize = 0x440;
-        pub const f__config_k__BackingField: usize = 0x448;
-        pub const f__osu_Game_Overlays_IOverlayManager_OverlayActivationMode_k__BackingField: usize = 0x450;
-        pub const f_editorLoader: usize = 0x458;
-        pub const f_logo: usize = 0x460;
-        pub const f_testBeatmapManager: usize = 0x468;
+        pub const f__ScalingContainer_k__BackingField: usize = 0x448;
+        pub const f__config_k__BackingField: usize = 0x450;
+        pub const f__osu_Game_Overlays_IOverlayManager_OverlayActivationMode_k__BackingField: usize = 0x458;
+        pub const f_editorLoader: usize = 0x460;
+        pub const f_logo: usize = 0x468;
+        pub const f_testBeatmapManager: usize = 0x470;
     }
     pub mod t_osu_Game_Tests_Visual_EditorTestScene_TestBeatmapManager {
         pub const f__PauseImports_k__BackingField: usize = 0x20;
@@ -259237,7 +263897,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -259412,7 +264072,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -260203,10 +264863,11 @@ pub mod osu_Game_dll {
         pub const f_overlayContent: usize = 0x430;
         pub const f__DialogOverlay_k__BackingField: usize = 0x438;
         pub const f__ScreenFooter_k__BackingField: usize = 0x440;
-        pub const f__config_k__BackingField: usize = 0x448;
-        pub const f__osu_Game_Overlays_IOverlayManager_OverlayActivationMode_k__BackingField: usize = 0x450;
-        pub const f_currentPlayer: usize = 0x458;
-        pub const f_results: usize = 0x460;
+        pub const f__ScalingContainer_k__BackingField: usize = 0x448;
+        pub const f__config_k__BackingField: usize = 0x450;
+        pub const f__osu_Game_Overlays_IOverlayManager_OverlayActivationMode_k__BackingField: usize = 0x458;
+        pub const f_currentPlayer: usize = 0x460;
+        pub const f_results: usize = 0x468;
     }
     pub mod t_osu_Game_Tests_Visual_LegacyReplayPlaybackTestScene___c__DisplayClass4_0 {
         pub const f_beatmap: usize = 0x8;
@@ -260370,13 +265031,14 @@ pub mod osu_Game_dll {
         pub const f_overlayContent: usize = 0x430;
         pub const f__DialogOverlay_k__BackingField: usize = 0x438;
         pub const f__ScreenFooter_k__BackingField: usize = 0x440;
-        pub const f__config_k__BackingField: usize = 0x448;
-        pub const f__osu_Game_Overlays_IOverlayManager_OverlayActivationMode_k__BackingField: usize = 0x450;
-        pub const f_Player: usize = 0x458;
-        pub const f_LocalConfig: usize = 0x460;
-        pub const f_lastReportedTime: usize = 0x468;
-        pub const f__LegacySkin_k__BackingField: usize = 0x470;
-        pub const f_legacySkinSource: usize = 0x478;
+        pub const f__ScalingContainer_k__BackingField: usize = 0x448;
+        pub const f__config_k__BackingField: usize = 0x450;
+        pub const f__osu_Game_Overlays_IOverlayManager_OverlayActivationMode_k__BackingField: usize = 0x458;
+        pub const f_Player: usize = 0x460;
+        pub const f_LocalConfig: usize = 0x468;
+        pub const f_lastReportedTime: usize = 0x470;
+        pub const f__LegacySkin_k__BackingField: usize = 0x478;
+        pub const f_legacySkinSource: usize = 0x480;
     }
     pub mod t_osu_Game_Tests_Visual_LegacySkinPlayerTestScene_SkinProvidingPlayer {
         pub const f__TransformDelay_k__BackingField: usize = 0x10;
@@ -260482,7 +265144,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -260784,13 +265446,14 @@ pub mod osu_Game_dll {
         pub const f_overlayContent: usize = 0x430;
         pub const f__DialogOverlay_k__BackingField: usize = 0x438;
         pub const f__ScreenFooter_k__BackingField: usize = 0x440;
-        pub const f__config_k__BackingField: usize = 0x448;
-        pub const f__osu_Game_Overlays_IOverlayManager_OverlayActivationMode_k__BackingField: usize = 0x450;
-        pub const f_Player: usize = 0x458;
-        pub const f_LocalConfig: usize = 0x460;
-        pub const f_lastReportedTime: usize = 0x468;
-        pub const f__CurrentTestData_k__BackingField: usize = 0x470;
-        pub const f_mod: usize = 0x478;
+        pub const f__ScalingContainer_k__BackingField: usize = 0x448;
+        pub const f__config_k__BackingField: usize = 0x450;
+        pub const f__osu_Game_Overlays_IOverlayManager_OverlayActivationMode_k__BackingField: usize = 0x458;
+        pub const f_Player: usize = 0x460;
+        pub const f_LocalConfig: usize = 0x468;
+        pub const f_lastReportedTime: usize = 0x470;
+        pub const f__CurrentTestData_k__BackingField: usize = 0x478;
+        pub const f_mod: usize = 0x480;
     }
     pub mod t_osu_Game_Tests_Visual_ModFailConditionTestScene___c__DisplayClass2_0 {
         pub const f___4__this: usize = 0x8;
@@ -260905,7 +265568,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -261122,12 +265785,13 @@ pub mod osu_Game_dll {
         pub const f_overlayContent: usize = 0x430;
         pub const f__DialogOverlay_k__BackingField: usize = 0x438;
         pub const f__ScreenFooter_k__BackingField: usize = 0x440;
-        pub const f__config_k__BackingField: usize = 0x448;
-        pub const f__osu_Game_Overlays_IOverlayManager_OverlayActivationMode_k__BackingField: usize = 0x450;
-        pub const f_Player: usize = 0x458;
-        pub const f_LocalConfig: usize = 0x460;
-        pub const f_lastReportedTime: usize = 0x468;
-        pub const f__CurrentTestData_k__BackingField: usize = 0x470;
+        pub const f__ScalingContainer_k__BackingField: usize = 0x448;
+        pub const f__config_k__BackingField: usize = 0x450;
+        pub const f__osu_Game_Overlays_IOverlayManager_OverlayActivationMode_k__BackingField: usize = 0x458;
+        pub const f_Player: usize = 0x460;
+        pub const f_LocalConfig: usize = 0x468;
+        pub const f_lastReportedTime: usize = 0x470;
+        pub const f__CurrentTestData_k__BackingField: usize = 0x478;
     }
     pub mod t_osu_Game_Tests_Visual_ModTestScene___c__DisplayClass6_0 {
         pub const f___4__this: usize = 0x8;
@@ -261245,7 +265909,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -261462,12 +266126,13 @@ pub mod osu_Game_dll {
         pub const f_overlayContent: usize = 0x430;
         pub const f__DialogOverlay_k__BackingField: usize = 0x438;
         pub const f__ScreenFooter_k__BackingField: usize = 0x440;
-        pub const f__config_k__BackingField: usize = 0x448;
-        pub const f__osu_Game_Overlays_IOverlayManager_OverlayActivationMode_k__BackingField: usize = 0x450;
-        pub const f_content_4: usize = 0x458;
-        pub const f_drawableDependenciesContainer: usize = 0x460;
-        pub const f_dependencies: usize = 0x468;
-        pub const f_currentRoomId: usize = 0x470;
+        pub const f__ScalingContainer_k__BackingField: usize = 0x448;
+        pub const f__config_k__BackingField: usize = 0x450;
+        pub const f__osu_Game_Overlays_IOverlayManager_OverlayActivationMode_k__BackingField: usize = 0x458;
+        pub const f_content_4: usize = 0x460;
+        pub const f_drawableDependenciesContainer: usize = 0x468;
+        pub const f_dependencies: usize = 0x470;
+        pub const f_currentRoomId: usize = 0x478;
     }
     pub mod t_osu_Game_Tests_Visual_Multiplayer_MultiplayerTestSceneDependencies {
         pub const f__OngoingOperationTracker_k__BackingField: usize = 0x8;
@@ -261808,12 +266473,13 @@ pub mod osu_Game_dll {
         pub const f_overlayContent: usize = 0x430;
         pub const f__DialogOverlay_k__BackingField: usize = 0x438;
         pub const f__ScreenFooter_k__BackingField: usize = 0x440;
-        pub const f__config_k__BackingField: usize = 0x448;
-        pub const f__osu_Game_Overlays_IOverlayManager_OverlayActivationMode_k__BackingField: usize = 0x450;
-        pub const f_content_4: usize = 0x458;
-        pub const f_drawableDependenciesContainer: usize = 0x460;
-        pub const f_dependencies: usize = 0x468;
-        pub const f_currentRoomId: usize = 0x470;
+        pub const f__ScalingContainer_k__BackingField: usize = 0x448;
+        pub const f__config_k__BackingField: usize = 0x450;
+        pub const f__osu_Game_Overlays_IOverlayManager_OverlayActivationMode_k__BackingField: usize = 0x458;
+        pub const f_content_4: usize = 0x460;
+        pub const f_drawableDependenciesContainer: usize = 0x468;
+        pub const f_dependencies: usize = 0x470;
+        pub const f_currentRoomId: usize = 0x478;
     }
     pub mod t_osu_Game_Tests_Visual_OnlinePlay_OnlinePlayTestScene___c__DisplayClass16_0 {
         pub const f_handler: usize = 0x8;
@@ -262095,7 +266761,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -262341,85 +267007,86 @@ pub mod osu_Game_dll {
         pub const f_beatmapCache: usize = 0x4A8;
         pub const f__LeaderboardManager_k__BackingField: usize = 0x4B0;
         pub const f_rulesetConfigCache: usize = 0x4B8;
-        pub const f_hitErrorTracker: usize = 0x4C0;
-        pub const f__SpectatorClient_k__BackingField: usize = 0x4C8;
-        pub const f__MultiplayerClient_k__BackingField: usize = 0x4D0;
-        pub const f_metadataClient: usize = 0x4D8;
-        pub const f_realm: usize = 0x4E0;
-        pub const f__SafeAreaContainer_k__BackingField: usize = 0x4E8;
-        pub const f_beatmapClock: usize = 0x4F0;
-        pub const f_content_1: usize = 0x4F8;
-        pub const f_dependencies_1: usize = 0x500;
-        pub const f_globalTrackVolumeAdjust: usize = 0x508;
-        pub const f_frameworkLocale: usize = 0x510;
-        pub const f_localisationParameters: usize = 0x518;
-        pub const f__RestartOnExitAction_k__BackingField: usize = 0x520;
-        pub const f_allowableExceptions: usize = 0x530;
-        pub const f_fileImporters: usize = 0x528;
-        pub const f__Toolbar_k__BackingField: usize = 0x538;
-        pub const f_chatOverlay: usize = 0x540;
-        pub const f_channelManager: usize = 0x548;
-        pub const f_Notifications: usize = 0x550;
-        pub const f_beatmapListing: usize = 0x558;
-        pub const f_dashboard: usize = 0x560;
-        pub const f_news: usize = 0x568;
-        pub const f_userProfile: usize = 0x570;
-        pub const f_loginOverlay: usize = 0x578;
-        pub const f_nowPlayingOverlay: usize = 0x580;
-        pub const f_beatmapSetOverlay: usize = 0x588;
-        pub const f_wikiOverlay: usize = 0x590;
-        pub const f_changelogOverlay: usize = 0x598;
-        pub const f_skinEditor: usize = 0x5A0;
-        pub const f_overlayContent_1: usize = 0x5A8;
-        pub const f_rightFloatingOverlayContent: usize = 0x5B0;
-        pub const f_leftFloatingOverlayContent: usize = 0x5B8;
-        pub const f_topMostOverlayContent: usize = 0x5C0;
-        pub const f_footerBasedOverlayContent: usize = 0x5C8;
-        pub const f__ScreenContainer_k__BackingField: usize = 0x5D0;
-        pub const f__ScreenOffsetContainer_k__BackingField: usize = 0x5D8;
-        pub const f_overlayOffsetContainer: usize = 0x5E0;
-        pub const f_onScreenDisplay: usize = 0x5E8;
-        pub const f_dialogOverlay: usize = 0x5F0;
-        pub const f__frameworkConfig_k__BackingField: usize = 0x5F8;
-        pub const f_difficultyRecommender: usize = 0x600;
-        pub const f_legacyImportManager: usize = 0x608;
-        pub const f_screenshotManager: usize = 0x610;
-        pub const f_sentryLogger: usize = 0x618;
-        pub const f_idleTracker: usize = 0x620;
-        pub const f_OverlayActivationMode: usize = 0x628;
-        pub const f_UserPlayingState: usize = 0x630;
-        pub const f__ScreenStack_k__BackingField: usize = 0x638;
-        pub const f_Settings: usize = 0x640;
-        pub const f__FirstRunOverlay_k__BackingField: usize = 0x648;
-        pub const f_fpsCounter: usize = 0x650;
-        pub const f_volume: usize = 0x658;
-        pub const f_osuLogo: usize = 0x660;
-        pub const f_menuScreen: usize = 0x668;
-        pub const f_devBuildBanner: usize = 0x670;
-        pub const f_introScreen: usize = 0x678;
-        pub const f_configRuleset: usize = 0x680;
-        pub const f_applySafeAreaConsiderations: usize = 0x688;
-        pub const f_uiScale: usize = 0x690;
-        pub const f_configUserActivity: usize = 0x698;
-        pub const f_configSkin: usize = 0x6A0;
-        pub const f_detachedBeatmapStore: usize = 0x6A8;
-        pub const f_screenStackFooter: usize = 0x6B0;
-        pub const f_args: usize = 0x6B8;
-        pub const f_focusedOverlays: usize = 0x6C0;
-        pub const f_externalOverlays: usize = 0x6C8;
-        pub const f_visibleBlockingOverlays: usize = 0x6D0;
-        pub const f_tabletLogNotifyOnWarning: usize = 0x718;
-        pub const f_tabletLogNotifyOnError: usize = 0x719;
-        pub const f_generalLogRecentCount: usize = 0x710;
-        pub const f_dependencies_2: usize = 0x6D8;
-        pub const f_dragDropFiles: usize = 0x6E0;
-        pub const f_dragDropImportSchedule: usize = 0x6E8;
-        pub const f_externalLinkOpener: usize = 0x6F0;
-        pub const f_performFromMainMenuTask: usize = 0x6F8;
-        pub const f_asyncLoadStream: usize = 0x700;
-        pub const f_inactiveVolumeFade: usize = 0x708;
-        pub const f_horizontalOffsetAdjust: usize = 0x714;
-        pub const f__ScalingContainerTargetDrawSize_k__BackingField: usize = 0x71C;
+        pub const f_rankedPlayDivisionStore: usize = 0x4C0;
+        pub const f_hitErrorTracker: usize = 0x4C8;
+        pub const f__SpectatorClient_k__BackingField: usize = 0x4D0;
+        pub const f__MultiplayerClient_k__BackingField: usize = 0x4D8;
+        pub const f_metadataClient: usize = 0x4E0;
+        pub const f_realm: usize = 0x4E8;
+        pub const f__SafeAreaContainer_k__BackingField: usize = 0x4F0;
+        pub const f_beatmapClock: usize = 0x4F8;
+        pub const f_content_1: usize = 0x500;
+        pub const f_dependencies_1: usize = 0x508;
+        pub const f_globalTrackVolumeAdjust: usize = 0x510;
+        pub const f_frameworkLocale: usize = 0x518;
+        pub const f_localisationParameters: usize = 0x520;
+        pub const f__RestartOnExitAction_k__BackingField: usize = 0x528;
+        pub const f_allowableExceptions: usize = 0x538;
+        pub const f_fileImporters: usize = 0x530;
+        pub const f__Toolbar_k__BackingField: usize = 0x540;
+        pub const f_chatOverlay: usize = 0x548;
+        pub const f_channelManager: usize = 0x550;
+        pub const f_Notifications: usize = 0x558;
+        pub const f_beatmapListing: usize = 0x560;
+        pub const f_dashboard: usize = 0x568;
+        pub const f_news: usize = 0x570;
+        pub const f_userProfile: usize = 0x578;
+        pub const f_loginOverlay: usize = 0x580;
+        pub const f_nowPlayingOverlay: usize = 0x588;
+        pub const f_beatmapSetOverlay: usize = 0x590;
+        pub const f_wikiOverlay: usize = 0x598;
+        pub const f_changelogOverlay: usize = 0x5A0;
+        pub const f_skinEditor: usize = 0x5A8;
+        pub const f_overlayContent_1: usize = 0x5B0;
+        pub const f_rightFloatingOverlayContent: usize = 0x5B8;
+        pub const f_leftFloatingOverlayContent: usize = 0x5C0;
+        pub const f_topMostOverlayContent: usize = 0x5C8;
+        pub const f_footerBasedOverlayContent: usize = 0x5D0;
+        pub const f__ScreenContainer_k__BackingField: usize = 0x5D8;
+        pub const f__ScreenOffsetContainer_k__BackingField: usize = 0x5E0;
+        pub const f_overlayOffsetContainer: usize = 0x5E8;
+        pub const f_onScreenDisplay: usize = 0x5F0;
+        pub const f_dialogOverlay: usize = 0x5F8;
+        pub const f__frameworkConfig_k__BackingField: usize = 0x600;
+        pub const f_difficultyRecommender: usize = 0x608;
+        pub const f_legacyImportManager: usize = 0x610;
+        pub const f_screenshotManager: usize = 0x618;
+        pub const f_sentryLogger: usize = 0x620;
+        pub const f_idleTracker: usize = 0x628;
+        pub const f_OverlayActivationMode: usize = 0x630;
+        pub const f_UserPlayingState: usize = 0x638;
+        pub const f__ScreenStack_k__BackingField: usize = 0x640;
+        pub const f_Settings: usize = 0x648;
+        pub const f__FirstRunOverlay_k__BackingField: usize = 0x650;
+        pub const f_fpsCounter: usize = 0x658;
+        pub const f_volume: usize = 0x660;
+        pub const f_osuLogo: usize = 0x668;
+        pub const f_menuScreen: usize = 0x670;
+        pub const f_devBuildBanner: usize = 0x678;
+        pub const f_introScreen: usize = 0x680;
+        pub const f_configRuleset: usize = 0x688;
+        pub const f_applySafeAreaConsiderations: usize = 0x690;
+        pub const f_uiScale: usize = 0x698;
+        pub const f_configUserActivity: usize = 0x6A0;
+        pub const f_configSkin: usize = 0x6A8;
+        pub const f_detachedBeatmapStore: usize = 0x6B0;
+        pub const f_screenStackFooter: usize = 0x6B8;
+        pub const f_args: usize = 0x6C0;
+        pub const f_focusedOverlays: usize = 0x6C8;
+        pub const f_externalOverlays: usize = 0x6D0;
+        pub const f_visibleBlockingOverlays: usize = 0x6D8;
+        pub const f_tabletLogNotifyOnWarning: usize = 0x720;
+        pub const f_tabletLogNotifyOnError: usize = 0x721;
+        pub const f_generalLogRecentCount: usize = 0x718;
+        pub const f__Dependencies_k__BackingField_1: usize = 0x6E0;
+        pub const f_dragDropFiles: usize = 0x6E8;
+        pub const f_dragDropImportSchedule: usize = 0x6F0;
+        pub const f_externalLinkOpener: usize = 0x6F8;
+        pub const f_performFromMainMenuTask: usize = 0x700;
+        pub const f_asyncLoadStream: usize = 0x708;
+        pub const f_inactiveVolumeFade: usize = 0x710;
+        pub const f_horizontalOffsetAdjust: usize = 0x71C;
+        pub const f__ScalingContainerTargetDrawSize_k__BackingField: usize = 0x724;
     }
     pub mod t_osu_Game_Tests_Visual_OsuGridTestScene {
         pub const f__TransformDelay_k__BackingField: usize = 0x10;
@@ -263019,22 +267686,23 @@ pub mod osu_Game_dll {
         pub const f_beatmapCache: usize = 0x4A8;
         pub const f__LeaderboardManager_k__BackingField: usize = 0x4B0;
         pub const f_rulesetConfigCache: usize = 0x4B8;
-        pub const f_hitErrorTracker: usize = 0x4C0;
-        pub const f__SpectatorClient_k__BackingField: usize = 0x4C8;
-        pub const f__MultiplayerClient_k__BackingField: usize = 0x4D0;
-        pub const f_metadataClient: usize = 0x4D8;
-        pub const f_realm: usize = 0x4E0;
-        pub const f__SafeAreaContainer_k__BackingField: usize = 0x4E8;
-        pub const f_beatmapClock: usize = 0x4F0;
-        pub const f_content_1: usize = 0x4F8;
-        pub const f_dependencies_1: usize = 0x500;
-        pub const f_globalTrackVolumeAdjust: usize = 0x508;
-        pub const f_frameworkLocale: usize = 0x510;
-        pub const f_localisationParameters: usize = 0x518;
-        pub const f__RestartOnExitAction_k__BackingField: usize = 0x520;
-        pub const f_allowableExceptions: usize = 0x530;
-        pub const f_fileImporters: usize = 0x528;
-        pub const f_runner: usize = 0x538;
+        pub const f_rankedPlayDivisionStore: usize = 0x4C0;
+        pub const f_hitErrorTracker: usize = 0x4C8;
+        pub const f__SpectatorClient_k__BackingField: usize = 0x4D0;
+        pub const f__MultiplayerClient_k__BackingField: usize = 0x4D8;
+        pub const f_metadataClient: usize = 0x4E0;
+        pub const f_realm: usize = 0x4E8;
+        pub const f__SafeAreaContainer_k__BackingField: usize = 0x4F0;
+        pub const f_beatmapClock: usize = 0x4F8;
+        pub const f_content_1: usize = 0x500;
+        pub const f_dependencies_1: usize = 0x508;
+        pub const f_globalTrackVolumeAdjust: usize = 0x510;
+        pub const f_frameworkLocale: usize = 0x518;
+        pub const f_localisationParameters: usize = 0x520;
+        pub const f__RestartOnExitAction_k__BackingField: usize = 0x528;
+        pub const f_allowableExceptions: usize = 0x538;
+        pub const f_fileImporters: usize = 0x530;
+        pub const f_runner: usize = 0x540;
     }
     pub mod t_osu_Game_Tests_Visual_PlacementBlueprintTestScene {
         pub const f__TransformDelay_k__BackingField: usize = 0x10;
@@ -263382,11 +268050,12 @@ pub mod osu_Game_dll {
         pub const f_overlayContent: usize = 0x430;
         pub const f__DialogOverlay_k__BackingField: usize = 0x438;
         pub const f__ScreenFooter_k__BackingField: usize = 0x440;
-        pub const f__config_k__BackingField: usize = 0x448;
-        pub const f__osu_Game_Overlays_IOverlayManager_OverlayActivationMode_k__BackingField: usize = 0x450;
-        pub const f_Player: usize = 0x458;
-        pub const f_LocalConfig: usize = 0x460;
-        pub const f_lastReportedTime: usize = 0x468;
+        pub const f__ScalingContainer_k__BackingField: usize = 0x448;
+        pub const f__config_k__BackingField: usize = 0x450;
+        pub const f__osu_Game_Overlays_IOverlayManager_OverlayActivationMode_k__BackingField: usize = 0x458;
+        pub const f_Player: usize = 0x460;
+        pub const f_LocalConfig: usize = 0x468;
+        pub const f_lastReportedTime: usize = 0x470;
     }
     pub mod t_osu_Game_Tests_Visual_RateAdjustedBeatmapTestScene {
         pub const f__TransformDelay_k__BackingField: usize = 0x10;
@@ -263526,8 +268195,9 @@ pub mod osu_Game_dll {
         pub const f_overlayContent: usize = 0x430;
         pub const f__DialogOverlay_k__BackingField: usize = 0x438;
         pub const f__ScreenFooter_k__BackingField: usize = 0x440;
-        pub const f__config_k__BackingField: usize = 0x448;
-        pub const f__osu_Game_Overlays_IOverlayManager_OverlayActivationMode_k__BackingField: usize = 0x450;
+        pub const f__ScalingContainer_k__BackingField: usize = 0x448;
+        pub const f__config_k__BackingField: usize = 0x450;
+        pub const f__osu_Game_Overlays_IOverlayManager_OverlayActivationMode_k__BackingField: usize = 0x458;
     }
     pub mod t_osu_Game_Tests_Visual_ReplayStabilityTestScene {
         pub const f__TransformDelay_k__BackingField: usize = 0x10;
@@ -263667,10 +268337,11 @@ pub mod osu_Game_dll {
         pub const f_overlayContent: usize = 0x430;
         pub const f__DialogOverlay_k__BackingField: usize = 0x438;
         pub const f__ScreenFooter_k__BackingField: usize = 0x440;
-        pub const f__config_k__BackingField: usize = 0x448;
-        pub const f__osu_Game_Overlays_IOverlayManager_OverlayActivationMode_k__BackingField: usize = 0x450;
-        pub const f_currentPlayer: usize = 0x458;
-        pub const f_results: usize = 0x460;
+        pub const f__ScalingContainer_k__BackingField: usize = 0x448;
+        pub const f__config_k__BackingField: usize = 0x450;
+        pub const f__osu_Game_Overlays_IOverlayManager_OverlayActivationMode_k__BackingField: usize = 0x458;
+        pub const f_currentPlayer: usize = 0x460;
+        pub const f_results: usize = 0x468;
     }
     pub mod t_osu_Game_Tests_Visual_ReplayStabilityTestScene___c__DisplayClass2_0 {
         pub const f_originalScore: usize = 0x8;
@@ -263829,10 +268500,11 @@ pub mod osu_Game_dll {
         pub const f_overlayContent: usize = 0x430;
         pub const f__DialogOverlay_k__BackingField: usize = 0x438;
         pub const f__ScreenFooter_k__BackingField: usize = 0x440;
-        pub const f__config_k__BackingField: usize = 0x448;
-        pub const f__osu_Game_Overlays_IOverlayManager_OverlayActivationMode_k__BackingField: usize = 0x450;
+        pub const f__ScalingContainer_k__BackingField: usize = 0x448;
+        pub const f__config_k__BackingField: usize = 0x450;
+        pub const f__osu_Game_Overlays_IOverlayManager_OverlayActivationMode_k__BackingField: usize = 0x458;
     }
-    pub mod t_osu_Game_Tests_Visual_ScreenTestScene___c__DisplayClass27_0 {
+    pub mod t_osu_Game_Tests_Visual_ScreenTestScene___c__DisplayClass31_0 {
         pub const f_overlayContainer: usize = 0x8;
     }
     pub mod t_osu_Game_Tests_Visual_ScrollingTestContainer {
@@ -264340,16 +269012,18 @@ pub mod osu_Game_dll {
     pub mod t_osu_Game_Tests_Visual_SkinnableTestScene_TestLegacySkin {
         pub const f_resources: usize = 0x8;
         pub const f__Textures_k__BackingField: usize = 0x10;
-        pub const f__Samples_k__BackingField: usize = 0x18;
-        pub const f_SkinInfo: usize = 0x20;
-        pub const f__Configuration_k__BackingField: usize = 0x28;
-        pub const f_layoutInfos: usize = 0x30;
-        pub const f_store: usize = 0x38;
-        pub const f__Name_k__BackingField: usize = 0x40;
-        pub const f__FallbackStore_k__BackingField: usize = 0x48;
-        pub const f_isDisposed: usize = 0x50;
-        pub const f_ManiaConfigurations: usize = 0x58;
-        pub const f_extrapolateAnimations: usize = 0x60;
+        pub const f_samples: usize = 0x18;
+        pub const f_hitSamples: usize = 0x20;
+        pub const f_resourceHitSamples: usize = 0x28;
+        pub const f_SkinInfo: usize = 0x30;
+        pub const f__Configuration_k__BackingField: usize = 0x38;
+        pub const f_layoutInfos: usize = 0x40;
+        pub const f_store: usize = 0x48;
+        pub const f__Name_k__BackingField: usize = 0x50;
+        pub const f__FallbackStore_k__BackingField: usize = 0x58;
+        pub const f_isDisposed: usize = 0x60;
+        pub const f_ManiaConfigurations: usize = 0x68;
+        pub const f_extrapolateAnimations: usize = 0x70;
     }
     pub mod t_osu_Game_Tests_Visual_Spectator_TestSpectatorClient {
         pub const f__TransformDelay_k__BackingField: usize = 0x10;
@@ -264553,7 +269227,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -264734,7 +269408,7 @@ pub mod osu_Game_dll {
         pub const f__ValidForPush_k__BackingField: usize = 0x329;
         pub const f__Game_k__BackingField: usize = 0x320;
         pub const f_OverlayActivationMode: usize = 0x330;
-        pub const f_BackButtonVisibility: usize = 0x338;
+        pub const f_FooterContent: usize = 0x338;
         pub const f_Activity: usize = 0x340;
         pub const f_sampleExit: usize = 0x348;
         pub const f__musicController_k__BackingField: usize = 0x350;
@@ -265893,6 +270567,213 @@ pub mod osu_Game_dll {
         pub const f_PlayCount: usize = 0x10;
         pub const f_RankedScore: usize = 0x18;
         pub const f_Performance: usize = 0x20;
+    }
+    pub mod t_osu_Game_Users_CoverBackground {
+        pub const f__TransformDelay_k__BackingField: usize = 0x10;
+        pub const f__RemoveCompletedTransforms_k__BackingField: usize = 0x20;
+        pub const f_lastUpdateTransformsTime: usize = 0x18;
+        pub const f_targetGroupingTrackers: usize = 0x8;
+        pub const f__renderer_k__BackingField: usize = 0x28;
+        pub const f__IsDisposed_k__BackingField: usize = 0x140;
+        pub const f_unbindComplete: usize = 0x141;
+        pub const f_loadState: usize = 0x100;
+        pub const f__LoadThread_k__BackingField: usize = 0x30;
+        pub const f_LoadLock: usize = 0x38;
+        pub const f__ChildID_k__BackingField: usize = 0xE0;
+        pub const f__IsAlive_k__BackingField: usize = 0x142;
+        pub const f_depth: usize = 0x104;
+        pub const f_OnUpdate: usize = 0x40;
+        pub const f_OnLoadComplete: usize = 0x48;
+        pub const f_Invalidated: usize = 0x50;
+        pub const f_OnDispose: usize = 0x58;
+        pub const f_OnUnbindAllBindables: usize = 0x60;
+        pub const f_scheduler: usize = 0x68;
+        pub const f_x: usize = 0x108;
+        pub const f_y: usize = 0x10C;
+        pub const f_relativePositionAxes: usize = 0x110;
+        pub const f_width: usize = 0x114;
+        pub const f_height: usize = 0x118;
+        pub const f_relativeSizeAxes: usize = 0x11C;
+        pub const f_drawSizeBacking: usize = 0x70;
+        pub const f_bypassAutoSizeAxes: usize = 0x120;
+        pub const f_bypassAutoSizeAdditionalAxes: usize = 0x124;
+        pub const f_fillAspectRatio: usize = 0x128;
+        pub const f_fillMode: usize = 0x12C;
+        pub const f_rotation: usize = 0x130;
+        pub const f_origin: usize = 0x134;
+        pub const f_anchor: usize = 0x138;
+        pub const f_alpha: usize = 0x13C;
+        pub const f_alwaysPresent: usize = 0x143;
+        pub const f_customClock: usize = 0x78;
+        pub const f_clock: usize = 0x80;
+        pub const f_ProcessCustomClock: usize = 0x144;
+        pub const f_lifetimeStart: usize = 0xE8;
+        pub const f_lifetimeEnd: usize = 0xF0;
+        pub const f_LifetimeChanged: usize = 0x88;
+        pub const f_parent: usize = 0x90;
+        pub const f_proxy: usize = 0x98;
+        pub const f__IsMaskedAway_k__BackingField: usize = 0x145;
+        pub const f_maskingBacking: usize = 0xA0;
+        pub const f_screenSpaceDrawQuadBacking: usize = 0xA8;
+        pub const f_drawInfoBacking: usize = 0xB0;
+        pub const f_drawColourInfoBacking: usize = 0xB8;
+        pub const f_requiredParentSizeToFitBacking: usize = 0xC0;
+        pub const f_layoutList: usize = 0xC8;
+        pub const f__InvalidationID_k__BackingField: usize = 0xF8;
+        pub const f_drawNodes: usize = 0xD0;
+        pub const f__RequestsNonPositionalInput_k__BackingField: usize = 0x146;
+        pub const f__RequestsPositionalInput_k__BackingField: usize = 0x147;
+        pub const f_RequestsNonPositionalInputSubTree: usize = 0x148;
+        pub const f_RequestsPositionalInputSubTree: usize = 0x149;
+        pub const f__HasFocus_k__BackingField: usize = 0x14A;
+        pub const f__IsHovered_k__BackingField: usize = 0x14B;
+        pub const f__IsDragged_k__BackingField: usize = 0x14C;
+        pub const f_Name: usize = 0xD8;
+        pub const f_lastMaskingBounds: usize = 0x150;
+        pub const f_margin: usize = 0x164;
+        pub const f_scale: usize = 0x174;
+        pub const f_shear: usize = 0x17C;
+        pub const f_customOrigin: usize = 0x184;
+        pub const f_customRelativeAnchorPosition: usize = 0x18C;
+        pub const f_colour: usize = 0x194;
+        pub const f_blending: usize = 0x1D8;
+        pub const f_invalidationList: usize = 0x1F0;
+        pub const f__Dependencies_k__BackingField: usize = 0x200;
+        pub const f_disposalCancellationSource: usize = 0x208;
+        pub const f_loadingComponents: usize = 0x210;
+        pub const f_ChildBecameAlive: usize = 0x218;
+        pub const f_ChildDied: usize = 0x220;
+        pub const f_ChildDepthChanged: usize = 0x228;
+        pub const f_internalChildren: usize = 0x230;
+        pub const f_aliveInternalChildren: usize = 0x238;
+        pub const f_currentChildID: usize = 0x268;
+        pub const f_schedulerAfterChildren: usize = 0x240;
+        pub const f_childMaskingBoundsBacking: usize = 0x248;
+        pub const f_hasCustomDrawNode: usize = 0x28C;
+        pub const f__Shader_k__BackingField: usize = 0x250;
+        pub const f_forceLocalVertexBatch: usize = 0x28D;
+        pub const f_masking: usize = 0x28E;
+        pub const f_maskingSmoothness: usize = 0x270;
+        pub const f_cornerRadius: usize = 0x274;
+        pub const f_cornerExponent: usize = 0x278;
+        pub const f_borderThickness: usize = 0x27C;
+        pub const f_autoSizeAxes: usize = 0x280;
+        pub const f__AutoSizeDuration_k__BackingField: usize = 0x284;
+        pub const f__AutoSizeEasing_k__BackingField: usize = 0x288;
+        pub const f_OnAutoSize: usize = 0x258;
+        pub const f_childrenSizeDependencies: usize = 0x260;
+        pub const f_isComputingChildrenSizeDependencies: usize = 0x28F;
+        pub const f_borderColour: usize = 0x290;
+        pub const f_edgeEffect: usize = 0x2D4;
+        pub const f_padding: usize = 0x2FC;
+        pub const f_relativeChildSize: usize = 0x30C;
+        pub const f_relativeChildOffset: usize = 0x314;
+        pub const f_Comparer: usize = 0x320;
+        pub const f_model: usize = 0x328;
+        pub const f_displayedWrapper: usize = 0x330;
+        pub const f_currentWrapper: usize = 0x338;
+    }
+    pub mod t_osu_Game_Users_CoverBackground_Cover {
+        pub const f__TransformDelay_k__BackingField: usize = 0x10;
+        pub const f__RemoveCompletedTransforms_k__BackingField: usize = 0x20;
+        pub const f_lastUpdateTransformsTime: usize = 0x18;
+        pub const f_targetGroupingTrackers: usize = 0x8;
+        pub const f__renderer_k__BackingField: usize = 0x28;
+        pub const f__IsDisposed_k__BackingField: usize = 0x140;
+        pub const f_unbindComplete: usize = 0x141;
+        pub const f_loadState: usize = 0x100;
+        pub const f__LoadThread_k__BackingField: usize = 0x30;
+        pub const f_LoadLock: usize = 0x38;
+        pub const f__ChildID_k__BackingField: usize = 0xE0;
+        pub const f__IsAlive_k__BackingField: usize = 0x142;
+        pub const f_depth: usize = 0x104;
+        pub const f_OnUpdate: usize = 0x40;
+        pub const f_OnLoadComplete: usize = 0x48;
+        pub const f_Invalidated: usize = 0x50;
+        pub const f_OnDispose: usize = 0x58;
+        pub const f_OnUnbindAllBindables: usize = 0x60;
+        pub const f_scheduler: usize = 0x68;
+        pub const f_x: usize = 0x108;
+        pub const f_y: usize = 0x10C;
+        pub const f_relativePositionAxes: usize = 0x110;
+        pub const f_width: usize = 0x114;
+        pub const f_height: usize = 0x118;
+        pub const f_relativeSizeAxes: usize = 0x11C;
+        pub const f_drawSizeBacking: usize = 0x70;
+        pub const f_bypassAutoSizeAxes: usize = 0x120;
+        pub const f_bypassAutoSizeAdditionalAxes: usize = 0x124;
+        pub const f_fillAspectRatio: usize = 0x128;
+        pub const f_fillMode: usize = 0x12C;
+        pub const f_rotation: usize = 0x130;
+        pub const f_origin: usize = 0x134;
+        pub const f_anchor: usize = 0x138;
+        pub const f_alpha: usize = 0x13C;
+        pub const f_alwaysPresent: usize = 0x143;
+        pub const f_customClock: usize = 0x78;
+        pub const f_clock: usize = 0x80;
+        pub const f_ProcessCustomClock: usize = 0x144;
+        pub const f_lifetimeStart: usize = 0xE8;
+        pub const f_lifetimeEnd: usize = 0xF0;
+        pub const f_LifetimeChanged: usize = 0x88;
+        pub const f_parent: usize = 0x90;
+        pub const f_proxy: usize = 0x98;
+        pub const f__IsMaskedAway_k__BackingField: usize = 0x145;
+        pub const f_maskingBacking: usize = 0xA0;
+        pub const f_screenSpaceDrawQuadBacking: usize = 0xA8;
+        pub const f_drawInfoBacking: usize = 0xB0;
+        pub const f_drawColourInfoBacking: usize = 0xB8;
+        pub const f_requiredParentSizeToFitBacking: usize = 0xC0;
+        pub const f_layoutList: usize = 0xC8;
+        pub const f__InvalidationID_k__BackingField: usize = 0xF8;
+        pub const f_drawNodes: usize = 0xD0;
+        pub const f__RequestsNonPositionalInput_k__BackingField: usize = 0x146;
+        pub const f__RequestsPositionalInput_k__BackingField: usize = 0x147;
+        pub const f_RequestsNonPositionalInputSubTree: usize = 0x148;
+        pub const f_RequestsPositionalInputSubTree: usize = 0x149;
+        pub const f__HasFocus_k__BackingField: usize = 0x14A;
+        pub const f__IsHovered_k__BackingField: usize = 0x14B;
+        pub const f__IsDragged_k__BackingField: usize = 0x14C;
+        pub const f_Name: usize = 0xD8;
+        pub const f_lastMaskingBounds: usize = 0x150;
+        pub const f_margin: usize = 0x164;
+        pub const f_scale: usize = 0x174;
+        pub const f_shear: usize = 0x17C;
+        pub const f_customOrigin: usize = 0x184;
+        pub const f_customRelativeAnchorPosition: usize = 0x18C;
+        pub const f_colour: usize = 0x194;
+        pub const f_blending: usize = 0x1D8;
+        pub const f_invalidationList: usize = 0x1F0;
+        pub const f__Dependencies_k__BackingField: usize = 0x200;
+        pub const f_disposalCancellationSource: usize = 0x208;
+        pub const f_loadingComponents: usize = 0x210;
+        pub const f_ChildBecameAlive: usize = 0x218;
+        pub const f_ChildDied: usize = 0x220;
+        pub const f_ChildDepthChanged: usize = 0x228;
+        pub const f_internalChildren: usize = 0x230;
+        pub const f_aliveInternalChildren: usize = 0x238;
+        pub const f_currentChildID: usize = 0x268;
+        pub const f_schedulerAfterChildren: usize = 0x240;
+        pub const f_childMaskingBoundsBacking: usize = 0x248;
+        pub const f_hasCustomDrawNode: usize = 0x28C;
+        pub const f__Shader_k__BackingField: usize = 0x250;
+        pub const f_forceLocalVertexBatch: usize = 0x28D;
+        pub const f_masking: usize = 0x28E;
+        pub const f_maskingSmoothness: usize = 0x270;
+        pub const f_cornerRadius: usize = 0x274;
+        pub const f_cornerExponent: usize = 0x278;
+        pub const f_borderThickness: usize = 0x27C;
+        pub const f_autoSizeAxes: usize = 0x280;
+        pub const f__AutoSizeDuration_k__BackingField: usize = 0x284;
+        pub const f__AutoSizeEasing_k__BackingField: usize = 0x288;
+        pub const f_OnAutoSize: usize = 0x258;
+        pub const f_childrenSizeDependencies: usize = 0x260;
+        pub const f_isComputingChildrenSizeDependencies: usize = 0x28F;
+        pub const f_borderColour: usize = 0x290;
+        pub const f_edgeEffect: usize = 0x2D4;
+        pub const f_padding: usize = 0x2FC;
+        pub const f_relativeChildSize: usize = 0x30C;
+        pub const f_relativeChildOffset: usize = 0x314;
+        pub const f_cover: usize = 0x320;
     }
     pub mod t_osu_Game_Users_Drawables_ClickableAvatar {
         pub const f__TransformDelay_k__BackingField: usize = 0x10;
@@ -267442,6 +272323,7 @@ pub mod osu_Game_dll {
         pub const f__PlayerName_k__BackingField: usize = 0x8;
         pub const f__BeatmapID_k__BackingField: usize = 0x20;
         pub const f__BeatmapDisplayTitle_k__BackingField: usize = 0x10;
+        pub const f__UserID_k__BackingField: usize = 0x24;
     }
     pub mod t_osu_Game_Users_UserActivity_TestingBeatmap {
         pub const f__BeatmapID_k__BackingField: usize = 0x10;
@@ -267452,6 +272334,7 @@ pub mod osu_Game_dll {
         pub const f__PlayerName_k__BackingField: usize = 0x8;
         pub const f__BeatmapID_k__BackingField: usize = 0x20;
         pub const f__BeatmapDisplayTitle_k__BackingField: usize = 0x10;
+        pub const f__UserID_k__BackingField: usize = 0x24;
     }
     pub mod t_osu_Game_Users_UserBrickPanel {
         pub const f__TransformDelay_k__BackingField: usize = 0x10;
@@ -267579,213 +272462,6 @@ pub mod osu_Game_dll {
         pub const f__queueController_k__BackingField: usize = 0x3D8;
         pub const f__FilteringActive_k__BackingField: usize = 0x3E0;
         pub const f__TooltipContent_k__BackingField: usize = 0x3E8;
-    }
-    pub mod t_osu_Game_Users_UserCoverBackground {
-        pub const f__TransformDelay_k__BackingField: usize = 0x10;
-        pub const f__RemoveCompletedTransforms_k__BackingField: usize = 0x20;
-        pub const f_lastUpdateTransformsTime: usize = 0x18;
-        pub const f_targetGroupingTrackers: usize = 0x8;
-        pub const f__renderer_k__BackingField: usize = 0x28;
-        pub const f__IsDisposed_k__BackingField: usize = 0x140;
-        pub const f_unbindComplete: usize = 0x141;
-        pub const f_loadState: usize = 0x100;
-        pub const f__LoadThread_k__BackingField: usize = 0x30;
-        pub const f_LoadLock: usize = 0x38;
-        pub const f__ChildID_k__BackingField: usize = 0xE0;
-        pub const f__IsAlive_k__BackingField: usize = 0x142;
-        pub const f_depth: usize = 0x104;
-        pub const f_OnUpdate: usize = 0x40;
-        pub const f_OnLoadComplete: usize = 0x48;
-        pub const f_Invalidated: usize = 0x50;
-        pub const f_OnDispose: usize = 0x58;
-        pub const f_OnUnbindAllBindables: usize = 0x60;
-        pub const f_scheduler: usize = 0x68;
-        pub const f_x: usize = 0x108;
-        pub const f_y: usize = 0x10C;
-        pub const f_relativePositionAxes: usize = 0x110;
-        pub const f_width: usize = 0x114;
-        pub const f_height: usize = 0x118;
-        pub const f_relativeSizeAxes: usize = 0x11C;
-        pub const f_drawSizeBacking: usize = 0x70;
-        pub const f_bypassAutoSizeAxes: usize = 0x120;
-        pub const f_bypassAutoSizeAdditionalAxes: usize = 0x124;
-        pub const f_fillAspectRatio: usize = 0x128;
-        pub const f_fillMode: usize = 0x12C;
-        pub const f_rotation: usize = 0x130;
-        pub const f_origin: usize = 0x134;
-        pub const f_anchor: usize = 0x138;
-        pub const f_alpha: usize = 0x13C;
-        pub const f_alwaysPresent: usize = 0x143;
-        pub const f_customClock: usize = 0x78;
-        pub const f_clock: usize = 0x80;
-        pub const f_ProcessCustomClock: usize = 0x144;
-        pub const f_lifetimeStart: usize = 0xE8;
-        pub const f_lifetimeEnd: usize = 0xF0;
-        pub const f_LifetimeChanged: usize = 0x88;
-        pub const f_parent: usize = 0x90;
-        pub const f_proxy: usize = 0x98;
-        pub const f__IsMaskedAway_k__BackingField: usize = 0x145;
-        pub const f_maskingBacking: usize = 0xA0;
-        pub const f_screenSpaceDrawQuadBacking: usize = 0xA8;
-        pub const f_drawInfoBacking: usize = 0xB0;
-        pub const f_drawColourInfoBacking: usize = 0xB8;
-        pub const f_requiredParentSizeToFitBacking: usize = 0xC0;
-        pub const f_layoutList: usize = 0xC8;
-        pub const f__InvalidationID_k__BackingField: usize = 0xF8;
-        pub const f_drawNodes: usize = 0xD0;
-        pub const f__RequestsNonPositionalInput_k__BackingField: usize = 0x146;
-        pub const f__RequestsPositionalInput_k__BackingField: usize = 0x147;
-        pub const f_RequestsNonPositionalInputSubTree: usize = 0x148;
-        pub const f_RequestsPositionalInputSubTree: usize = 0x149;
-        pub const f__HasFocus_k__BackingField: usize = 0x14A;
-        pub const f__IsHovered_k__BackingField: usize = 0x14B;
-        pub const f__IsDragged_k__BackingField: usize = 0x14C;
-        pub const f_Name: usize = 0xD8;
-        pub const f_lastMaskingBounds: usize = 0x150;
-        pub const f_margin: usize = 0x164;
-        pub const f_scale: usize = 0x174;
-        pub const f_shear: usize = 0x17C;
-        pub const f_customOrigin: usize = 0x184;
-        pub const f_customRelativeAnchorPosition: usize = 0x18C;
-        pub const f_colour: usize = 0x194;
-        pub const f_blending: usize = 0x1D8;
-        pub const f_invalidationList: usize = 0x1F0;
-        pub const f__Dependencies_k__BackingField: usize = 0x200;
-        pub const f_disposalCancellationSource: usize = 0x208;
-        pub const f_loadingComponents: usize = 0x210;
-        pub const f_ChildBecameAlive: usize = 0x218;
-        pub const f_ChildDied: usize = 0x220;
-        pub const f_ChildDepthChanged: usize = 0x228;
-        pub const f_internalChildren: usize = 0x230;
-        pub const f_aliveInternalChildren: usize = 0x238;
-        pub const f_currentChildID: usize = 0x268;
-        pub const f_schedulerAfterChildren: usize = 0x240;
-        pub const f_childMaskingBoundsBacking: usize = 0x248;
-        pub const f_hasCustomDrawNode: usize = 0x28C;
-        pub const f__Shader_k__BackingField: usize = 0x250;
-        pub const f_forceLocalVertexBatch: usize = 0x28D;
-        pub const f_masking: usize = 0x28E;
-        pub const f_maskingSmoothness: usize = 0x270;
-        pub const f_cornerRadius: usize = 0x274;
-        pub const f_cornerExponent: usize = 0x278;
-        pub const f_borderThickness: usize = 0x27C;
-        pub const f_autoSizeAxes: usize = 0x280;
-        pub const f__AutoSizeDuration_k__BackingField: usize = 0x284;
-        pub const f__AutoSizeEasing_k__BackingField: usize = 0x288;
-        pub const f_OnAutoSize: usize = 0x258;
-        pub const f_childrenSizeDependencies: usize = 0x260;
-        pub const f_isComputingChildrenSizeDependencies: usize = 0x28F;
-        pub const f_borderColour: usize = 0x290;
-        pub const f_edgeEffect: usize = 0x2D4;
-        pub const f_padding: usize = 0x2FC;
-        pub const f_relativeChildSize: usize = 0x30C;
-        pub const f_relativeChildOffset: usize = 0x314;
-        pub const f_Comparer: usize = 0x320;
-        pub const f_model: usize = 0x328;
-        pub const f_displayedWrapper: usize = 0x330;
-        pub const f_currentWrapper: usize = 0x338;
-    }
-    pub mod t_osu_Game_Users_UserCoverBackground_Cover {
-        pub const f__TransformDelay_k__BackingField: usize = 0x10;
-        pub const f__RemoveCompletedTransforms_k__BackingField: usize = 0x20;
-        pub const f_lastUpdateTransformsTime: usize = 0x18;
-        pub const f_targetGroupingTrackers: usize = 0x8;
-        pub const f__renderer_k__BackingField: usize = 0x28;
-        pub const f__IsDisposed_k__BackingField: usize = 0x140;
-        pub const f_unbindComplete: usize = 0x141;
-        pub const f_loadState: usize = 0x100;
-        pub const f__LoadThread_k__BackingField: usize = 0x30;
-        pub const f_LoadLock: usize = 0x38;
-        pub const f__ChildID_k__BackingField: usize = 0xE0;
-        pub const f__IsAlive_k__BackingField: usize = 0x142;
-        pub const f_depth: usize = 0x104;
-        pub const f_OnUpdate: usize = 0x40;
-        pub const f_OnLoadComplete: usize = 0x48;
-        pub const f_Invalidated: usize = 0x50;
-        pub const f_OnDispose: usize = 0x58;
-        pub const f_OnUnbindAllBindables: usize = 0x60;
-        pub const f_scheduler: usize = 0x68;
-        pub const f_x: usize = 0x108;
-        pub const f_y: usize = 0x10C;
-        pub const f_relativePositionAxes: usize = 0x110;
-        pub const f_width: usize = 0x114;
-        pub const f_height: usize = 0x118;
-        pub const f_relativeSizeAxes: usize = 0x11C;
-        pub const f_drawSizeBacking: usize = 0x70;
-        pub const f_bypassAutoSizeAxes: usize = 0x120;
-        pub const f_bypassAutoSizeAdditionalAxes: usize = 0x124;
-        pub const f_fillAspectRatio: usize = 0x128;
-        pub const f_fillMode: usize = 0x12C;
-        pub const f_rotation: usize = 0x130;
-        pub const f_origin: usize = 0x134;
-        pub const f_anchor: usize = 0x138;
-        pub const f_alpha: usize = 0x13C;
-        pub const f_alwaysPresent: usize = 0x143;
-        pub const f_customClock: usize = 0x78;
-        pub const f_clock: usize = 0x80;
-        pub const f_ProcessCustomClock: usize = 0x144;
-        pub const f_lifetimeStart: usize = 0xE8;
-        pub const f_lifetimeEnd: usize = 0xF0;
-        pub const f_LifetimeChanged: usize = 0x88;
-        pub const f_parent: usize = 0x90;
-        pub const f_proxy: usize = 0x98;
-        pub const f__IsMaskedAway_k__BackingField: usize = 0x145;
-        pub const f_maskingBacking: usize = 0xA0;
-        pub const f_screenSpaceDrawQuadBacking: usize = 0xA8;
-        pub const f_drawInfoBacking: usize = 0xB0;
-        pub const f_drawColourInfoBacking: usize = 0xB8;
-        pub const f_requiredParentSizeToFitBacking: usize = 0xC0;
-        pub const f_layoutList: usize = 0xC8;
-        pub const f__InvalidationID_k__BackingField: usize = 0xF8;
-        pub const f_drawNodes: usize = 0xD0;
-        pub const f__RequestsNonPositionalInput_k__BackingField: usize = 0x146;
-        pub const f__RequestsPositionalInput_k__BackingField: usize = 0x147;
-        pub const f_RequestsNonPositionalInputSubTree: usize = 0x148;
-        pub const f_RequestsPositionalInputSubTree: usize = 0x149;
-        pub const f__HasFocus_k__BackingField: usize = 0x14A;
-        pub const f__IsHovered_k__BackingField: usize = 0x14B;
-        pub const f__IsDragged_k__BackingField: usize = 0x14C;
-        pub const f_Name: usize = 0xD8;
-        pub const f_lastMaskingBounds: usize = 0x150;
-        pub const f_margin: usize = 0x164;
-        pub const f_scale: usize = 0x174;
-        pub const f_shear: usize = 0x17C;
-        pub const f_customOrigin: usize = 0x184;
-        pub const f_customRelativeAnchorPosition: usize = 0x18C;
-        pub const f_colour: usize = 0x194;
-        pub const f_blending: usize = 0x1D8;
-        pub const f_invalidationList: usize = 0x1F0;
-        pub const f__Dependencies_k__BackingField: usize = 0x200;
-        pub const f_disposalCancellationSource: usize = 0x208;
-        pub const f_loadingComponents: usize = 0x210;
-        pub const f_ChildBecameAlive: usize = 0x218;
-        pub const f_ChildDied: usize = 0x220;
-        pub const f_ChildDepthChanged: usize = 0x228;
-        pub const f_internalChildren: usize = 0x230;
-        pub const f_aliveInternalChildren: usize = 0x238;
-        pub const f_currentChildID: usize = 0x268;
-        pub const f_schedulerAfterChildren: usize = 0x240;
-        pub const f_childMaskingBoundsBacking: usize = 0x248;
-        pub const f_hasCustomDrawNode: usize = 0x28C;
-        pub const f__Shader_k__BackingField: usize = 0x250;
-        pub const f_forceLocalVertexBatch: usize = 0x28D;
-        pub const f_masking: usize = 0x28E;
-        pub const f_maskingSmoothness: usize = 0x270;
-        pub const f_cornerRadius: usize = 0x274;
-        pub const f_cornerExponent: usize = 0x278;
-        pub const f_borderThickness: usize = 0x27C;
-        pub const f_autoSizeAxes: usize = 0x280;
-        pub const f__AutoSizeDuration_k__BackingField: usize = 0x284;
-        pub const f__AutoSizeEasing_k__BackingField: usize = 0x288;
-        pub const f_OnAutoSize: usize = 0x258;
-        pub const f_childrenSizeDependencies: usize = 0x260;
-        pub const f_isComputingChildrenSizeDependencies: usize = 0x28F;
-        pub const f_borderColour: usize = 0x290;
-        pub const f_edgeEffect: usize = 0x2D4;
-        pub const f_padding: usize = 0x2FC;
-        pub const f_relativeChildSize: usize = 0x30C;
-        pub const f_relativeChildOffset: usize = 0x314;
-        pub const f_user: usize = 0x320;
     }
     pub mod t_osu_Game_Users_UserGridPanel {
         pub const f__TransformDelay_k__BackingField: usize = 0x10;
@@ -268749,6 +273425,7 @@ pub mod osu_Game_dll {
         pub const f_DashboardSortMode: i64 = 118;
         pub const f_DashboardDisplayStyle: i64 = 119;
         pub const f_PMFriendsOnly: i64 = 120;
+        pub const f_HitsoundVolume: i64 = 121;
     }
     pub mod t_osu_Game_Configuration_RandomSelectAlgorithm {
         pub const f_RandomPermutation: i64 = 0;
@@ -268863,79 +273540,85 @@ pub mod osu_Game_dll {
         pub const f_EditCircle: i64 = 5;
         pub const f_LeftCircle: i64 = 6;
         pub const f_RightCircle: i64 = 7;
-        pub const f_Audio: i64 = 8;
-        pub const f_Beatmap: i64 = 9;
-        pub const f_Calendar: i64 = 10;
-        pub const f_ChangelogA: i64 = 11;
-        pub const f_ChangelogB: i64 = 12;
-        pub const f_Chat: i64 = 13;
-        pub const f_CheckCircle: i64 = 14;
-        pub const f_Clock: i64 = 15;
-        pub const f_CollapseA: i64 = 16;
-        pub const f_Collections: i64 = 17;
-        pub const f_Cross: i64 = 18;
-        pub const f_CrossCircle: i64 = 19;
-        pub const f_Crown: i64 = 20;
-        pub const f_DailyChallenge: i64 = 21;
-        pub const f_Debug: i64 = 22;
-        pub const f_Delete: i64 = 23;
-        pub const f_Details: i64 = 24;
-        pub const f_Discord: i64 = 25;
-        pub const f_EllipsisHorizontal: i64 = 26;
-        pub const f_EllipsisVertical: i64 = 27;
-        pub const f_ExpandA: i64 = 28;
-        pub const f_ExpandB: i64 = 29;
-        pub const f_FeaturedArtist: i64 = 30;
-        pub const f_FeaturedArtistCircle: i64 = 31;
-        pub const f_GameplayA: i64 = 32;
-        pub const f_GameplayB: i64 = 33;
-        pub const f_GameplayC: i64 = 34;
-        pub const f_Global: i64 = 35;
-        pub const f_Graphics: i64 = 36;
-        pub const f_Heart: i64 = 37;
-        pub const f_Home: i64 = 38;
-        pub const f_Input: i64 = 39;
-        pub const f_Maintenance: i64 = 40;
-        pub const f_Megaphone: i64 = 41;
-        pub const f_Metronome: i64 = 42;
-        pub const f_Music: i64 = 43;
-        pub const f_News: i64 = 44;
-        pub const f_Next: i64 = 45;
-        pub const f_NextCircle: i64 = 46;
-        pub const f_Notification: i64 = 47;
-        pub const f_Online: i64 = 48;
-        pub const f_Play: i64 = 49;
-        pub const f_Player: i64 = 50;
-        pub const f_PlayerFollow: i64 = 51;
-        pub const f_Prev: i64 = 52;
-        pub const f_PrevCircle: i64 = 53;
-        pub const f_Ranking: i64 = 54;
-        pub const f_Rulesets: i64 = 55;
-        pub const f_Search: i64 = 56;
-        pub const f_Settings: i64 = 57;
-        pub const f_SkinA: i64 = 58;
-        pub const f_SkinB: i64 = 59;
-        pub const f_Star: i64 = 60;
-        pub const f_Storyboard: i64 = 61;
-        pub const f_Team: i64 = 62;
-        pub const f_ThumbsUp: i64 = 63;
-        pub const f_Tournament: i64 = 64;
-        pub const f_Twitter: i64 = 65;
-        pub const f_Undo: i64 = 66;
-        pub const f_UserInterface: i64 = 67;
-        pub const f_Wiki: i64 = 68;
-        pub const f_EditorHitCircle: i64 = 69;
-        pub const f_EditorSlider: i64 = 70;
-        pub const f_EditorSpinner: i64 = 71;
-        pub const f_EditorHit: i64 = 72;
-        pub const f_EditorDrumRoll: i64 = 73;
-        pub const f_EditorSwell: i64 = 74;
-        pub const f_EditorFruit: i64 = 75;
-        pub const f_EditorJuiceStream: i64 = 76;
-        pub const f_EditorBananaShower: i64 = 77;
-        pub const f_EditorNote: i64 = 78;
-        pub const f_EditorHoldNote: i64 = 79;
-        pub const f_EditorGrid: i64 = 80;
+        pub const f_ArrowCycle: i64 = 8;
+        pub const f_Audio: i64 = 9;
+        pub const f_Beatmap: i64 = 10;
+        pub const f_Calendar: i64 = 11;
+        pub const f_ChangelogA: i64 = 12;
+        pub const f_ChangelogB: i64 = 13;
+        pub const f_Chat: i64 = 14;
+        pub const f_CheckCircle: i64 = 15;
+        pub const f_Clock: i64 = 16;
+        pub const f_CollapseA: i64 = 17;
+        pub const f_Collections: i64 = 18;
+        pub const f_Cross: i64 = 19;
+        pub const f_CrossCircle: i64 = 20;
+        pub const f_Crown: i64 = 21;
+        pub const f_DailyChallenge: i64 = 22;
+        pub const f_Debug: i64 = 23;
+        pub const f_Delete: i64 = 24;
+        pub const f_Details: i64 = 25;
+        pub const f_Discord: i64 = 26;
+        pub const f_EllipsisHorizontal: i64 = 27;
+        pub const f_EllipsisVertical: i64 = 28;
+        pub const f_ExpandA: i64 = 29;
+        pub const f_ExpandB: i64 = 30;
+        pub const f_FeaturedArtist: i64 = 31;
+        pub const f_FeaturedArtistCircle: i64 = 32;
+        pub const f_Folder: i64 = 33;
+        pub const f_GameplayA: i64 = 34;
+        pub const f_GameplayB: i64 = 35;
+        pub const f_GameplayC: i64 = 36;
+        pub const f_Global: i64 = 37;
+        pub const f_Graphics: i64 = 38;
+        pub const f_Heart: i64 = 39;
+        pub const f_Home: i64 = 40;
+        pub const f_Information: i64 = 41;
+        pub const f_Input: i64 = 42;
+        pub const f_Maintenance: i64 = 43;
+        pub const f_Megaphone: i64 = 44;
+        pub const f_Metronome: i64 = 45;
+        pub const f_Music: i64 = 46;
+        pub const f_News: i64 = 47;
+        pub const f_Next: i64 = 48;
+        pub const f_NextCircle: i64 = 49;
+        pub const f_Notification: i64 = 50;
+        pub const f_Online: i64 = 51;
+        pub const f_Play: i64 = 52;
+        pub const f_Player: i64 = 53;
+        pub const f_PlayerFollow: i64 = 54;
+        pub const f_Prev: i64 = 55;
+        pub const f_PrevCircle: i64 = 56;
+        pub const f_Ranking: i64 = 57;
+        pub const f_Reel: i64 = 58;
+        pub const f_Rulesets: i64 = 59;
+        pub const f_Search: i64 = 60;
+        pub const f_Settings: i64 = 61;
+        pub const f_SkinA: i64 = 62;
+        pub const f_SkinB: i64 = 63;
+        pub const f_Star: i64 = 64;
+        pub const f_Storyboard: i64 = 65;
+        pub const f_Team: i64 = 66;
+        pub const f_ThumbsUp: i64 = 67;
+        pub const f_Tournament: i64 = 68;
+        pub const f_Twitter: i64 = 69;
+        pub const f_Undo: i64 = 70;
+        pub const f_UserInterface: i64 = 71;
+        pub const f_Wiki: i64 = 72;
+        pub const f_Add: i64 = 73;
+        pub const f_Remove: i64 = 74;
+        pub const f_EditorHitCircle: i64 = 75;
+        pub const f_EditorSlider: i64 = 76;
+        pub const f_EditorSpinner: i64 = 77;
+        pub const f_EditorHit: i64 = 78;
+        pub const f_EditorDrumRoll: i64 = 79;
+        pub const f_EditorSwell: i64 = 80;
+        pub const f_EditorFruit: i64 = 81;
+        pub const f_EditorJuiceStream: i64 = 82;
+        pub const f_EditorBananaShower: i64 = 83;
+        pub const f_EditorNote: i64 = 84;
+        pub const f_EditorHoldNote: i64 = 85;
+        pub const f_EditorGrid: i64 = 86;
         pub const f_EditorAddControlPoint: i64 = 1000;
         pub const f_EditorConvertToStream: i64 = 1001;
         pub const f_EditorDistanceSnap: i64 = 1002;
@@ -269228,6 +273911,7 @@ pub mod osu_Game_dll {
         pub const f_EditorPlayFromStart: i64 = 117;
         pub const f_EditorTogglePause: i64 = 118;
         pub const f_EditorSeekToEnd: i64 = 119;
+        pub const f_TakeAndUploadScreeshot: i64 = 120;
     }
     pub mod t_osu_Game_Input_Bindings_GlobalActionCategory {
         pub const f_General: i64 = 0;
@@ -269254,35 +273938,36 @@ pub mod osu_Game_dll {
         pub const f_de: i64 = 6;
         pub const f_el: i64 = 7;
         pub const f_es: i64 = 8;
-        pub const f_fi: i64 = 9;
-        pub const f_fil: i64 = 10;
-        pub const f_fr: i64 = 11;
-        pub const f_hr_hr: i64 = 12;
-        pub const f_hu: i64 = 13;
-        pub const f_id: i64 = 14;
-        pub const f_it: i64 = 15;
-        pub const f_ja: i64 = 16;
-        pub const f_ko: i64 = 17;
-        pub const f_lt: i64 = 18;
-        pub const f_lv_lv: i64 = 19;
-        pub const f_ms_my: i64 = 20;
-        pub const f_nl: i64 = 21;
-        pub const f_no: i64 = 22;
-        pub const f_pl: i64 = 23;
-        pub const f_pt: i64 = 24;
-        pub const f_pt_br: i64 = 25;
-        pub const f_ro: i64 = 26;
-        pub const f_ru: i64 = 27;
-        pub const f_sk: i64 = 28;
-        pub const f_sl: i64 = 29;
-        pub const f_sr: i64 = 30;
-        pub const f_sv: i64 = 31;
-        pub const f_th: i64 = 32;
-        pub const f_tr: i64 = 33;
-        pub const f_uk: i64 = 34;
-        pub const f_vi: i64 = 35;
-        pub const f_zh: i64 = 36;
-        pub const f_zh_hant: i64 = 37;
+        pub const f_es_419: i64 = 9;
+        pub const f_fi: i64 = 10;
+        pub const f_fil: i64 = 11;
+        pub const f_fr: i64 = 12;
+        pub const f_hr_hr: i64 = 13;
+        pub const f_hu: i64 = 14;
+        pub const f_id: i64 = 15;
+        pub const f_it: i64 = 16;
+        pub const f_ja: i64 = 17;
+        pub const f_ko: i64 = 18;
+        pub const f_lt: i64 = 19;
+        pub const f_lv_lv: i64 = 20;
+        pub const f_ms_my: i64 = 21;
+        pub const f_nl: i64 = 22;
+        pub const f_no: i64 = 23;
+        pub const f_pl: i64 = 24;
+        pub const f_pt: i64 = 25;
+        pub const f_pt_br: i64 = 26;
+        pub const f_ro: i64 = 27;
+        pub const f_ru: i64 = 28;
+        pub const f_sk: i64 = 29;
+        pub const f_sl: i64 = 30;
+        pub const f_sr: i64 = 31;
+        pub const f_sv: i64 = 32;
+        pub const f_th: i64 = 33;
+        pub const f_tr: i64 = 34;
+        pub const f_uk: i64 = 35;
+        pub const f_vi: i64 = 36;
+        pub const f_zh: i64 = 37;
+        pub const f_zh_hant: i64 = 38;
     }
     pub mod t_osu_Game_Online_API_APIRequestCompletionState {
         pub const f_Waiting: i64 = 0;
@@ -269527,6 +274212,11 @@ pub mod osu_Game_dll {
         pub const f_HostOnly: i64 = 0;
         pub const f_AllPlayers: i64 = 1;
         pub const f_AllPlayersRoundRobin: i64 = 2;
+    }
+    pub mod t_osu_Game_Online_RankedPlay_RankedPlayDivision {
+        pub const f_I: i64 = 1;
+        pub const f_II: i64 = 2;
+        pub const f_III: i64 = 3;
     }
     pub mod t_osu_Game_Online_Rooms_MatchType {
         pub const f_Playlists: i64 = 0;
@@ -269950,6 +274640,11 @@ pub mod osu_Game_dll {
         pub const f_Failed: i64 = 3;
         pub const f_Canceled: i64 = 4;
     }
+    pub mod t_osu_Game_Screens_Footer_ScreenFooterContent_FooterMode {
+        pub const f_None: i64 = 0;
+        pub const f_Legacy: i64 = 1;
+        pub const f_Argon: i64 = 2;
+    }
     pub mod t_osu_Game_Screens_Menu_ButtonArea_ButtonAreaBackgroundState {
         pub const f_Normal: i64 = 0;
         pub const f_Flat: i64 = 1;
@@ -270094,6 +274789,11 @@ pub mod osu_Game_dll {
         pub const f_Online: i64 = 1;
         pub const f_NotAvailable: i64 = 2;
     }
+    pub mod t_osu_Game_Screens_RankingV2_Extended_StatisticValue_Kind {
+        pub const f_NoChange: i64 = 0;
+        pub const f_Gain: i64 = 1;
+        pub const f_Loss: i64 = 2;
+    }
     pub mod t_osu_Game_Screens_ScorePresentType {
         pub const f_Results: i64 = 0;
         pub const f_Gameplay: i64 = 1;
@@ -270190,6 +274890,16 @@ pub mod osu_Game_dll {
         pub const f_Source: i64 = 12;
         pub const f_MaxPP: i64 = 13;
     }
+    pub mod t_osu_Game_Skinning_Components_ScoreAttribute {
+        pub const f_Username: i64 = 0;
+        pub const f_TotalScore: i64 = 1;
+        pub const f_MaxCombo: i64 = 2;
+        pub const f_Accuracy: i64 = 3;
+        pub const f_Date: i64 = 4;
+        pub const f_PP: i64 = 5;
+        pub const f_Rank: i64 = 6;
+        pub const f_Mods: i64 = 7;
+    }
     pub mod t_osu_Game_Skinning_ConfineMode {
         pub const f_NoScaling: i64 = 0;
         pub const f_ScaleToFit: i64 = 1;
@@ -270202,6 +274912,7 @@ pub mod osu_Game_dll {
         pub const f_MainHUDComponents: i64 = 0;
         pub const f_SongSelect: i64 = 1;
         pub const f_Playfield: i64 = 2;
+        pub const f_Results: i64 = 3;
     }
     pub mod t_osu_Game_Skinning_LegacyFont {
         pub const f_Score: i64 = 0;

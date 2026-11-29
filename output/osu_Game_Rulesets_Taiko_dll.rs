@@ -1165,7 +1165,7 @@ pub mod osu_Game_Rulesets_Taiko_dll {
         pub const f__Config_k__BackingField: usize = 0x368;
         pub const f_playfield: usize = 0x370;
         pub const f__Overlays_k__BackingField: usize = 0x378;
-        pub const f_audioContainer: usize = 0x380;
+        pub const f_gameplayMixer: usize = 0x380;
         pub const f__FrameStableComponents_k__BackingField: usize = 0x388;
         pub const f_Beatmap: usize = 0x390;
         pub const f__Mods_k__BackingField: usize = 0x398;
@@ -1174,18 +1174,19 @@ pub mod osu_Game_Rulesets_Taiko_dll {
         pub const f_configTracker: usize = 0x3B0;
         pub const f_frameStabilityContainer: usize = 0x3B8;
         pub const f_dependencies: usize = 0x3C0;
-        pub const f_frameStablePlayback: usize = 0x3D0;
-        pub const f__config_k__BackingField: usize = 0x3C8;
-        pub const f_Direction: usize = 0x3D8;
-        pub const f_TimeRange: usize = 0x3E0;
-        pub const f_ControlPoints: usize = 0x3E8;
-        pub const f_scrollingInfo: usize = 0x3F0;
-        pub const f__player_k__BackingField: usize = 0x3F8;
-        pub const f_visualisationMethod: usize = 0x408;
-        pub const f_scheduledScrollSpeedAdjustment: usize = 0x400;
-        pub const f_LockPlayfieldAspectRange: usize = 0x410;
-        pub const f_scroller: usize = 0x418;
-        pub const f__ShowSpeedChanges_k__BackingField: usize = 0x420;
+        pub const f_frameStablePlayback: usize = 0x3D8;
+        pub const f_hitsoundVolume: usize = 0x3C8;
+        pub const f__config_k__BackingField: usize = 0x3D0;
+        pub const f_Direction: usize = 0x3E0;
+        pub const f_TimeRange: usize = 0x3E8;
+        pub const f_ControlPoints: usize = 0x3F0;
+        pub const f_scrollingInfo: usize = 0x3F8;
+        pub const f__player_k__BackingField: usize = 0x400;
+        pub const f_visualisationMethod: usize = 0x410;
+        pub const f_scheduledScrollSpeedAdjustment: usize = 0x408;
+        pub const f_LockPlayfieldAspectRange: usize = 0x418;
+        pub const f_scroller: usize = 0x420;
+        pub const f__ShowSpeedChanges_k__BackingField: usize = 0x428;
     }
     pub mod t_osu_Game_Rulesets_Taiko_Edit_DrumRollCompositionTool {
         pub const f_Name: usize = 0x8;
@@ -4425,11 +4426,12 @@ pub mod osu_Game_Rulesets_Taiko_dll {
         pub const f_Failed: usize = 0x230;
         pub const f_FailConditions: usize = 0x238;
         pub const f_Health: usize = 0x240;
-        pub const f__HasFailed_k__BackingField: usize = 0x248;
-        pub const f_requiredHealth: usize = 0x250;
-        pub const f_hpMultiplier: usize = 0x258;
-        pub const f_hpMissMultiplier: usize = 0x260;
-        pub const f_sumOfMaxHealthIncreases: usize = 0x268;
+        pub const f__HasFailed_k__BackingField: usize = 0x250;
+        pub const f__healthGraph_k__BackingField: usize = 0x248;
+        pub const f_requiredHealth: usize = 0x258;
+        pub const f_hpMultiplier: usize = 0x260;
+        pub const f_hpMissMultiplier: usize = 0x268;
+        pub const f_sumOfMaxHealthIncreases: usize = 0x270;
     }
     pub mod t_osu_Game_Rulesets_Taiko_Scoring_TaikoHitWindows {
         pub const f_great: usize = 0x8;
@@ -10812,7 +10814,7 @@ pub mod osu_Game_Rulesets_Taiko_dll {
         pub const f__Config_k__BackingField: usize = 0x368;
         pub const f_playfield: usize = 0x370;
         pub const f__Overlays_k__BackingField: usize = 0x378;
-        pub const f_audioContainer: usize = 0x380;
+        pub const f_gameplayMixer: usize = 0x380;
         pub const f__FrameStableComponents_k__BackingField: usize = 0x388;
         pub const f_Beatmap: usize = 0x390;
         pub const f__Mods_k__BackingField: usize = 0x398;
@@ -10821,17 +10823,18 @@ pub mod osu_Game_Rulesets_Taiko_dll {
         pub const f_configTracker: usize = 0x3B0;
         pub const f_frameStabilityContainer: usize = 0x3B8;
         pub const f_dependencies: usize = 0x3C0;
-        pub const f_frameStablePlayback: usize = 0x3D0;
-        pub const f__config_k__BackingField: usize = 0x3C8;
-        pub const f_Direction: usize = 0x3D8;
-        pub const f_TimeRange: usize = 0x3E0;
-        pub const f_ControlPoints: usize = 0x3E8;
-        pub const f_scrollingInfo: usize = 0x3F0;
-        pub const f__player_k__BackingField: usize = 0x3F8;
-        pub const f_visualisationMethod: usize = 0x408;
-        pub const f_scheduledScrollSpeedAdjustment: usize = 0x400;
-        pub const f_LockPlayfieldAspectRange: usize = 0x410;
-        pub const f_scroller: usize = 0x418;
+        pub const f_frameStablePlayback: usize = 0x3D8;
+        pub const f_hitsoundVolume: usize = 0x3C8;
+        pub const f__config_k__BackingField: usize = 0x3D0;
+        pub const f_Direction: usize = 0x3E0;
+        pub const f_TimeRange: usize = 0x3E8;
+        pub const f_ControlPoints: usize = 0x3F0;
+        pub const f_scrollingInfo: usize = 0x3F8;
+        pub const f__player_k__BackingField: usize = 0x400;
+        pub const f_visualisationMethod: usize = 0x410;
+        pub const f_scheduledScrollSpeedAdjustment: usize = 0x408;
+        pub const f_LockPlayfieldAspectRange: usize = 0x418;
+        pub const f_scroller: usize = 0x420;
     }
     pub mod t_osu_Game_Rulesets_Taiko_UI_DrumRollHitContainer {
         pub const f__TransformDelay_k__BackingField: usize = 0x10;
@@ -11282,6 +11285,7 @@ pub mod osu_Game_Rulesets_Taiko_dll {
         pub const f_leftRim: usize = 0x370;
         pub const f_rightRim: usize = 0x378;
         pub const f_configTouchControlScheme: usize = 0x380;
+        pub const f_configDrumTouchSize: usize = 0x388;
     }
     pub mod t_osu_Game_Rulesets_Taiko_UI_DrumTouchInputArea_DrumSegment {
         pub const f__TransformDelay_k__BackingField: usize = 0x10;
@@ -12898,8 +12902,9 @@ pub mod osu_Game_Rulesets_Taiko_dll {
     }
     pub mod t_osu_Game_Rulesets_Taiko_Configuration_TaikoRulesetSetting {
         pub const f_TouchControlScheme: i64 = 0;
-        pub const f_RateAdjustedHitAnimation: i64 = 1;
-        pub const f_HitAnimations: i64 = 2;
+        pub const f_TouchDrumSize: i64 = 1;
+        pub const f_RateAdjustedHitAnimation: i64 = 2;
+        pub const f_HitAnimations: i64 = 3;
     }
     pub mod t_osu_Game_Rulesets_Taiko_Configuration_TaikoTouchControlScheme {
         pub const f_KDDK: i64 = 0;

@@ -1,8 +1,8 @@
 {
-  "game_version": "2026.1005.0",
-  "build_number": "2026.1005.0",
+  "game_version": "2026.1117.0",
+  "build_number": "2026.1117.0",
   "source": "osunayo",
-  "timestamp": 1791950841,
+  "timestamp": 1795934516,
   "assemblies": [
     "osu.Framework.dll",
     "osu.Game.dll",

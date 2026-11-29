@@ -70,20 +70,20 @@ namespace osu_Game_Rulesets_Osu_dll {
         constexpr std::ptrdiff_t f__AimDifficultSliderCount_k__BackingField = 0x28;
         constexpr std::ptrdiff_t f__SpeedDifficulty_k__BackingField = 0x30;
         constexpr std::ptrdiff_t f__SpeedNoteCount_k__BackingField = 0x38;
-        constexpr std::ptrdiff_t f__FlashlightDifficulty_k__BackingField = 0x40;
-        constexpr std::ptrdiff_t f__ReadingDifficulty_k__BackingField = 0x48;
-        constexpr std::ptrdiff_t f__SliderFactor_k__BackingField = 0x50;
-        constexpr std::ptrdiff_t f__AimTopWeightedSliderFactor_k__BackingField = 0x58;
-        constexpr std::ptrdiff_t f__SpeedTopWeightedSliderFactor_k__BackingField = 0x60;
-        constexpr std::ptrdiff_t f__AimDifficultStrainCount_k__BackingField = 0x68;
-        constexpr std::ptrdiff_t f__SpeedDifficultStrainCount_k__BackingField = 0x70;
-        constexpr std::ptrdiff_t f__ReadingDifficultNoteCount_k__BackingField = 0x78;
-        constexpr std::ptrdiff_t f__NestedScorePerObject_k__BackingField = 0x80;
-        constexpr std::ptrdiff_t f__LegacyScoreBaseMultiplier_k__BackingField = 0x88;
-        constexpr std::ptrdiff_t f__MaximumLegacyComboScore_k__BackingField = 0x90;
-        constexpr std::ptrdiff_t f__HitCircleCount_k__BackingField = 0x98;
-        constexpr std::ptrdiff_t f__SliderCount_k__BackingField = 0x9C;
-        constexpr std::ptrdiff_t f__SpinnerCount_k__BackingField = 0xA0;
+        constexpr std::ptrdiff_t f__ReadingDifficulty_k__BackingField = 0x40;
+        constexpr std::ptrdiff_t f__SliderFactor_k__BackingField = 0x48;
+        constexpr std::ptrdiff_t f__AimTopWeightedSliderFactor_k__BackingField = 0x50;
+        constexpr std::ptrdiff_t f__SpeedTopWeightedSliderFactor_k__BackingField = 0x58;
+        constexpr std::ptrdiff_t f__AimDifficultStrainCount_k__BackingField = 0x60;
+        constexpr std::ptrdiff_t f__SpeedDifficultStrainCount_k__BackingField = 0x68;
+        constexpr std::ptrdiff_t f__ReadingDifficultNoteCount_k__BackingField = 0x70;
+        constexpr std::ptrdiff_t f__NestedScorePerObject_k__BackingField = 0x78;
+        constexpr std::ptrdiff_t f__LegacyScoreBaseMultiplier_k__BackingField = 0x80;
+        constexpr std::ptrdiff_t f__MaximumLegacyComboScore_k__BackingField = 0x88;
+        constexpr std::ptrdiff_t f__HitCircleCount_k__BackingField = 0x90;
+        constexpr std::ptrdiff_t f__SliderCount_k__BackingField = 0x94;
+        constexpr std::ptrdiff_t f__SpinnerCount_k__BackingField = 0x98;
+        constexpr std::ptrdiff_t f__FlashlightDifficulty_k__BackingField = 0xA0;
     }
     namespace t_osu_Game_Rulesets_Osu_Difficulty_OsuDifficultyAttributes__ToDatabaseAttributes_d__72 {
         constexpr std::ptrdiff_t f___1__state = 0x18;
@@ -2522,7 +2522,7 @@ namespace osu_Game_Rulesets_Osu_dll {
         constexpr std::ptrdiff_t f__Config_k__BackingField = 0x368;
         constexpr std::ptrdiff_t f_playfield = 0x370;
         constexpr std::ptrdiff_t f__Overlays_k__BackingField = 0x378;
-        constexpr std::ptrdiff_t f_audioContainer = 0x380;
+        constexpr std::ptrdiff_t f_gameplayMixer = 0x380;
         constexpr std::ptrdiff_t f__FrameStableComponents_k__BackingField = 0x388;
         constexpr std::ptrdiff_t f_Beatmap = 0x390;
         constexpr std::ptrdiff_t f__Mods_k__BackingField = 0x398;
@@ -2531,9 +2531,10 @@ namespace osu_Game_Rulesets_Osu_dll {
         constexpr std::ptrdiff_t f_configTracker = 0x3B0;
         constexpr std::ptrdiff_t f_frameStabilityContainer = 0x3B8;
         constexpr std::ptrdiff_t f_dependencies = 0x3C0;
-        constexpr std::ptrdiff_t f_frameStablePlayback = 0x3D0;
-        constexpr std::ptrdiff_t f__config_k__BackingField = 0x3C8;
-        constexpr std::ptrdiff_t f_cursorHideEnabled = 0x3D8;
+        constexpr std::ptrdiff_t f_frameStablePlayback = 0x3D8;
+        constexpr std::ptrdiff_t f_hitsoundVolume = 0x3C8;
+        constexpr std::ptrdiff_t f__config_k__BackingField = 0x3D0;
+        constexpr std::ptrdiff_t f_cursorHideEnabled = 0x3E0;
     }
     namespace t_osu_Game_Rulesets_Osu_Edit_DrawableOsuEditorRuleset_OsuEditorPlayfield {
         constexpr std::ptrdiff_t f__TransformDelay_k__BackingField = 0x10;
@@ -6251,7 +6252,8 @@ namespace osu_Game_Rulesets_Osu_dll {
         constexpr std::ptrdiff_t f_s = 0x10;
     }
     namespace t_osu_Game_Rulesets_Osu_Mods_OsuModFlashlight_OsuFlashlight {
-        constexpr std::ptrdiff_t f_followDelay = 0x8;
+        constexpr std::ptrdiff_t f_followDelay = 0x10;
+        constexpr std::ptrdiff_t f_activeSlider = 0x8;
     }
     namespace t_osu_Game_Rulesets_Osu_Mods_OsuModFreezeFrame {
         constexpr std::ptrdiff_t f_settingsBacking = 0x8;
@@ -9191,10 +9193,11 @@ namespace osu_Game_Rulesets_Osu_dll {
         constexpr std::ptrdiff_t f_isDefault = 0x36D;
         constexpr std::ptrdiff_t f__textures_k__BackingField = 0x370;
         constexpr std::ptrdiff_t f__SpriteName_k__BackingField = 0x378;
-        constexpr std::ptrdiff_t f__source_k__BackingField = 0x380;
-        constexpr std::ptrdiff_t f__UsesFixedAnchor_k__BackingField = 0x388;
-        constexpr std::ptrdiff_t f_targetJudgement = 0x390;
-        constexpr std::ptrdiff_t f_targetResult = 0x398;
+        constexpr std::ptrdiff_t f__Opacity_k__BackingField = 0x380;
+        constexpr std::ptrdiff_t f__source_k__BackingField = 0x388;
+        constexpr std::ptrdiff_t f__UsesFixedAnchor_k__BackingField = 0x390;
+        constexpr std::ptrdiff_t f_targetJudgement = 0x398;
+        constexpr std::ptrdiff_t f_targetResult = 0x3A0;
     }
     namespace t_osu_Game_Rulesets_Osu_Objects_Drawables_SliderInputManager {
         constexpr std::ptrdiff_t f__TransformDelay_k__BackingField = 0x10;
@@ -9843,16 +9846,17 @@ namespace osu_Game_Rulesets_Osu_dll {
         constexpr std::ptrdiff_t f_Failed = 0x230;
         constexpr std::ptrdiff_t f_FailConditions = 0x238;
         constexpr std::ptrdiff_t f_Health = 0x240;
-        constexpr std::ptrdiff_t f__HasFailed_k__BackingField = 0x248;
-        constexpr std::ptrdiff_t f__DrainRate_k__BackingField = 0x268;
-        constexpr std::ptrdiff_t f__Beatmap_k__BackingField = 0x250;
-        constexpr std::ptrdiff_t f_DrainStartTime = 0x270;
-        constexpr std::ptrdiff_t f_DrainLenience = 0x278;
-        constexpr std::ptrdiff_t f_healthIncreases = 0x258;
-        constexpr std::ptrdiff_t f_gameplayEndTime = 0x280;
-        constexpr std::ptrdiff_t f_targetMinimumHealth = 0x288;
-        constexpr std::ptrdiff_t f_noDrainPeriodTracker = 0x260;
-        constexpr std::ptrdiff_t f_currentComboResult = 0x290;
+        constexpr std::ptrdiff_t f__HasFailed_k__BackingField = 0x250;
+        constexpr std::ptrdiff_t f__healthGraph_k__BackingField = 0x248;
+        constexpr std::ptrdiff_t f__DrainRate_k__BackingField = 0x270;
+        constexpr std::ptrdiff_t f__Beatmap_k__BackingField = 0x258;
+        constexpr std::ptrdiff_t f_DrainStartTime = 0x278;
+        constexpr std::ptrdiff_t f_DrainLenience = 0x280;
+        constexpr std::ptrdiff_t f_healthIncreases = 0x260;
+        constexpr std::ptrdiff_t f_gameplayEndTime = 0x288;
+        constexpr std::ptrdiff_t f_targetMinimumHealth = 0x290;
+        constexpr std::ptrdiff_t f_noDrainPeriodTracker = 0x268;
+        constexpr std::ptrdiff_t f_currentComboResult = 0x298;
     }
     namespace t_osu_Game_Rulesets_Osu_Scoring_OsuHitWindows {
         constexpr std::ptrdiff_t f_great = 0x8;
@@ -9939,21 +9943,22 @@ namespace osu_Game_Rulesets_Osu_dll {
         constexpr std::ptrdiff_t f_Failed = 0x230;
         constexpr std::ptrdiff_t f_FailConditions = 0x238;
         constexpr std::ptrdiff_t f_Health = 0x240;
-        constexpr std::ptrdiff_t f__HasFailed_k__BackingField = 0x248;
-        constexpr std::ptrdiff_t f__DrainRate_k__BackingField = 0x268;
-        constexpr std::ptrdiff_t f__Beatmap_k__BackingField = 0x250;
-        constexpr std::ptrdiff_t f_DrainStartTime = 0x270;
-        constexpr std::ptrdiff_t f_DrainLenience = 0x278;
-        constexpr std::ptrdiff_t f_healthIncreases = 0x258;
-        constexpr std::ptrdiff_t f_gameplayEndTime = 0x280;
-        constexpr std::ptrdiff_t f_targetMinimumHealth = 0x288;
-        constexpr std::ptrdiff_t f_noDrainPeriodTracker = 0x260;
-        constexpr std::ptrdiff_t f_OnIterationFail = 0x290;
-        constexpr std::ptrdiff_t f_OnIterationSuccess = 0x298;
-        constexpr std::ptrdiff_t f__HpMultiplierNormal_k__BackingField = 0x2A0;
-        constexpr std::ptrdiff_t f_lowestHpEver = 0x2A8;
-        constexpr std::ptrdiff_t f_lowestHpEnd = 0x2B0;
-        constexpr std::ptrdiff_t f_hpRecoveryAvailable = 0x2B8;
+        constexpr std::ptrdiff_t f__HasFailed_k__BackingField = 0x250;
+        constexpr std::ptrdiff_t f__healthGraph_k__BackingField = 0x248;
+        constexpr std::ptrdiff_t f__DrainRate_k__BackingField = 0x270;
+        constexpr std::ptrdiff_t f__Beatmap_k__BackingField = 0x258;
+        constexpr std::ptrdiff_t f_DrainStartTime = 0x278;
+        constexpr std::ptrdiff_t f_DrainLenience = 0x280;
+        constexpr std::ptrdiff_t f_healthIncreases = 0x260;
+        constexpr std::ptrdiff_t f_gameplayEndTime = 0x288;
+        constexpr std::ptrdiff_t f_targetMinimumHealth = 0x290;
+        constexpr std::ptrdiff_t f_noDrainPeriodTracker = 0x268;
+        constexpr std::ptrdiff_t f_OnIterationFail = 0x298;
+        constexpr std::ptrdiff_t f_OnIterationSuccess = 0x2A0;
+        constexpr std::ptrdiff_t f__HpMultiplierNormal_k__BackingField = 0x2A8;
+        constexpr std::ptrdiff_t f_lowestHpEver = 0x2B0;
+        constexpr std::ptrdiff_t f_lowestHpEnd = 0x2B8;
+        constexpr std::ptrdiff_t f_hpRecoveryAvailable = 0x2C0;
     }
     namespace t_osu_Game_Rulesets_Osu_Scoring_OsuLegacyHealthProcessor__EnumerateNestedHitObjects_d__2 {
         constexpr std::ptrdiff_t f___1__state = 0x28;
@@ -18584,7 +18589,7 @@ namespace osu_Game_Rulesets_Osu_dll {
         constexpr std::ptrdiff_t f__Config_k__BackingField = 0x368;
         constexpr std::ptrdiff_t f_playfield = 0x370;
         constexpr std::ptrdiff_t f__Overlays_k__BackingField = 0x378;
-        constexpr std::ptrdiff_t f_audioContainer = 0x380;
+        constexpr std::ptrdiff_t f_gameplayMixer = 0x380;
         constexpr std::ptrdiff_t f__FrameStableComponents_k__BackingField = 0x388;
         constexpr std::ptrdiff_t f_Beatmap = 0x390;
         constexpr std::ptrdiff_t f__Mods_k__BackingField = 0x398;
@@ -18593,9 +18598,10 @@ namespace osu_Game_Rulesets_Osu_dll {
         constexpr std::ptrdiff_t f_configTracker = 0x3B0;
         constexpr std::ptrdiff_t f_frameStabilityContainer = 0x3B8;
         constexpr std::ptrdiff_t f_dependencies = 0x3C0;
-        constexpr std::ptrdiff_t f_frameStablePlayback = 0x3D0;
-        constexpr std::ptrdiff_t f__config_k__BackingField = 0x3C8;
-        constexpr std::ptrdiff_t f_cursorHideEnabled = 0x3D8;
+        constexpr std::ptrdiff_t f_frameStablePlayback = 0x3D8;
+        constexpr std::ptrdiff_t f_hitsoundVolume = 0x3C8;
+        constexpr std::ptrdiff_t f__config_k__BackingField = 0x3D0;
+        constexpr std::ptrdiff_t f_cursorHideEnabled = 0x3E0;
     }
     namespace t_osu_Game_Rulesets_Osu_UI_LegacyHitPolicy {
         constexpr std::ptrdiff_t f__HitObjectContainer_k__BackingField = 0x8;

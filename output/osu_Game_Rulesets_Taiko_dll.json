@@ -1330,7 +1330,7 @@
           "<Config>k__BackingField": 872,
           "playfield": 880,
           "<Overlays>k__BackingField": 888,
-          "audioContainer": 896,
+          "gameplayMixer": 896,
           "<FrameStableComponents>k__BackingField": 904,
           "Beatmap": 912,
           "<Mods>k__BackingField": 920,
@@ -1339,18 +1339,19 @@
           "configTracker": 944,
           "frameStabilityContainer": 952,
           "dependencies": 960,
-          "frameStablePlayback": 976,
-          "<config>k__BackingField": 968,
-          "Direction": 984,
-          "TimeRange": 992,
-          "ControlPoints": 1000,
-          "scrollingInfo": 1008,
-          "<player>k__BackingField": 1016,
-          "visualisationMethod": 1032,
-          "scheduledScrollSpeedAdjustment": 1024,
-          "LockPlayfieldAspectRange": 1040,
-          "scroller": 1048,
-          "<ShowSpeedChanges>k__BackingField": 1056
+          "frameStablePlayback": 984,
+          "hitsoundVolume": 968,
+          "<config>k__BackingField": 976,
+          "Direction": 992,
+          "TimeRange": 1000,
+          "ControlPoints": 1008,
+          "scrollingInfo": 1016,
+          "<player>k__BackingField": 1024,
+          "visualisationMethod": 1040,
+          "scheduledScrollSpeedAdjustment": 1032,
+          "LockPlayfieldAspectRange": 1048,
+          "scroller": 1056,
+          "<ShowSpeedChanges>k__BackingField": 1064
         },
         "metadata": [],
         "parent": "osu.Game.Rulesets.Taiko.UI.DrawableTaikoRuleset"
@@ -4882,11 +4883,12 @@
           "Failed": 560,
           "FailConditions": 568,
           "Health": 576,
-          "<HasFailed>k__BackingField": 584,
-          "requiredHealth": 592,
-          "hpMultiplier": 600,
-          "hpMissMultiplier": 608,
-          "sumOfMaxHealthIncreases": 616
+          "<HasFailed>k__BackingField": 592,
+          "<healthGraph>k__BackingField": 584,
+          "requiredHealth": 600,
+          "hpMultiplier": 608,
+          "hpMissMultiplier": 616,
+          "sumOfMaxHealthIncreases": 624
         },
         "metadata": [],
         "parent": "osu.Game.Rulesets.Scoring.AccumulatingHealthProcessor"
@@ -11581,7 +11583,7 @@
           "<Config>k__BackingField": 872,
           "playfield": 880,
           "<Overlays>k__BackingField": 888,
-          "audioContainer": 896,
+          "gameplayMixer": 896,
           "<FrameStableComponents>k__BackingField": 904,
           "Beatmap": 912,
           "<Mods>k__BackingField": 920,
@@ -11590,17 +11592,18 @@
           "configTracker": 944,
           "frameStabilityContainer": 952,
           "dependencies": 960,
-          "frameStablePlayback": 976,
-          "<config>k__BackingField": 968,
-          "Direction": 984,
-          "TimeRange": 992,
-          "ControlPoints": 1000,
-          "scrollingInfo": 1008,
-          "<player>k__BackingField": 1016,
-          "visualisationMethod": 1032,
-          "scheduledScrollSpeedAdjustment": 1024,
-          "LockPlayfieldAspectRange": 1040,
-          "scroller": 1048
+          "frameStablePlayback": 984,
+          "hitsoundVolume": 968,
+          "<config>k__BackingField": 976,
+          "Direction": 992,
+          "TimeRange": 1000,
+          "ControlPoints": 1008,
+          "scrollingInfo": 1016,
+          "<player>k__BackingField": 1024,
+          "visualisationMethod": 1040,
+          "scheduledScrollSpeedAdjustment": 1032,
+          "LockPlayfieldAspectRange": 1048,
+          "scroller": 1056
         },
         "metadata": [],
         "parent": "osu.Game.Rulesets.UI.Scrolling.DrawableScrollingRuleset`1"
@@ -12066,7 +12069,8 @@
           "rightCentre": 872,
           "leftRim": 880,
           "rightRim": 888,
-          "configTouchControlScheme": 896
+          "configTouchControlScheme": 896,
+          "configDrumTouchSize": 904
         },
         "metadata": [],
         "parent": "osu.Framework.Graphics.Containers.VisibilityContainer"
@@ -13756,8 +13760,9 @@
     "enums": {
       "osu.Game.Rulesets.Taiko.Configuration.TaikoRulesetSetting": {
         "TouchControlScheme": 0,
-        "RateAdjustedHitAnimation": 1,
-        "HitAnimations": 2
+        "TouchDrumSize": 1,
+        "RateAdjustedHitAnimation": 2,
+        "HitAnimations": 3
       },
       "osu.Game.Rulesets.Taiko.Configuration.TaikoTouchControlScheme": {
         "KDDK": 0,

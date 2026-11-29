@@ -1168,7 +1168,7 @@ namespace osu_Game_Rulesets_Taiko_dll {
         constexpr std::ptrdiff_t f__Config_k__BackingField = 0x368;
         constexpr std::ptrdiff_t f_playfield = 0x370;
         constexpr std::ptrdiff_t f__Overlays_k__BackingField = 0x378;
-        constexpr std::ptrdiff_t f_audioContainer = 0x380;
+        constexpr std::ptrdiff_t f_gameplayMixer = 0x380;
         constexpr std::ptrdiff_t f__FrameStableComponents_k__BackingField = 0x388;
         constexpr std::ptrdiff_t f_Beatmap = 0x390;
         constexpr std::ptrdiff_t f__Mods_k__BackingField = 0x398;
@@ -1177,18 +1177,19 @@ namespace osu_Game_Rulesets_Taiko_dll {
         constexpr std::ptrdiff_t f_configTracker = 0x3B0;
         constexpr std::ptrdiff_t f_frameStabilityContainer = 0x3B8;
         constexpr std::ptrdiff_t f_dependencies = 0x3C0;
-        constexpr std::ptrdiff_t f_frameStablePlayback = 0x3D0;
-        constexpr std::ptrdiff_t f__config_k__BackingField = 0x3C8;
-        constexpr std::ptrdiff_t f_Direction = 0x3D8;
-        constexpr std::ptrdiff_t f_TimeRange = 0x3E0;
-        constexpr std::ptrdiff_t f_ControlPoints = 0x3E8;
-        constexpr std::ptrdiff_t f_scrollingInfo = 0x3F0;
-        constexpr std::ptrdiff_t f__player_k__BackingField = 0x3F8;
-        constexpr std::ptrdiff_t f_visualisationMethod = 0x408;
-        constexpr std::ptrdiff_t f_scheduledScrollSpeedAdjustment = 0x400;
-        constexpr std::ptrdiff_t f_LockPlayfieldAspectRange = 0x410;
-        constexpr std::ptrdiff_t f_scroller = 0x418;
-        constexpr std::ptrdiff_t f__ShowSpeedChanges_k__BackingField = 0x420;
+        constexpr std::ptrdiff_t f_frameStablePlayback = 0x3D8;
+        constexpr std::ptrdiff_t f_hitsoundVolume = 0x3C8;
+        constexpr std::ptrdiff_t f__config_k__BackingField = 0x3D0;
+        constexpr std::ptrdiff_t f_Direction = 0x3E0;
+        constexpr std::ptrdiff_t f_TimeRange = 0x3E8;
+        constexpr std::ptrdiff_t f_ControlPoints = 0x3F0;
+        constexpr std::ptrdiff_t f_scrollingInfo = 0x3F8;
+        constexpr std::ptrdiff_t f__player_k__BackingField = 0x400;
+        constexpr std::ptrdiff_t f_visualisationMethod = 0x410;
+        constexpr std::ptrdiff_t f_scheduledScrollSpeedAdjustment = 0x408;
+        constexpr std::ptrdiff_t f_LockPlayfieldAspectRange = 0x418;
+        constexpr std::ptrdiff_t f_scroller = 0x420;
+        constexpr std::ptrdiff_t f__ShowSpeedChanges_k__BackingField = 0x428;
     }
     namespace t_osu_Game_Rulesets_Taiko_Edit_DrumRollCompositionTool {
         constexpr std::ptrdiff_t f_Name = 0x8;
@@ -4428,11 +4429,12 @@ namespace osu_Game_Rulesets_Taiko_dll {
         constexpr std::ptrdiff_t f_Failed = 0x230;
         constexpr std::ptrdiff_t f_FailConditions = 0x238;
         constexpr std::ptrdiff_t f_Health = 0x240;
-        constexpr std::ptrdiff_t f__HasFailed_k__BackingField = 0x248;
-        constexpr std::ptrdiff_t f_requiredHealth = 0x250;
-        constexpr std::ptrdiff_t f_hpMultiplier = 0x258;
-        constexpr std::ptrdiff_t f_hpMissMultiplier = 0x260;
-        constexpr std::ptrdiff_t f_sumOfMaxHealthIncreases = 0x268;
+        constexpr std::ptrdiff_t f__HasFailed_k__BackingField = 0x250;
+        constexpr std::ptrdiff_t f__healthGraph_k__BackingField = 0x248;
+        constexpr std::ptrdiff_t f_requiredHealth = 0x258;
+        constexpr std::ptrdiff_t f_hpMultiplier = 0x260;
+        constexpr std::ptrdiff_t f_hpMissMultiplier = 0x268;
+        constexpr std::ptrdiff_t f_sumOfMaxHealthIncreases = 0x270;
     }
     namespace t_osu_Game_Rulesets_Taiko_Scoring_TaikoHitWindows {
         constexpr std::ptrdiff_t f_great = 0x8;
@@ -10815,7 +10817,7 @@ namespace osu_Game_Rulesets_Taiko_dll {
         constexpr std::ptrdiff_t f__Config_k__BackingField = 0x368;
         constexpr std::ptrdiff_t f_playfield = 0x370;
         constexpr std::ptrdiff_t f__Overlays_k__BackingField = 0x378;
-        constexpr std::ptrdiff_t f_audioContainer = 0x380;
+        constexpr std::ptrdiff_t f_gameplayMixer = 0x380;
         constexpr std::ptrdiff_t f__FrameStableComponents_k__BackingField = 0x388;
         constexpr std::ptrdiff_t f_Beatmap = 0x390;
         constexpr std::ptrdiff_t f__Mods_k__BackingField = 0x398;
@@ -10824,17 +10826,18 @@ namespace osu_Game_Rulesets_Taiko_dll {
         constexpr std::ptrdiff_t f_configTracker = 0x3B0;
         constexpr std::ptrdiff_t f_frameStabilityContainer = 0x3B8;
         constexpr std::ptrdiff_t f_dependencies = 0x3C0;
-        constexpr std::ptrdiff_t f_frameStablePlayback = 0x3D0;
-        constexpr std::ptrdiff_t f__config_k__BackingField = 0x3C8;
-        constexpr std::ptrdiff_t f_Direction = 0x3D8;
-        constexpr std::ptrdiff_t f_TimeRange = 0x3E0;
-        constexpr std::ptrdiff_t f_ControlPoints = 0x3E8;
-        constexpr std::ptrdiff_t f_scrollingInfo = 0x3F0;
-        constexpr std::ptrdiff_t f__player_k__BackingField = 0x3F8;
-        constexpr std::ptrdiff_t f_visualisationMethod = 0x408;
-        constexpr std::ptrdiff_t f_scheduledScrollSpeedAdjustment = 0x400;
-        constexpr std::ptrdiff_t f_LockPlayfieldAspectRange = 0x410;
-        constexpr std::ptrdiff_t f_scroller = 0x418;
+        constexpr std::ptrdiff_t f_frameStablePlayback = 0x3D8;
+        constexpr std::ptrdiff_t f_hitsoundVolume = 0x3C8;
+        constexpr std::ptrdiff_t f__config_k__BackingField = 0x3D0;
+        constexpr std::ptrdiff_t f_Direction = 0x3E0;
+        constexpr std::ptrdiff_t f_TimeRange = 0x3E8;
+        constexpr std::ptrdiff_t f_ControlPoints = 0x3F0;
+        constexpr std::ptrdiff_t f_scrollingInfo = 0x3F8;
+        constexpr std::ptrdiff_t f__player_k__BackingField = 0x400;
+        constexpr std::ptrdiff_t f_visualisationMethod = 0x410;
+        constexpr std::ptrdiff_t f_scheduledScrollSpeedAdjustment = 0x408;
+        constexpr std::ptrdiff_t f_LockPlayfieldAspectRange = 0x418;
+        constexpr std::ptrdiff_t f_scroller = 0x420;
     }
     namespace t_osu_Game_Rulesets_Taiko_UI_DrumRollHitContainer {
         constexpr std::ptrdiff_t f__TransformDelay_k__BackingField = 0x10;
@@ -11285,6 +11288,7 @@ namespace osu_Game_Rulesets_Taiko_dll {
         constexpr std::ptrdiff_t f_leftRim = 0x370;
         constexpr std::ptrdiff_t f_rightRim = 0x378;
         constexpr std::ptrdiff_t f_configTouchControlScheme = 0x380;
+        constexpr std::ptrdiff_t f_configDrumTouchSize = 0x388;
     }
     namespace t_osu_Game_Rulesets_Taiko_UI_DrumTouchInputArea_DrumSegment {
         constexpr std::ptrdiff_t f__TransformDelay_k__BackingField = 0x10;
@@ -12901,8 +12905,9 @@ namespace osu_Game_Rulesets_Taiko_dll {
     }
     namespace t_osu_Game_Rulesets_Taiko_Configuration_TaikoRulesetSetting {
         constexpr std::int64_t f_TouchControlScheme = 0;
-        constexpr std::int64_t f_RateAdjustedHitAnimation = 1;
-        constexpr std::int64_t f_HitAnimations = 2;
+        constexpr std::int64_t f_TouchDrumSize = 1;
+        constexpr std::int64_t f_RateAdjustedHitAnimation = 2;
+        constexpr std::int64_t f_HitAnimations = 3;
     }
     namespace t_osu_Game_Rulesets_Taiko_Configuration_TaikoTouchControlScheme {
         constexpr std::int64_t f_KDDK = 0;
